@@ -160,3 +160,62 @@ Una empresa invierte S/ 6,000 en adquisición y consigue 30 clientes. Cada clien
 Calcule CAC, margen bruto mensual por cliente, LTV simplificado y payback. Luego explique qué costos o riesgos no aparecen en esos cálculos.
 
 **Siguiente capítulo:** [Diagnóstico y diseño de un sistema comercial](./10-diagnostico-sistema-comercial.md).
+
+## Ampliación: interpretar indicadores y tomar decisiones económicas
+
+### 9.16. Margen bruto y margen de contribución
+
+El margen bruto suele relacionar ingresos con costo de ventas o prestación según la clasificación contable. El margen de contribución descuenta costos variables relevantes para analizar cuánto queda para cubrir costos fijos y generar resultado.
+
+No deben confundirse. La clasificación de costos depende del análisis y de la presentación contable. Para decisiones comerciales, documentar qué costos se incluyen.
+
+### 9.17. Punto de equilibrio
+
+\[
+Unidades\ de\ equilibrio = \frac{Costos\ fijos}{Precio\ neto\ unitario - Costo\ variable\ unitario}
+\]
+
+Ejemplo: costos fijos de S/ 9,000, precio neto de S/ 150 y costo variable de S/ 90. La contribución unitaria es S/ 60 y el punto de equilibrio es 150 unidades.
+
+El cálculo supone precio y costo variables constantes, una oferta homogénea y capacidad suficiente. Con varios productos se requiere una mezcla ponderada; si cambia la mezcla, cambia el punto de equilibrio.
+
+### 9.18. Economía de adquisición
+
+CAC debe incluir los costos de adquisición que correspondan al período y al modelo: publicidad, herramientas, personal comercial, comisiones, eventos y otros recursos atribuibles. El criterio de inclusión debe mantenerse constante y explicarse.
+
+Separar CAC por canal, segmento y cohorte. Un promedio global puede ocultar canales con clientes muy distintos.
+
+### 9.19. LTV: margen, tiempo y riesgo
+
+LTV debe basarse preferentemente en margen bruto o contribución esperada, no solo en ingresos. También debe considerar permanencia, expansión, descuentos, costos de servicio y valor temporal del dinero cuando corresponda.
+
+Una estimación basada en pocos meses de datos debe presentarse como preliminar. No utilizar una permanencia hipotética optimista para justificar cualquier CAC.
+
+### 9.20. Métricas de embudo y denominadores
+
+Cada tasa debe definir numerador, denominador, población y período. Por ejemplo, conversión de propuesta a venta puede calcularse con propuestas decididas durante una cohorte o con propuestas emitidas en un período; ambas definiciones responden preguntas distintas.
+
+No mezclar oportunidades nuevas con oportunidades antiguas sin considerar el tiempo del ciclo comercial.
+
+### 9.21. Métricas de calidad y guardrails
+
+Acompañar ventas con reclamaciones, devoluciones, cancelaciones, margen, tiempo de entrega y morosidad. Una métrica sin protección puede incentivar resultados perjudiciales: premiar solo volumen puede aumentar descuentos y ventas inadecuadas.
+
+### 9.22. Tablero de dirección comercial
+
+Un tablero útil incluye:
+- ingresos y margen;
+- clientes nuevos y retenidos;
+- CAC y payback;
+- conversión por etapa;
+- duración del ciclo;
+- motivos de pérdida;
+- satisfacción e incidencias;
+- capacidad y cumplimiento;
+- pronóstico y desviación.
+
+Cada indicador necesita definición, responsable, frecuencia y decisión asociada. No llenar el tablero de métricas que nadie utiliza.
+
+### 9.23. Ejercicio de análisis
+
+Una empresa aumenta ingresos 20 %, pero el margen cae 8 %, las cuentas por cobrar suben 25 % y las reclamaciones se duplican. Propón un análisis por precio, mezcla, descuentos, plazos de cobro, capacidad y calidad. Explica por qué no sería correcto concluir que el negocio mejoró solo porque vendió más.
