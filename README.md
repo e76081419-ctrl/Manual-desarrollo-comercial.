@@ -113,3 +113,13 @@ No se trata de memorizar nombres como STP, AIDA, SPIN, PESTEL, RFM, VRIO o AARRR
 **La meta es desarrollar criterio profesional:** poder entrar en una industria, investigarla, comprender a sus compradores, detectar oportunidades, diseñar una estrategia, ejecutarla, medirla y mejorarla.
 
 [**Comenzar por el índice general →**](./INDICE-GENERAL.md)
+
+## Atlas visual y herramientas de pensamiento
+
+El manual incorpora diagramas Mermaid, mapas mentales, FODA/TOWS, matrices de decisión, Customer Journey Maps, Service Blueprints, SIPOC, Ishikawa, ciclos PDCA, árboles de métricas, dashboards KPI y tarjetas de experimentación.
+
+Se incluyen perspectivas profesionales para aprender cómo razonan especialistas de marketing, investigación, psicología, ventas, negociación, pricing, operaciones, finanzas, analítica y tecnología. Las frases atribuidas a autores se presentan como paráfrasis, salvo que se indique expresamente una cita textual verificada.
+
+**Énfasis especial en negociación:** el volumen avanzado de ventas desarrolla descubrimiento, escucha, preguntas SPIN, BATNA, intereses, concesiones, objeciones, comunicación oral, simulaciones y evaluación del desempeño.
+
+[**Explorar el atlas visual de la biblioteca avanzada →**](./biblioteca-avanzada/README.md)
