@@ -314,3 +314,62 @@ No evaluar únicamente la facturación. El indicador final debe reflejar la cont
 Una empresa vende 100 servicios a S/ 200 cada uno. El costo variable unitario es S/ 110 y los costos fijos del período son S/ 5,000. El ingreso es S/ 20,000; la contribución unitaria es S/ 90; la contribución total es S/ 9,000; y el resultado antes de otros gastos es S/ 4,000.
 
 Si reduce el precio a S/ 180 y mantiene el costo variable de S/ 110, la contribución unitaria cae a S/ 70. Para mantener la contribución total anterior de S/ 9,000 necesitaría aproximadamente 129 servicios. La pregunta estratégica es si existe demanda y capacidad para vender ese volumen adicional.
+
+## Atlas visual: arquitectura de precios y decisiones de rentabilidad
+
+### Flujo de decisión de pricing
+
+~~~mermaid
+flowchart TD
+ A[Objetivo comercial] --> B[Costos y capacidad]
+ B --> C[Valor percibido y alternativas]
+ C --> D[Demanda y elasticidad]
+ D --> E[Diseño de precio y paquetes]
+ E --> F[Prueba y revisión legal]
+ F --> G[Medir volumen, margen y retención]
+ G --> H[Ajustar estructura]
+~~~
+
+### Escalera de precio neto a contribución
+
+~~~mermaid
+flowchart TD
+ A[Precio de lista] --> B[Descuentos y promociones]
+ B --> C[Precio neto]
+ C --> D[Costos variables]
+ D --> E[Margen de contribución]
+ E --> F[Costos fijos y estructura]
+ F --> G[Resultado operativo]
+~~~
+
+### Matriz de arquitectura de paquetes
+
+| Paquete | Cliente adecuado | Alcance | Límite explícito | Métrica de valor |
+|---|---|---|---|---|
+| Básico | Necesidad inicial | Funciones esenciales | Soporte estándar | Activación |
+| Profesional | Uso recurrente | Automatización y reportes | Capacidad definida | Productividad |
+| Empresarial | Mayor complejidad | Integraciones y gobierno | SLA contractual | Continuidad y control |
+
+No crear paquetes artificialmente confusos. Cada nivel debe responder a una necesidad real y tener condiciones transparentes.
+
+### Experimento de precio
+
+Antes de cambiar precio, definir población, unidad de prueba, ofertas comparables, período, métrica principal y guardrails. Medir conversión, margen por visitante o cuenta, cancelaciones, reclamos y mezcla de planes. No evaluar únicamente ingresos totales ni aplicar precios discriminatorios o engañosos.
+
+### Dashboard de pricing
+
+| Indicador | Interpretación |
+|---|---|
+| Precio neto realizado | Lo que efectivamente se cobra |
+| Descuento medio | Intensidad de concesiones |
+| Margen unitario | Contribución por unidad |
+| Volumen | Respuesta de demanda |
+| Mezcla | Distribución entre productos o planes |
+| Renovación | Sostenibilidad de la oferta |
+| Devoluciones y reclamos | Efectos adversos |
+
+### Cómo piensa un pricing manager
+
+No pregunta si el precio parece caro en abstracto. Investiga qué alternativa compara el comprador, qué valor recibe, qué costos soporta la empresa y cómo cambia la contribución ante distintos volúmenes. Sabe que un precio correcto debe ser comprensible, defendible y rentable.
+
+**Idea de Hermann Simon, en paráfrasis:** el precio conecta valor percibido y resultado económico; gestionarlo requiere comprender al cliente y la economía del negocio, no limitarse a añadir un margen al costo.
