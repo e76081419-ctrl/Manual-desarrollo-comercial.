@@ -369,3 +369,25 @@ No asignar probabilidades arbitrarias. Explicar qué señales harían cambiar de
 No se deja impresionar por facturación aislada. Pregunta cuánto queda después de descuentos, comisiones y costo de entrega; cuándo se cobra; qué inversión exige el crecimiento; y qué pasa si la venta tarda más de lo esperado. Distingue rentabilidad, liquidez y riesgo.
 
 **Idea de Aswath Damodaran, en paráfrasis:** el valor económico depende de flujos futuros, crecimiento y riesgo; las historias empresariales deben traducirse en supuestos verificables.
+
+### 9.30. Ejemplo visual de tablero financiero
+
+Datos ficticios en miles de soles. El objetivo es mostrar cómo comparar ingresos y costos a lo largo de varios meses.
+
+| KPI | Resultado de mayo | Meta ilustrativa |
+|---|---:|---:|
+| Ingresos | S/ 82 mil | S/ 90 mil |
+| Costos variables | S/ 39 mil | S/ 38 mil |
+| Gastos fijos | S/ 28 mil | S/ 27 mil |
+| Contribución después de costos variables | S/ 43 mil | S/ 52 mil |
+| Resultado antes de otros conceptos | S/ 15 mil | S/ 25 mil |
+
+~~~mermaid
+xychart-beta
+ x-axis ["Ene", "Feb", "Mar", "Abr", "May"]
+ y-axis "Miles de S/" 0 --> 100
+ bar [42, 50, 61, 73, 82]
+ line [35, 44, 54, 66, 76]
+~~~
+
+El gráfico representa dos series ilustrativas: ingresos y una referencia de costos totales. En un dashboard real, cada serie debe estar identificada con leyenda, unidad, período y definición contable. La dirección debe investigar por qué el resultado está por debajo de la meta y si la diferencia proviene de volumen, precio, mezcla o costos.
