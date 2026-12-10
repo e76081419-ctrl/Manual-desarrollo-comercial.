@@ -155,3 +155,53 @@ Una posible conclusión podría ser que la captación es suficiente, pero la fal
 5. ¿Qué condiciones justifican detener una iniciativa?
 
 **Siguiente capítulo:** [Aplicación comparada por industrias](./11-aplicaciones-sectoriales.md).
+
+## Ampliación: convertir un diagnóstico en una intervención medible
+
+### 10.12. Auditoría integral del recorrido comercial
+
+Revisar desde el primer contacto hasta la renovación:
+1. Cómo se genera la demanda.
+2. Cómo se registra y asigna cada consulta.
+3. Cómo se califica.
+4. Cómo se descubre la necesidad.
+5. Cómo se cotiza.
+6. Cómo se aprueba y negocia.
+7. Cómo se transfiere a operaciones.
+8. Cómo se entrega y atiende.
+9. Cómo se factura y cobra.
+10. Cómo se mide satisfacción y continuidad.
+
+En cada etapa identificar responsable, tiempo, datos, criterio de calidad, fallas frecuentes y costo. Las fugas comerciales pueden originarse en cualquier punto.
+
+### 10.13. Línea base y definición operacional
+
+Antes de mejorar, definir exactamente qué se medirá. «Responder rápido» no es una métrica. Puede definirse tiempo desde la recepción de una solicitud hasta la primera respuesta útil, mediana por canal y porcentaje atendido dentro del estándar.
+
+Una línea base debe indicar período, población, fuente, exclusiones y calidad del registro. Sin línea base no se puede distinguir mejora real de fluctuación.
+
+### 10.14. Priorización de problemas
+
+Una matriz de priorización puede considerar impacto económico, frecuencia, gravedad para el cliente, urgencia, capacidad de intervención, costo, riesgo y dependencia. Los pesos deben justificarse y probarse ante cambios razonables.
+
+No priorizar solo por facilidad: un problema sencillo puede no ser relevante. Tampoco priorizar únicamente por impacto estimado si la evidencia es débil.
+
+### 10.15. Diseño de piloto
+
+Un piloto permite comprobar una intervención en alcance controlado. Debe definir población, duración, responsable, recursos, criterios de entrada, métrica principal, métricas de protección y regla para escalar o detener.
+
+Ejemplo: probar un nuevo sistema de seguimiento en un equipo antes de desplegarlo a toda la empresa. Evaluar adopción, tiempo de respuesta, errores, conversión y carga de trabajo.
+
+### 10.16. Gestión del cambio
+
+Una mejora puede fracasar si las personas no comprenden su propósito, no reciben formación o no participan en el diseño. Identificar grupos afectados, explicar qué cambia, habilitar capacitación, recoger retroalimentación y ajustar procedimientos.
+
+La resistencia no siempre es falta de voluntad: puede revelar que el proceso nuevo es impráctico, aumenta carga o no resuelve el problema.
+
+### 10.17. Gobernanza del sistema comercial
+
+Definir quién es dueño de cada proceso, quién aprueba excepciones, quién mantiene datos, quién revisa indicadores y quién puede detener una práctica que perjudique a clientes. Establecer una reunión de revisión con agenda y decisiones documentadas.
+
+### 10.18. Ejercicio de diagnóstico
+
+Una empresa recibe 300 consultas mensuales, pero solo cierra 12 ventas. No concluyas de inmediato que necesita más publicidad. Calcula tasas por etapa, segmenta fuentes, revisa tiempo de respuesta, calificación, propuestas, motivos de pérdida y capacidad operativa. Formula tres hipótesis y especifica qué dato podría refutar cada una.
