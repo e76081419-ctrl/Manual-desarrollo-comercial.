@@ -101,3 +101,22 @@ Para cada modelo, responder:
 - [Proyecto integrador](./biblioteca-avanzada/16-proyecto-integrador-diagnostico-empresa.md)
 
 [Volver a la portada](./README.md)
+
+## 8. Atlas visual y laboratorios de aplicación
+
+Los capítulos ahora incorporan diagramas de proceso, mapas mentales, matrices FODA/TOWS, mapas de experiencia del cliente, Service Blueprints, árboles de métricas, tableros KPI, hojas de negociación, experimentos y ejercicios de pensamiento profesional.
+
+- [Marketing estratégico: cascada estratégica, FODA y Ansoff](./biblioteca-avanzada/01-marketing-estrategico-metodos.md)
+- [Psicología: COM-B, conducta y experimentos éticos](./biblioteca-avanzada/02-psicologia-comportamiento-persuasion.md)
+- [Investigación: diseño, muestreo y evidencia](./biblioteca-avanzada/03-investigacion-mercado-metodos.md)
+- [Marca: identidad, posicionamiento y auditoría](./biblioteca-avanzada/04-marca-posicionamiento-branding.md)
+- [Marketing digital: embudo, canales y medición](./biblioteca-avanzada/05-marketing-digital-canales-conversion.md)
+- [Ventas y negociación: conversación, BATNA, SPIN y práctica de labia](./biblioteca-avanzada/06-metodologias-ventas-negociacion.md)
+- [Precios: arquitectura, margen y experimentos](./biblioteca-avanzada/07-estrategia-precios-economia-unitaria.md)
+- [CRM: Customer Journey, Blueprint y churn](./biblioteca-avanzada/08-crm-retencion-experiencia-clientes.md)
+- [Growth: bucles, North Star y experimentación](./biblioteca-avanzada/09-growth-experimentacion-y-product-led.md)
+- [Operaciones: flujo, PDCA y calidad](./biblioteca-avanzada/11-operaciones-procesos-mejora-continua.md)
+- [Analítica: arquitectura de datos y dashboards](./biblioteca-avanzada/13-analitica-datos-inteligencia-comercial.md)
+- [Proyecto integrador: trazabilidad, gobierno y dashboard](./biblioteca-avanzada/16-proyecto-integrador-diagnostico-empresa.md)
+
+Los diagramas Mermaid se muestran como gráficos en lectores compatibles, incluido GitHub. Las tablas funcionan como matrices y tableros de referencia; sus valores ilustrativos no deben confundirse con datos reales.
