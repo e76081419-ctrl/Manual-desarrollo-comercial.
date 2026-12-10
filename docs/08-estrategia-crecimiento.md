@@ -149,3 +149,54 @@ Una prueba piloto controlada puede ser más prudente que una expansión completa
 - ¿Qué restricción limita hoy el crecimiento y cómo se comprobaría?
 
 **Siguiente capítulo:** [Economía comercial e indicadores](./09-economia-metricas.md).
+
+## Ampliación: crecimiento con dirección, capacidad y control
+
+### 8.12. Crecimiento orgánico, inorgánico y por alianzas
+
+El crecimiento orgánico utiliza capacidades propias para aumentar ventas, cobertura, recurrencia o productividad. El crecimiento inorgánico puede realizarse mediante adquisiciones o fusiones. Las alianzas permiten acceder a capacidades, canales o clientes de terceros sin integrar completamente sus operaciones.
+
+Cada vía tiene costos y riesgos distintos. Una alianza puede acelerar distribución, pero crea dependencia y requiere acuerdos sobre calidad, responsabilidades, datos, incentivos y resolución de conflictos.
+
+### 8.13. Penetración frente a expansión
+
+Antes de ingresar a un mercado nuevo, revisar si todavía existen oportunidades rentables en el mercado actual. La penetración puede consistir en mejorar conversión, aumentar frecuencia, recuperar clientes, elevar cobertura o desarrollar una oferta complementaria.
+
+La expansión geográfica o sectorial requiere comprobar diferencias de regulación, logística, lenguaje, competencia, poder adquisitivo, hábitos y estructura de compra. Lo que funcionó en una ciudad no se replica automáticamente en otra.
+
+### 8.14. Escalabilidad y capacidad operativa
+
+Un modelo es escalable cuando puede aumentar volumen sin que los costos, complejidad y deterioro de calidad crezcan en la misma proporción. No significa que crecer sea gratuito.
+
+Evaluar:
+- capacidad instalada;
+- productividad;
+- disponibilidad de personal;
+- tecnología;
+- calidad;
+- capital de trabajo;
+- soporte;
+- proveedores;
+- coordinación y control.
+
+Si cada nuevo cliente exige una personalización intensiva, el crecimiento puede aumentar ingresos pero no mejorar productividad.
+
+### 8.15. Crecimiento y restricciones financieras
+
+El crecimiento consume caja: inventario, contratación, publicidad, implementación y crédito a clientes pueden exigir recursos antes de recibir cobros. Por ello, un negocio rentable en el estado de resultados puede enfrentar tensión de liquidez al crecer rápidamente.
+
+Antes de escalar, proyectar necesidades de capital de trabajo, plazos de cobro, inventario, costos de adquisición y capacidad de financiamiento.
+
+### 8.16. Alianzas: selección y gobierno
+
+Una alianza debe tener propósito, contribución de cada parte, segmento compartido, reglas de marca, proceso de derivación, remuneración, protección de datos, niveles de servicio y criterios de salida.
+
+Medir oportunidades referidas, conversión, margen, satisfacción, cumplimiento y dependencia. La cantidad de convenios firmados no demuestra que una alianza produzca valor.
+
+### 8.17. Hoja de ruta de crecimiento
+
+Una hoja de ruta debe ordenar iniciativas por impacto esperado, evidencia, esfuerzo, inversión, dependencia y riesgo. Comenzar por las restricciones que impiden entregar valor. Escalar una campaña cuando la operación no puede atender los contactos puede generar daño reputacional.
+
+### 8.18. Ejercicio de decisión
+
+Una empresa de mantenimiento quiere expandirse a tres ciudades. Compara expansión simultánea, piloto en una ciudad y alianza con un proveedor local. Estima inversión, capacidad, tiempos, control de calidad, margen y riesgos. Justifica qué opción probaría primero y qué evidencia determinaría si debe escalar.
