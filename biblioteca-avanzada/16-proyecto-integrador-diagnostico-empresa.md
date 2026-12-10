@@ -137,3 +137,74 @@ Priorizar iniciativas con impacto, costo, esfuerzo, riesgo y dependencias.
 Un trabajo sobresaliente no es el que contiene más matrices. Es el que identifica el problema correcto, utiliza métodos adecuados, interpreta evidencia con rigor, compara alternativas, reconoce incertidumbre y presenta una estrategia que la empresa puede ejecutar y medir.
 
 [Volver a la biblioteca avanzada](./00-como-estudiar-y-usar-el-manual.md).
+
+## 1.1. Cómo construir una evidencia verificable
+
+Cada afirmación importante del proyecto debe poder rastrearse a una fuente. Mantener una matriz con afirmación, fuente, fecha, método, alcance, limitación y nivel de confianza.
+
+Ejemplo:
+- Afirmación: las consultas se pierden por demora de respuesta.
+- Evidencia posible: marcas de tiempo del CRM, registros de WhatsApp autorizados y entrevistas.
+- Limitación: los mensajes no registrados pueden quedar fuera.
+- Validación: auditoría de una muestra de conversaciones y comparación con ventas.
+
+No transformar una opinión aislada en diagnóstico general.
+
+## 1.2. Análisis de causa raíz y alternativas
+
+Por cada problema prioritario:
+1. Describir el síntoma con una métrica.
+2. Definir población y período.
+3. Identificar posibles causas.
+4. Buscar evidencia a favor y en contra.
+5. Distinguir causas controlables y externas.
+6. Proponer al menos dos alternativas.
+7. Comparar costo, impacto, tiempo, riesgo y reversibilidad.
+8. Recomendar una prueba o implementación.
+
+La primera solución que surge no debe asumirse como la única.
+
+## 1.3. Matriz de trazabilidad estratégica
+
+Conectar problema, hallazgo, decisión, iniciativa e indicador. Si una iniciativa no responde a un hallazgo o a una prioridad, justificar por qué se incorpora.
+
+| Problema documentado | Hallazgo | Decisión | Iniciativa | Indicador |
+|---|---|---|---|---|
+| Registrar la evidencia | Identificar patrón | Elegir respuesta | Definir acción | Medir resultado |
+
+## 1.4. Plan de implementación
+
+Para cada iniciativa especificar:
+- responsable ejecutivo;
+- responsable operativo;
+- equipo participante;
+- presupuesto;
+- recursos y herramientas;
+- dependencias;
+- fecha de inicio y fin;
+- hitos;
+- riesgo;
+- plan de contingencia;
+- indicador de aceptación.
+
+Una recomendación sin responsable, plazo y recursos no es todavía un plan ejecutable.
+
+## 1.5. Seguimiento posterior
+
+Definir una línea base antes de intervenir. Medir durante la implementación y después de un período suficiente para observar el resultado. Comparar con períodos equivalentes y documentar factores externos.
+
+Si la mejora no aparece, investigar antes de declarar fracaso o éxito: puede haber problemas de adopción, implementación incompleta, medición incorrecta o una hipótesis equivocada.
+
+## 1.6. Presentación ejecutiva
+
+La exposición debe responder, en este orden:
+1. ¿Cuál es el problema y por qué importa?
+2. ¿Qué evidencia lo demuestra?
+3. ¿Qué causas se encontraron y cuáles siguen siendo hipótesis?
+4. ¿Qué alternativas se evaluaron?
+5. ¿Qué se recomienda y por qué?
+6. ¿Cuánto cuesta y qué recursos necesita?
+7. ¿Cómo se medirá el éxito?
+8. ¿Qué riesgos y límites existen?
+
+El objetivo no es mostrar todas las herramientas utilizadas, sino explicar el razonamiento que llevó a una decisión defendible.
