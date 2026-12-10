@@ -217,3 +217,63 @@ La retención sostenible ocurre cuando el cliente decide continuar porque obtien
 Un plan de éxito documenta resultado esperado, línea base, hitos, responsables, riesgos, frecuencia de revisión y evidencia de valor. No debe ser un documento genérico: debe reflejar el contexto del cliente.
 
 Ejemplo: una empresa de distribución contrata un sistema de inventario. Los hitos pueden incluir configuración, carga de datos, capacitación, primer cierre de inventario y revisión de diferencias. El éxito se evalúa por adopción correcta y mejora operativa, no solo por instalación.
+
+## Laboratorio visual: experiencia, servicio y retención
+
+### 7.19. Customer Journey Map
+
+| Etapa | Acción del cliente | Duda posible | Punto de contacto | Oportunidad |
+|---|---|---|---|---|
+| Descubrimiento | Busca una solución | Incertidumbre | Web o recomendación | Explicar con claridad |
+| Compra | Compara y contrata | Riesgo percibido | Cotización y contrato | Transparencia |
+| Onboarding | Configura y aprende | Esfuerzo | Capacitación | Reducir fricción |
+| Uso | Busca resultados | Confianza o frustración | Producto y soporte | Acompañar valor |
+| Renovación | Evalúa continuidad | Duda sobre retorno | Revisión de resultados | Demostrar valor |
+
+La emoción no se debe inventar: se investiga con entrevistas, observación y datos.
+
+### 7.20. Service Blueprint: lo visible y lo que ocurre detrás
+
+~~~mermaid
+flowchart TD
+ A[Cliente solicita servicio] --> B[Interacción visible]
+ B --> C[Personal de atención]
+ C --> D[Proceso interno]
+ D --> E[Sistema y soporte]
+ E --> F[Resultado entregado]
+ F --> G[Seguimiento y aprendizaje]
+~~~
+
+Un blueprint completo distingue acciones del cliente, contacto visible, trabajo interno, procesos de apoyo y evidencia física o digital. Sirve para localizar esperas y fallas entre áreas.
+
+### 7.21. Flujo de prevención de churn
+
+~~~mermaid
+flowchart TD
+ A[Señal de riesgo] --> B[Verificar datos]
+ B --> C[Identificar causa probable]
+ C --> D[Contactar de forma pertinente]
+ D --> E[Proponer solución adecuada]
+ E --> F[Confirmar resolución]
+ F --> G[Medir uso y continuidad]
+ G --> H[Aprender de la causa]
+~~~
+
+No enviar una oferta automática a toda persona que reduce su uso. Primero comprobar si existe un problema, una pausa natural o una necesidad que cambió.
+
+### 7.22. Tablero de salud de clientes
+
+| Dimensión | Señal | Acción de revisión |
+|---|---|---|
+| Uso | Disminuye actividad relevante | Investigar adopción |
+| Resultado | No alcanza hitos | Revisar plan de éxito |
+| Soporte | Incidencias repetidas | Analizar causa raíz |
+| Relación | No participa el contacto clave | Validar continuidad |
+| Economía | Morosidad o contracción | Revisar condiciones y valor |
+| Renovación | Fecha próxima | Acordar revisión temprana |
+
+### 7.23. Cómo piensa un profesional de Customer Success
+
+No mide el éxito por la cantidad de llamadas realizadas. Se pregunta si el cliente alcanzó el resultado que motivó la compra, qué evidencia lo demuestra y qué obstáculo puede impedirlo. La renovación es una consecuencia posible de valor sostenido.
+
+**Idea de Don Peppers y Martha Rogers, en paráfrasis:** las relaciones se desarrollan cuando la organización aprende de cada interacción y adapta el trato a necesidades reales, sin confundir personalización con invasión.
