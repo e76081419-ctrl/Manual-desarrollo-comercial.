@@ -192,3 +192,17 @@ La mención de un autor no significa que todos los modelos estén universalmente
 - 36Kr. (2026, noviembre). [Doubao Shopping: evaluación de recomendación de productos y experiencia de compra](https://eu.36kr.com/en/p/4096118265288328). Reporte de prueba de producto; conservar las limitaciones observadas y el estado de prueba limitada.
 - Ebrun. (2026, 25 de noviembre). [Doubao App beta tests “Doubao Shopping” feature](https://english.ebrun.com/20261125/722997.shtml).
 - Alibaba Group. (2026, 27 de marzo). [Tmall Deepens Brand Investment and Rolls Out Agentic Capabilities for Merchants](https://home.alibabagroup.com/en-US/document-1975267612359131136).
+
+## 17. Humanos digitales y comercio en vivo con IA (consulta: 10 de diciembre de 2026)
+
+- BytePlus. [AI Live: Digital Human overview](https://docs.byteplus.com/es/docs/byteplus-livesaas/digital-human-overview).
+- BytePlus. [Preparing audio and video for digital human livestreaming](https://docs.byteplus.com/en/docs/byteplus-livesaas/preparing-audio-and-video-for-digital-human-livestreaming).
+- BytePlus. [Digital Human Livestream configuration](https://docs.byteplus.com/es/docs/byteplus-livesaas/digital-human-livestream).
+- HeyGen. [Introducing LiveAvatar](https://help.heygen.com/en/articles/12758516-introducing-liveavatar).
+- HeyGen. [LiveAvatar custom creation guide](https://help.heygen.com/en/articles/9612935-liveavatar-custom-liveavatar-creation-guide).
+- Syntopia. (2026, octubre). [Interactive AI Live-Selling Platform](https://syntopia.ai/newsroom/syntopia-launches-interactive-ai-live-selling/).
+- JD.com. (2026, noviembre). [JoyAI app and AI-powered shopping during Singles' Day](https://jdcorporateblog.com/from-tokens-to-ai-powered-shopping-how-jd-com-brings-ai-into-singles-day-2026/joyai-app/).
+- TikTok Shop. (2026). [Fall Creator and Content Policy Guide](https://seller-us.tiktok.com/university/essay?knowledge_id=7224606040442645).
+- TikTok Shop. [AI-Generated Content Restrictions and Requirements](https://seller-us.tiktok.com/university/essay?knowledge_id=491489038501663).
+
+**Nota:** las cifras de GMV y adopción publicadas por JD.com son datos de la propia empresa. Las funciones y políticas de TikTok Shop pueden variar por mercado; la documentación estadounidense no debe interpretarse como política universal para Perú.
