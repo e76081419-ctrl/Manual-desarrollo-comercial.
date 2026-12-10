@@ -250,3 +250,109 @@ El pipeline es una herramienta de gestión, no una lista optimista de ingresos f
 ### 6.22. Ejercicio de role-play
 
 En parejas, una persona representa a una empresa que solicita un precio bajo y otra al proveedor. El vendedor no puede ofrecer descuento durante los primeros cinco minutos: debe descubrir alcance, prioridad, criterios, alternativas y restricciones. Después presenta dos opciones y justifica sus diferencias. Evaluar escucha, precisión, transparencia y coherencia económica.
+
+## Laboratorio visual: ventas consultivas, negociación y desarrollo de la comunicación
+
+### 6.23. Proceso de venta consultiva
+
+~~~mermaid
+flowchart TD
+ A[Preparar e investigar] --> B[Iniciar conversación]
+ B --> C[Explorar situación]
+ C --> D[Profundizar problema e impacto]
+ D --> E[Definir resultado y criterios]
+ E --> F[Validar encaje]
+ F --> G[Presentar opciones]
+ G --> H[Resolver dudas y negociar]
+ H --> I[Confirmar acuerdos]
+ I --> J[Transferir y dar seguimiento]
+~~~
+
+No avanzar a una propuesta completa si todavía no se entiende la necesidad. El vendedor consultivo no recita características: construye un diagnóstico compartido.
+
+### 6.24. Mapa de preguntas SPIN
+
+| Tipo | Propósito | Ejemplo |
+|---|---|---|
+| Situación | Comprender contexto | ¿Cómo registran actualmente los pedidos? |
+| Problema | Detectar dificultad | ¿En qué parte suelen aparecer errores? |
+| Implicación | Comprender consecuencias | ¿Qué ocurre cuando el pedido sale con datos incorrectos? |
+| Necesidad-beneficio | Explorar valor del cambio | Si se redujeran esos errores, ¿qué mejoraría? |
+
+SPIN, desarrollado por Neil Rackham a partir de investigación de ventas, ayuda a estructurar preguntas. No debe convertirse en interrogatorio: escuchar, resumir y adaptar el ritmo es esencial.
+
+### 6.25. Preparación de negociación: mapa de intereses
+
+~~~mermaid
+flowchart TD
+ A[Preparar negociación] --> B[Posición declarada]
+ A --> C[Intereses reales]
+ A --> D[Alternativas BATNA]
+ A --> E[Opciones de intercambio]
+ A --> F[Criterios objetivos]
+ B --> G[Acuerdo sostenible]
+ C --> G
+ D --> G
+ E --> G
+ F --> G
+~~~
+
+BATNA es la mejor alternativa disponible si no se alcanza acuerdo. Antes de negociar, definir también el punto de reserva y el objetivo.
+
+### 6.26. Matriz de concesiones
+
+| Si el comprador solicita… | Alternativa que puede evaluarse | Condición de intercambio |
+|---|---|---|
+| Menor precio | Reducir alcance | Menos entregables |
+| Más rapidez | Prioridad de agenda | Recargo o capacidad confirmada |
+| Más soporte | Paquete ampliado | Tarifa correspondiente |
+| Pago diferido | Plan de pagos | Garantías y costo financiero |
+| Mayor volumen | Precio por escala | Compromiso verificable |
+
+No conceder algo valioso sin comprender qué se recibe a cambio. Calcular margen y costo de servicio antes de aceptar.
+
+### 6.27. Método para responder objeciones
+
+1. **Escuchar:** dejar que la persona termine.
+2. **Reconocer:** demostrar que se comprendió la preocupación.
+3. **Explorar:** preguntar qué aspecto concreto genera la objeción.
+4. **Responder:** presentar evidencia, alternativa o límite real.
+5. **Confirmar:** verificar si la inquietud quedó resuelta.
+
+Ejemplo: ante «está caro», preguntar: «¿Lo compara con otra propuesta de alcance similar o está por encima del presupuesto previsto?». La pregunta descubre si el problema es precio, alcance o capacidad de pago.
+
+### 6.28. Guion de conversación y desarrollo de la labia profesional
+
+La labia profesional no consiste en hablar mucho ni en presionar. Consiste en ordenar ideas, escuchar, hacer preguntas precisas, explicar con claridad y sostener una postura con calma.
+
+**Estructura de 60 segundos:**
+- Contexto: «He visto que están…»
+- Hipótesis: «En organizaciones similares suele aparecer…»
+- Pregunta: «¿Es una dificultad que también enfrentan?»
+- Valor: «Podemos revisar si existe una forma de…»
+- Próximo paso: «Si tiene sentido, analizamos un caso concreto».
+
+**Ejercicio diario de 10 minutos:** explicar una idea sin leer, resumir lo que dijo otra persona, formular preguntas abiertas, responder una objeción y cerrar con una propuesta concreta. Grabar la práctica y evaluar claridad, muletillas, velocidad, pausas, escucha y precisión.
+
+### 6.29. Simulación de negociación
+
+Un cliente solicita 15 % de descuento y soporte adicional. El vendedor debe descubrir la razón, calcular el impacto, proponer tres paquetes y explicar límites. El observador evalúa preparación, preguntas, escucha, manejo de silencios, claridad, control emocional, creatividad y cierre.
+
+### 6.30. Cómo piensa un negociador experimentado
+
+No escucha únicamente la demanda («baje el precio»); busca el interés detrás («necesito justificar el presupuesto», «temo asumir riesgo», «mi alternativa cuesta menos»). Separa personas del problema, inventa opciones de beneficio mutuo y usa criterios objetivos.
+
+**Idea de Roger Fisher y William Ury, en paráfrasis:** negociar con principios significa concentrarse en intereses, generar opciones y utilizar criterios legítimos, en vez de convertir la conversación en una lucha de posiciones.
+
+### 6.31. Dashboard comercial
+
+| KPI | Definición que debe fijarse |
+|---|---|
+| Contactos calificados | Contactos que cumplen criterios de ajuste |
+| Conversión por etapa | Avance entre etapas de una cohorte |
+| Duración del ciclo | Tiempo hasta la decisión |
+| Tasa de cierre | Ganadas sobre oportunidades decididas |
+| Descuento medio | Descuento real frente al precio de referencia |
+| Margen por venta | Contribución después de costos atribuibles |
+| Motivos de pérdida | Razones registradas y verificadas |
+| Renovación | Clientes que continúan según período definido |
