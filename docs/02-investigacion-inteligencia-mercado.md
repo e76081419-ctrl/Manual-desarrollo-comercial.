@@ -225,3 +225,72 @@ Cada dato debe etiquetarse como observado, reportado por terceros o inferido. Un
 Un informe de investigación útil presenta: decisión que se debe tomar, pregunta investigada, método y población, hallazgos principales, evidencia, diferencias entre segmentos, limitaciones, escenarios posibles y recomendación condicionada.
 
 La recomendación debe señalar qué se sabe, qué sigue siendo incierto y qué prueba permitiría reducir la incertidumbre restante.
+
+## Laboratorio visual: del problema a una decisión sustentada
+
+### 2.21. Flujo completo de investigación comercial
+
+~~~mermaid
+flowchart TD
+ A[Decisión empresarial] --> B[Definir problema y población]
+ B --> C[Preguntas y objetivos]
+ C --> D[Hipótesis y variables]
+ D --> E[Elegir método y muestra]
+ E --> F[Diseñar instrumentos]
+ F --> G[Piloto y corrección]
+ G --> H[Recolectar datos]
+ H --> I[Limpiar y analizar]
+ I --> J[Contrastar hipótesis]
+ J --> K[Hallazgos y limitaciones]
+ K --> L[Recomendación y siguiente prueba]
+~~~
+
+### 2.22. Diseño mixto: escuchar primero, medir después
+
+~~~mermaid
+flowchart LR
+ A[Entrevistas exploratorias] --> B[Temas y lenguaje del público]
+ B --> C[Variables e hipótesis]
+ C --> D[Encuesta estructurada]
+ D --> E[Análisis por segmentos]
+ E --> F[Contraste con datos reales]
+ F --> G[Decisión]
+~~~
+
+Este diseño es útil cuando la empresa todavía no comprende bien el fenómeno. Si ya existen variables y registros confiables, puede ser más eficiente comenzar con análisis cuantitativo y luego entrevistar para explicar resultados inesperados.
+
+### 2.23. Mapa de investigación: ejemplo de abandono de compra
+
+| Pregunta | Método | Evidencia | Riesgo de interpretación |
+|---|---|---|---|
+| ¿Dónde abandona? | Analítica del embudo | Eventos y marcas de tiempo | Eventos mal instrumentados |
+| ¿Por qué abandona? | Entrevistas | Relatos de compradores | Sesgo de recuerdo |
+| ¿Qué factor se asocia? | Análisis por segmentos | Conversión por dispositivo y canal | Confusión por variables externas |
+| ¿Qué cambio ayuda? | Experimento controlado | Diferencia entre grupos | Muestra insuficiente |
+
+### 2.24. Plantilla visual de hipótesis
+
+- **Observación:** muchas personas abandonan el formulario.
+- **Hipótesis:** los campos obligatorios elevan el esfuerzo percibido.
+- **Intervención:** reducir campos iniciales y solicitar datos adicionales solo cuando sean necesarios.
+- **Métrica primaria:** porcentaje de formularios válidos completados.
+- **Métricas de protección:** calidad del contacto, duplicados y tiempo de atención.
+- **Criterio:** decidir considerando efecto, incertidumbre, costo y calidad posterior; no solo clics.
+
+### 2.25. Tablero de investigación
+
+| Control | Qué debe documentarse |
+|---|---|
+| Pregunta y población | Delimitadas |
+| Instrumento | Revisado y pilotado |
+| Muestra | Método y limitaciones declarados |
+| Datos | Duplicados, faltantes y atípicos revisados |
+| Análisis | Reproducible y coherente con el diseño |
+| Hallazgos | Separados de hipótesis |
+| Recomendación | Incluye incertidumbre y próxima validación |
+
+### 2.26. Cómo piensa una persona investigadora experimentada
+
+No busca confirmar su primera explicación. Busca qué evidencia podría demostrar que está equivocada. Si el equipo dice «el precio es alto», pregunta si el comprador comparó ofertas equivalentes, si entendió el alcance, si tiene presupuesto y si el problema es prioritario.
+
+**Idea de John Tukey, en paráfrasis:** el análisis de datos debe ayudar a descubrir patrones y formular preguntas, no limitarse a producir cifras y gráficos. Un gráfico es el comienzo de una indagación, no su conclusión.
