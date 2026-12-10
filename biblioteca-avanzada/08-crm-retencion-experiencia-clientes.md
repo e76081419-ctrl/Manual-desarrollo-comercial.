@@ -232,3 +232,49 @@ Un programa puede aumentar transacciones subsidiando compras que ya ocurrían. L
 ## 21. Ejercicio de retención
 
 Una empresa tiene 500 clientes al inicio del trimestre, adquiere 80 nuevos y termina con 470. Bajo una definición simple de cohorte inicial, los clientes retenidos son 470 - 80 = 390; la retención es 390/500 = 78 %. Esta cuenta supone que las altas se registran dentro del período y no hay ajustes especiales. Después se debe segmentar por cohorte, canal y tipo de cliente para encontrar dónde se concentra la pérdida.
+
+## 15. Diseñar el ciclo de vida del cliente
+
+El CRM debe reflejar etapas y necesidades reales: descubrimiento y primer contacto, evaluación, compra y contratación, incorporación, activación, uso recurrente, soporte y recuperación, renovación o expansión, recomendación o salida.
+
+Cada etapa necesita responsable, evento de entrada, información requerida, resultado esperado y criterio de salida. Si el cliente compra pero nunca activa el servicio, la empresa no debería considerarlo una relación exitosa solo porque facturó.
+
+## 16. Customer Health Score
+
+Un indicador de salud del cliente combina señales de uso, resultados, soporte, relación y riesgo comercial. Puede incluir frecuencia de uso significativo, cumplimiento de hitos, número y gravedad de incidencias, satisfacción reciente, participación de usuarios clave, estado de pagos y proximidad de renovación.
+
+Los pesos deben validarse con resultados históricos. Una puntuación no es una verdad objetiva: sirve para priorizar revisión. Debe mostrar qué señales la explican y permitir que el equipo corrija datos erróneos.
+
+## 17. Churn: medir y comprender la salida
+
+Separar churn de clientes y churn de ingresos; también churn voluntario e involuntario. La tasa depende del período y denominador. En modelos de suscripción, conviene analizar churn bruto y neto cuando existen expansiones de ingresos.
+
+Para conocer causas, combinar encuesta de salida, entrevistas, registros de soporte y comportamiento previo. La razón declarada puede no ser la única causa; «precio» puede encubrir bajo uso o falta de valor.
+
+## 18. Customer Lifetime Value con supuestos explícitos
+
+Una aproximación sencilla para una suscripción estable puede ser:
+
+\[
+LTV \approx \frac{margen\ bruto\ mensual\ por\ cliente}{tasa\ mensual\ de\ churn}
+\]
+
+Esta aproximación supone margen y churn constantes, relación suficientemente estable y una estructura simplificada. No es adecuada sin ajustes cuando existen contratos anuales, cohortes diferentes, expansión, descuentos, costo de capital o alta variabilidad.
+
+Una estimación más completa suma los márgenes esperados de cada período y los descuenta según el tiempo y la probabilidad de permanencia. Se deben presentar escenarios conservador, base y favorable.
+
+## 19. Service Recovery: recuperar confianza después de un fallo
+
+Una recuperación eficaz combina reconocimiento del problema, explicación clara de lo ocurrido, solución concreta, plazo realista, seguimiento y aprendizaje de causa raíz.
+
+La compensación debe guardar relación con el daño y las condiciones del servicio. No sustituye corregir el proceso. Registrar el incidente permite identificar fallas repetidas.
+
+## 20. Diseño de un programa de fidelización
+
+Antes de crear puntos o premios, comprobar qué comportamiento se desea reconocer y si el programa crea valor incremental. Analizar costo de recompensas, margen de compras adicionales, frecuencia natural, facilidad de comprensión, uso y vencimiento de puntos, riesgo de fraude, tratamiento de datos y efecto sobre clientes que habrían comprado de todos modos.
+
+Un programa puede aumentar transacciones subsidiando compras que ya ocurrían. La evaluación debe estimar incrementalidad y rentabilidad, no solo afiliaciones.
+
+## 21. Ejercicio de retención
+
+Una empresa tiene 500 clientes al inicio del trimestre, adquiere 80 nuevos y termina con 470. Bajo una definición simple de cohorte inicial, los clientes retenidos son 470 - 80 = 390; la retención es 390/500 = 78 %. Esta cuenta supone que las altas se registran dentro del período y no hay ajustes especiales. Después se debe segmentar por cohorte, canal y tipo de cliente para encontrar dónde se concentra la pérdida.
