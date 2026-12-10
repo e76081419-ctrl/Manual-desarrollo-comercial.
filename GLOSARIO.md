@@ -76,3 +76,40 @@ Las definiciones se presentan para facilitar el estudio. Algunas metodologías t
 - **Modelo y realidad:** una herramienta simplifica la realidad y depende de supuestos.
 
 [Volver a la portada](./README.md) · [Índice general](./INDICE-GENERAL.md) · [Biblioteca avanzada](./biblioteca-avanzada/README.md).
+
+## 8. Herramientas visuales, procesos y experimentación
+
+- **BATNA:** mejor alternativa disponible si una negociación no termina en acuerdo.
+- **Blueprint de servicio:** mapa que conecta acciones del cliente, contacto visible, procesos internos y sistemas de apoyo.
+- **COM-B:** modelo que analiza la conducta mediante capacidad, oportunidad y motivación.
+- **Customer Journey Map:** representación de etapas, acciones, necesidades, emociones y puntos de contacto durante la experiencia.
+- **Dashboard:** tablero de indicadores organizado para monitorear una situación y apoyar decisiones.
+- **FODA / SWOT:** análisis de fortalezas y debilidades internas, y oportunidades y amenazas externas.
+- **Growth loop:** ciclo en el que el valor o la actividad de usuarios existentes contribuye a generar nuevos usuarios o actividad.
+- **Guardrail metric:** indicador de protección que alerta si una mejora en la métrica principal perjudica calidad, margen, privacidad o experiencia.
+- **Ishikawa:** diagrama de causa-efecto que organiza posibles causas de un problema.
+- **North Star Metric:** métrica central que representa valor entregado al usuario y orienta el trabajo del equipo.
+- **RACI:** matriz que aclara quién ejecuta (R), quién responde por el resultado (A), quién es consultado (C) y quién es informado (I).
+- **RICE:** marco de priorización que considera alcance, impacto, confianza y esfuerzo.
+- **Service Blueprint:** mapa operativo de un servicio que distingue interacciones visibles y procesos internos.
+- **SIPOC:** herramienta para delimitar proveedores, entradas, proceso, salidas y clientes.
+- **SPIN Selling:** método de preguntas de situación, problema, implicación y necesidad-beneficio.
+- **Stakeholder:** persona o grupo que influye en una decisión o recibe sus efectos.
+- **Test A/B:** experimento que compara dos variantes bajo un diseño de asignación definido.
+- **TOWS:** matriz que cruza fortalezas, debilidades, oportunidades y amenazas para formular alternativas estratégicas.
+- **Unit economics:** análisis de ingresos y costos asociados a una unidad económica, como cliente, pedido, usuario o servicio.
+- **Value Proposition Canvas:** herramienta para relacionar trabajos, dolores y beneficios del cliente con productos, aliviadores y creadores de valor.
+- **Voice of Customer (VoC):** conjunto de métodos para recoger, analizar y utilizar necesidades y percepciones de clientes.
+
+## 9. Cómo leer los diagramas del manual
+
+- **Flowchart:** secuencia de pasos y decisiones.
+- **Mindmap:** organización de conceptos alrededor de una idea central.
+- **Matriz:** comparación estructurada de criterios y alternativas.
+- **Journey map:** experiencia del usuario a través del tiempo.
+- **Blueprint:** relación entre experiencia visible y operación interna.
+- **Dashboard:** indicadores, tendencias y alertas para tomar decisiones.
+- **Ishikawa:** posibles causas de un problema.
+- **Árbol de métricas:** descomposición de un resultado en factores que conviene investigar.
+
+Los diagramas simplifican la realidad. Deben leerse junto con los supuestos, definiciones y explicaciones del capítulo.
