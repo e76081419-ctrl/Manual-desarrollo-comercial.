@@ -129,3 +129,41 @@ Las ventas suben 18 %, pero el margen cae 7 %. Descomponer por producto, canal, 
 - Kohavi, R., Tang, D. y Xu, Y. *Trustworthy Online Controlled Experiments*.
 
 [Volver a la biblioteca avanzada](./00-como-estudiar-y-usar-el-manual.md).
+
+## 14. Modelo de datos y definiciones consistentes
+
+Antes de construir un tablero, definir entidades, relaciones y nivel de detalle. Una tabla de pedidos puede tener varias líneas por pedido; unirla directamente con una tabla de interacciones puede duplicar ingresos si no se controla la granularidad.
+
+Documentar clave primaria, claves de relación, fecha de evento y fecha de registro, moneda y unidad, estado válido, reglas de deduplicación y tratamiento de cancelaciones y devoluciones. Una métrica correcta sobre una unión incorrecta sigue siendo incorrecta.
+
+## 15. Árbol de métricas y KPI accionables
+
+Un KPI debe conectarse con una decisión. Por ejemplo, ingresos puede descomponerse en clientes activos, frecuencia y valor medio. La conversión puede descomponerse por etapa. El margen puede descomponerse por precio, mezcla y costo.
+
+Un árbol ayuda a pasar del resultado a sus impulsores. No demuestra que cada impulsor cause el resultado; plantea una estructura que debe contrastarse.
+
+## 16. Análisis de variaciones
+
+Cuando una métrica cambia, investigar magnitud del cambio, período y estacionalidad, segmentos que explican la variación, cambios de mezcla, cambios en definiciones o captura, eventos externos e hipótesis alternativas.
+
+Ejemplo: el ticket medio aumenta, pero el número de pedidos cae. Puede haber un cambio hacia pedidos grandes, aumento de precio o pérdida de clientes pequeños. El promedio por sí solo no explica la situación.
+
+## 17. Pronóstico y evaluación
+
+Un modelo predictivo debe evaluarse fuera de la muestra utilizada para construirlo. Comparar pronóstico con resultado real y medir error con indicadores apropiados, como MAE o RMSE para variables continuas. Revisar sesgo sistemático y desempeño por segmento.
+
+No seleccionar un modelo únicamente por una métrica agregada. Un error pequeño en promedio puede ocultar errores importantes en períodos de alta demanda.
+
+## 18. Tableros que facilitan decisiones
+
+Un tablero operativo debe mostrar objetivo, resultado actual, línea base, meta, variación, tendencia, segmento, responsable, umbral de alerta y acción posible.
+
+Evitar indicadores sin dueño o que nadie revisa. Un gráfico atractivo sin decisión asociada es decoración, no gestión.
+
+## 19. Gobernanza y privacidad de datos
+
+Definir quién puede consultar, modificar, exportar y eliminar información. Aplicar minimización, control de acceso, retención limitada y registro de cambios. Los datos de clientes no deben copiarse a hojas personales o herramientas no autorizadas.
+
+## 20. Ejercicio de diagnóstico
+
+Las ventas mensuales aumentan 12 %, pero las reclamaciones aumentan 35 %. Segmenta por producto, canal, vendedor, causa y antigüedad de cliente. Comprueba si el crecimiento se concentró en una oferta con problemas operativos. Propón una métrica de protección para que el equipo no optimice ventas sacrificando calidad.
