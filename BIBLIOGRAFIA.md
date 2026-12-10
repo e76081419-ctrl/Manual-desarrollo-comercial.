@@ -155,3 +155,34 @@ La mención de un autor no significa que todos los modelos estén universalmente
 - Wiener, N. *The Human Use of Human Beings: Cybernetics and Society*. Automatización, control y responsabilidad social.
 
 **Nota sobre las frases destacadas:** las ideas atribuidas a autores dentro del manual se presentan como paráfrasis formativas, no como citas textuales. Para utilizarlas en trabajos académicos, consultar la obra original y verificar la formulación y edición.
+
+## 15. Fuentes de actualidad: IA comercial, agentes y ecosistemas internacionales (consulta: 10 de diciembre de 2026)
+
+### Investigación y tendencias
+- McKinsey. (2026, 16 de julio). [The future of B2B sales: How growth champions rewire their playbooks with AI](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-b2b-sales-how-growth-champions-rewire-their-playbooks-with-ai).
+- McKinsey. (2026, 28 de octubre). [Who wins when AI does the shopping? New evidence on agentic commerce](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/who-wins-when-ai-does-the-shopping-new-evidence-on-agentic-commerce).
+- Gartner. (2026, 18 de febrero). [Survey: Customer service leaders under pressure to implement AI](https://www.gartner.com/en/newsroom/press-releases/2026-02-18-gartner-survey-finds-ninety-one-percent-of-customer-service-leaders-under-pressure-to-implement-ai-in-2026).
+- Harvard Business Review. (2026, 17 de abril). [What China’s AI Agents Reveal About the Future of Commerce](https://hbr.org/2026/04/research-what-chinas-ai-agents-reveal-about-the-future-of-commerce).
+
+### Productos globales y estándares
+- OpenAI. (2026, 17 de noviembre). [Introducing ChatGPT for Sales](https://openai.com/index/introducing-chatgpt-for-sales/).
+- OpenAI. (2026, 10 de noviembre; actualización 19 de noviembre). [Introducing Businesses in ChatGPT](https://openai.com/index/introducing-businesses-chatgpt/).
+- Google. (2026, 19 de marzo). [AI shopping gets simpler with Universal Commerce Protocol updates](https://blog.google/products-and-platforms/products/shopping/ucp-updates/).
+- Salesforce. (2026, 6 de julio). [Agentforce Commerce release](https://www.salesforce.com/ap/news/press-releases/2026/07/06/as-ai-agents-transform-commerce-salesforce-unleashes-its-biggest-agentforce-commerce-release-yet/).
+- HubSpot. (2026, 16 de septiembre). [Fall 2026 Spotlight](https://www.hubspot.com/company-news/fall-26-spotlight).
+- Microsoft. (2026, 9 de diciembre). [Delivering the next wave of agentic business processes in Dynamics 365](https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365/).
+- Google Developers. [Universal Commerce Protocol](https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/).
+- W3C. (2026). [E-Commerce for Humans and AI Agents workshop report](https://www.w3.org/2026/ecommerce-agents/report.html).
+
+### China: comercio, modelos y marketing
+- Alibaba Group. (2026, 11 de mayo). [Alibaba Opens All of Taobao to Qwen AI](https://home.alibabagroup.com/en-US/document-1991231293551017984).
+- Alibaba Group. (2026, 17 de marzo). [Alibaba Launches Wukong](https://www.alibabagroup.com/en-US/document-1971078136456019968).
+- Alibaba Cloud. (2026, 14 de octubre). [QwenWork Unveiled E-Commerce Tool](https://www.alibabacloud.com/blog/qwenwork-unveiled-e-commerce-tool-to-help-merchants-in-china-boost-efficiency_603637).
+- ByteDance. [Products and Services](https://www.bytedance.com/products-services?locale=en).
+- Baidu. [General Business](https://ir.baidu.com/baidu-general-business/).
+- Tencent. (2026). [Corporate announcement and business information](https://www.tencent.com/wp-content/uploads/2026/10/c700_Joshua-PS-Publication-Announcement.pdf).
+- JD.com. (2026, 12 de noviembre). [2026 Singles' Day: AI, Services, and Omnichannel Retail](https://jdcorporateblog.com/jd-coms-2026-singles-day-grand-promotion-ai-services-and-omnichannel-retail/).
+- Kuaishou. (2026, noviembre). [Third Quarter 2026 Unaudited Financial Results](https://ir.kuaishou.com/news-releases/news-release-details/kuaishou-technology-announces-third-quarter-2026-unaudited/).
+- Gobierno de China / Xinhua. (2026, 19 de octubre). [Measures to boost technology-driven innovation in commerce](https://english.www.gov.cn/news/202610/19/content_WS6ad5dd29c6d00ca5f9a0dcad.html).
+
+**Criterio de lectura:** las páginas corporativas describen capacidades anunciadas por sus propios proveedores. Las métricas de éxito deben leerse con su metodología y no asumirse como resultados independientes. Cuando un producto se describe como beta, prototipo, vista previa o prueba por invitación, esa condición debe conservarse en cualquier análisis.
