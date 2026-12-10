@@ -150,3 +150,79 @@ Una prueba que eleve activación a 40 % sin empeorar retención produciría 400 
 - Reforge, materiales sobre growth loops y product-led growth.
 
 [Volver a la biblioteca avanzada](./00-como-estudiar-y-usar-el-manual.md).
+
+## 12. Growth accounting: entender de dónde viene el crecimiento
+
+El crecimiento de clientes activos puede descomponerse en:
+- clientes activos iniciales;
+- nuevos clientes;
+- clientes reactivados;
+- clientes perdidos.
+
+Por tanto, aumentar adquisición no es la única vía de crecimiento. Reactivar clientes puede ser útil, pero se debe investigar por qué abandonaron y si la solución actual es diferente.
+
+En ingresos recurrentes se puede analizar ingreso inicial, nueva venta, expansión, contracción y cancelación. Esta descomposición ayuda a descubrir si el crecimiento depende de nuevos contratos o de que los clientes existentes obtienen más valor.
+
+## 13. Métrica North Star y árbol de métricas
+
+Una North Star debe representar valor entregado, no simplemente actividad. Se descompone en factores que el equipo puede influir.
+
+Ejemplo didáctico para una plataforma de citas:
+- reservas atendidas;
+- usuarios que reservan;
+- frecuencia de reserva;
+- disponibilidad de proveedores;
+- tasa de asistencia;
+- cancelaciones.
+
+Una métrica principal necesita métricas de protección. Si se incrementan reservas a costa de elevar cancelaciones o reducir calidad, el crecimiento no es saludable.
+
+## 14. Viralidad y coeficiente de invitación
+
+El coeficiente viral simplificado puede expresarse como:
+
+\[
+K = invitaciones\ promedio\ por\ usuario \times tasa\ de\ conversión\ de\ invitaciones
+\]
+
+Si cada usuario envía en promedio 4 invitaciones y 10 % se convierten, K = 0.4. Esto significa que cada usuario genera, en promedio, 0.4 usuarios nuevos por esa vía; no implica crecimiento viral autosostenido.
+
+La medición debe considerar tiempo de ciclo, duplicados, calidad y retención de los usuarios invitados. Incentivar invitaciones sin consentimiento puede dañar la reputación y la privacidad.
+
+## 15. Experimentación: hipótesis y criterios de decisión
+
+Una hipótesis debe conectar intervención y mecanismo: «Si reducimos los campos del registro, aumentará la finalización porque disminuye el esfuerzo inicial». No basta escribir «probar un formulario nuevo».
+
+Definir antes:
+- población elegible;
+- unidad de aleatorización;
+- tratamiento y control;
+- métrica primaria;
+- métricas de protección;
+- duración;
+- tamaño de muestra;
+- exclusiones;
+- análisis;
+- regla de decisión.
+
+Una prueba estadísticamente detectable puede tener un efecto demasiado pequeño para ser comercialmente relevante. La diferencia mínima importante debe fijarse desde el negocio y el costo de implementación.
+
+## 16. Errores de experimentación
+
+- Cambiar muchas variables simultáneamente sin diseño factorial.
+- Detener la prueba al ver un resultado favorable.
+- Elegir la métrica después de conocer resultados.
+- Ignorar usuarios que no completan el proceso.
+- No considerar estacionalidad.
+- Analizar demasiados segmentos hasta encontrar uno favorable.
+- No registrar experimentos fallidos.
+
+Un experimento sin efecto también enseña: puede descartar un mecanismo, revelar que la fricción está en otro lugar o indicar que el segmento no responde a la intervención.
+
+## 17. Priorización responsable
+
+ICE y RICE ayudan a comparar oportunidades, pero las puntuaciones dependen de estimaciones. Registrar la evidencia detrás de impacto, alcance, confianza y esfuerzo. Incluir riesgo legal, privacidad, seguridad y reputación como filtros, no como un número que pueda compensarse con alto impacto.
+
+## 18. Ejercicio: identificar la restricción de crecimiento
+
+Una aplicación tiene muchas descargas, pocos usuarios que completan el registro y una retención baja entre quienes sí ingresan. No conviene ejecutar campañas adicionales de inmediato. Analizar el primer valor que ofrece, los errores del registro, el tiempo de configuración, la utilidad de la primera sesión y las razones de abandono. Formular una hipótesis para cada etapa y priorizar la restricción con evidencia.
