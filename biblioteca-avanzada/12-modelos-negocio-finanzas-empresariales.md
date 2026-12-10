@@ -183,3 +183,57 @@ El período de recuperación es útil, pero no considera por sí solo todos los 
 ## 21. Ejercicio integrado de descuento
 
 Una empresa vende 80 unidades a S/ 300, con costo variable de S/ 180 por unidad y costos fijos de S/ 6,000. Calcula ingreso, contribución y resultado. Después simula un descuento del 10 % manteniendo el costo variable. Determina cuántas unidades adicionales se necesitan para conservar la contribución anterior. Concluye si existe capacidad y demanda para ese aumento.
+
+## Atlas visual: modelo de negocio, rentabilidad y caja
+
+### Del modelo de negocio al estado financiero
+
+~~~mermaid
+flowchart TD
+ A[Propuesta y segmento] --> B[Precio y volumen]
+ B --> C[Ingresos]
+ C --> D[Costo de ventas y prestación]
+ D --> E[Utilidad bruta]
+ E --> F[Gastos operativos]
+ F --> G[Resultado operativo]
+ G --> H[Finanzas e impuestos]
+ H --> I[Resultado neto]
+ C --> J[Cuentas por cobrar]
+ D --> K[Inventario y cuentas por pagar]
+ J --> L[Flujo de caja]
+ K --> L
+~~~
+
+### Ciclo de conversión de efectivo
+
+~~~mermaid
+flowchart LR
+ A[Compra o inventario] --> B[Venta]
+ B --> C[Cuenta por cobrar]
+ C --> D[Cobro]
+ A --> E[Pago a proveedor]
+ D --> F[Caja liberada]
+ E --> F
+~~~
+
+La gestión del capital de trabajo busca equilibrar disponibilidad, riesgo y costo. No siempre conviene reducir días de pago si deteriora suministro o incumple acuerdos.
+
+### Matriz de viabilidad de un modelo
+
+| Dimensión | Pregunta | Evidencia |
+|---|---|---|
+| Deseabilidad | ¿El cliente lo necesita? | Entrevistas y comportamiento |
+| Factibilidad | ¿Podemos entregarlo? | Capacidad y procesos |
+| Viabilidad | ¿Puede generar retorno? | Margen y flujo de caja |
+| Resiliencia | ¿Soporta cambios? | Escenarios y proveedores |
+| Responsabilidad | ¿Respeta personas y entorno? | Riesgos y controles |
+
+### Dashboard financiero de dirección
+
+Separar resultados, liquidez y eficiencia: ingresos, margen bruto, contribución, EBITDA cuando sea pertinente, utilidad neta, flujo operativo, caja, capital de trabajo, días de cobro, inventario, deuda y cumplimiento presupuestario.
+
+### Cómo piensa un CFO
+
+Pregunta qué supuesto sostiene cada proyección, cuándo entra el efectivo, qué obligaciones se asumen y qué sucede si las ventas llegan tarde. No aprueba una inversión solo porque el retorno estimado sea alto: revisa incertidumbre, capacidad y alternativas.
+
+**Idea de Alfred Rappaport, en paráfrasis:** la creación de valor debe evaluarse por los flujos de caja futuros y el costo de capital, no únicamente por el crecimiento contable de ingresos.
