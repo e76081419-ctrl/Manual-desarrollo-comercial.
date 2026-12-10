@@ -423,3 +423,25 @@ Cuando la conversación se tensa:
 7. Pausar o retirarse si existe presión indebida, engaño o falta de condiciones para un acuerdo responsable.
 
 La meta no es «ganar la discusión», sino alcanzar un acuerdo claro y sostenible o reconocer que no existe una zona viable de acuerdo.
+
+### 6.39. Mini dashboard comercial con datos ficticios
+
+Este ejemplo muestra cómo se puede presentar un tablero de seguimiento. Las cifras son ilustrativas, no resultados de una empresa real.
+
+| KPI | Resultado del mes | Meta | Lectura |
+|---|---:|---:|---|
+| Contactos nuevos | 120 | 100 | Supera volumen |
+| Oportunidades calificadas | 48 | 50 | Calidad por revisar |
+| Propuestas enviadas | 30 | 35 | Puede existir fricción |
+| Ventas ganadas | 9 | 10 | Cerca de meta |
+| Margen promedio | 24 % | 28 % | Revisar descuentos y mezcla |
+
+~~~mermaid
+xychart-beta
+ x-axis ["Ene", "Feb", "Mar", "Abr", "May"]
+ y-axis "Ventas ganadas" 0 --> 15
+ bar [5, 7, 8, 6, 9]
+ line [6, 7, 8, 9, 10]
+~~~
+
+La lectura correcta no es «la venta aumentó, entonces todo va bien». Se debe revisar si las oportunidades son compatibles, por qué no avanzaron las propuestas, qué margen dejan los cierres y si el pronóstico es realista.
