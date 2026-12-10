@@ -1,0 +1,139 @@
+# Proyecto integrador: diagnóstico y rediseño del sistema comercial
+
+## Objetivo
+
+Aplicar los conocimientos del manual a una empresa real o caso documentado. El resultado debe ser un diagnóstico sustentado y un plan de mejora viable, no una colección de herramientas rellenadas.
+
+## Fase 1. Selección y delimitación
+
+Elegir una empresa, unidad de negocio o servicio. Definir:
+- País y mercado.
+- Actividad.
+- Oferta.
+- Segmento.
+- Alcance temporal.
+- Problema inicial.
+- Acceso a datos.
+
+Si la empresa es real, proteger información confidencial y obtener autorización para utilizar datos.
+
+## Fase 2. Comprensión del modelo de negocio
+
+Desarrollar Business Model Canvas. Explicar cada bloque y registrar qué elementos están comprobados y cuáles son hipótesis.
+
+Entregable: modelo de negocio y mapa de cadena de valor.
+
+## Fase 3. Investigación
+
+Definir problema de investigación, objetivos, preguntas, fuentes, participantes, muestra, instrumentos y limitaciones.
+
+Entregable: plan de investigación, entrevistas o encuesta, base de datos anonimizada y síntesis de hallazgos.
+
+## Fase 4. Análisis del mercado
+
+Aplicar:
+- PESTEL.
+- Cinco fuerzas de Porter.
+- Análisis de competidores.
+- Segmentación.
+- TAM/SAM/SOM con supuestos explícitos.
+
+No llenar matrices con frases genéricas. Cada conclusión debe incluir evidencia y consecuencia.
+
+## Fase 5. Psicología y proceso de compra
+
+Reconstruir el recorrido de compra, detonantes, criterios, objeciones, roles y riesgos percibidos. Utilizar entrevistas y datos observados.
+
+Entregable: mapa de comprador y Customer Journey.
+
+## Fase 6. Segmentación y posicionamiento
+
+Definir ICP o público objetivo, comparar segmentos y justificar selección. Formular propuesta de valor y posicionamiento.
+
+Entregable: matriz de segmentos, declaración de posicionamiento y pruebas necesarias.
+
+## Fase 7. Marketing y canales
+
+Diseñar mezcla de marketing, estrategia de contenidos, canales, campañas y plan de medición. Definir presupuesto y criterios para detener o ampliar acciones.
+
+Entregable: plan de marketing operativo.
+
+## Fase 8. Ventas y CRM
+
+Diseñar etapas, criterios de calificación, preguntas de diagnóstico, propuesta, seguimiento y registro en CRM.
+
+Entregable: proceso comercial, pipeline, fichas y guiones adaptados.
+
+## Fase 9. Experiencia y retención
+
+Mapear onboarding, soporte, reclamaciones, uso, renovación y abandono. Identificar indicadores de experiencia.
+
+Entregable: plan de experiencia y retención.
+
+## Fase 10. Economía
+
+Calcular ingresos, costos, margen, CAC, LTV cuando los datos lo permitan, payback y punto de equilibrio. Mostrar supuestos y escenarios.
+
+No estimar LTV con datos insuficientes sin advertirlo.
+
+## Fase 11. Operaciones y capacidad
+
+Mapear procesos, identificar restricciones y proponer mejoras. Revisar si la empresa puede cumplir el crecimiento esperado.
+
+Entregable: SIPOC, mapa de proceso y plan PDCA.
+
+## Fase 12. Tecnología e IA
+
+Identificar tareas repetitivas y casos de uso posibles. Evaluar datos, riesgos, costos, permisos y supervisión humana.
+
+Entregable: propuesta de automatización y matriz de riesgos.
+
+## Fase 13. Hoja de ruta
+
+Priorizar iniciativas con impacto, costo, esfuerzo, riesgo y dependencias.
+
+| Iniciativa | Responsable | Plazo | Indicador | Línea base | Meta | Riesgo |
+|---|---|---|---|---|---|---|
+| Mejora 1 | Definir | Definir | Definir | Medir | Justificar | Evaluar |
+| Mejora 2 | Definir | Definir | Definir | Medir | Justificar | Evaluar |
+| Mejora 3 | Definir | Definir | Definir | Medir | Justificar | Evaluar |
+
+## Estructura del informe final
+
+1. Resumen ejecutivo.
+2. Descripción de la empresa.
+3. Problema y objetivos.
+4. Metodología.
+5. Hallazgos y evidencia.
+6. Diagnóstico.
+7. Alternativas evaluadas.
+8. Estrategia seleccionada.
+9. Plan de implementación.
+10. Presupuesto y economía.
+11. Indicadores y seguimiento.
+12. Riesgos y limitaciones.
+13. Conclusiones.
+14. Bibliografía.
+15. Anexos.
+
+## Rúbrica
+
+| Criterio | Peso |
+|---|---:|
+| Calidad de investigación | 15 % |
+| Análisis de mercado y competencia | 10 % |
+| Comprensión del comprador | 10 % |
+| Propuesta de valor y posicionamiento | 10 % |
+| Marketing y adquisición | 10 % |
+| Ventas y CRM | 10 % |
+| Retención y experiencia | 10 % |
+| Economía y viabilidad | 10 % |
+| Operaciones y tecnología | 5 % |
+| Coherencia y calidad del informe | 10 % |
+| **Total** | **100 %** |
+
+## Criterio de excelencia
+
+Un trabajo sobresaliente no es el que contiene más matrices. Es el que identifica el problema correcto, utiliza métodos adecuados, interpreta evidencia con rigor, compara alternativas, reconoce incertidumbre y presenta una estrategia que la empresa puede ejecutar y medir.
+
+[Volver a la biblioteca avanzada](./00-como-estudiar-y-usar-el-manual.md).
