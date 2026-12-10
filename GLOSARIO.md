@@ -1,72 +1,78 @@
-# Glosario de desarrollo comercial
+# Glosario de desarrollo comercial y empresarial
 
-Las definiciones se presentan en el contexto de este manual. Algunos términos pueden tener variantes según industria o metodología.
+Las definiciones se presentan para facilitar el estudio. Algunas metodologías tienen variantes y las empresas deben documentar sus propias definiciones operativas.
 
 | Término | Definición |
 |---|---|
-| Adopción | Uso efectivo de una solución por parte de sus usuarios. |
-| Alianza estratégica | Cooperación entre organizaciones para objetivos compartidos. |
-| Análisis de cohortes | Comparación de grupos que comparten una característica o período de inicio. |
+| AARRR | Marco de métricas de adquisición, activación, retención, ingresos y recomendación. |
+| AIDA | Estructura de comunicación: atención, interés, deseo y acción. |
+| Atribución | Método para asignar crédito a interacciones que preceden a una conversión. |
 | B2B | Relación comercial entre organizaciones. |
 | B2B2C | Modelo en el que una empresa llega al consumidor mediante otra organización. |
-| B2C | Relación comercial de una empresa con consumidores individuales. |
-| BANT | Marco de calificación basado en presupuesto, autoridad, necesidad y tiempo. |
+| B2C | Relación comercial con consumidores individuales. |
+| BANT | Calificación por presupuesto, autoridad, necesidad y tiempo. |
 | BATNA | Mejor alternativa disponible si no se alcanza un acuerdo. |
-| Benchmarking | Comparación sistemática de prácticas o resultados con referentes. |
+| BCG | Matriz de cartera basada en crecimiento de mercado y participación relativa. |
+| Blueprint | Mapa que relaciona acciones del cliente, puntos visibles y procesos internos del servicio. |
+| Brand equity | Valor asociado a una marca desde la perspectiva del mercado. |
 | Buyer Persona | Representación investigada de un tipo de comprador. |
 | CAC | Costo de adquisición de clientes. |
-| Canal | Medio o intermediario que permite comunicar, vender o entregar una oferta. |
-| Churn | Abandono de clientes o ingresos recurrentes durante un período. |
-| Ciclo de venta | Tiempo y etapas desde el inicio de una oportunidad hasta su cierre. |
-| Cliente ideal / ICP | Perfil de organización con alta compatibilidad con una oferta. |
+| CBBE | Modelo de valor de marca basado en el consumidor, asociado a Keller. |
+| Churn | Pérdida de clientes o ingresos recurrentes durante un período. |
+| Cohorte | Grupo de clientes que comparte una fecha o característica de origen. |
+| Copywriting | Redacción estratégica de mensajes para informar y facilitar una acción. |
+| CRO | Optimización sistemática de la tasa de conversión. |
+| CSAT | Medida de satisfacción respecto de una experiencia o interacción. |
+| CES | Medida del esfuerzo percibido para completar una tarea. |
 | Customer Journey | Recorrido y experiencia del cliente en sus interacciones. |
-| Customer Success | Gestión orientada a que el cliente alcance resultados con la solución contratada. |
-| Demanda | Disposición y capacidad de adquirir un bien o servicio bajo determinadas condiciones. |
-| Desarrollo de negocios | Identificación y desarrollo de oportunidades de crecimiento y creación de valor. |
-| Diferenciación | Característica o resultado que distingue una oferta de alternativas. |
-| Elasticidad | Sensibilidad de una variable, como cantidad demandada, ante cambios en otra. |
-| Embudo de ventas | Representación de etapas de avance de oportunidades hacia una compra. |
-| Generación de demanda | Actividades que desarrollan conocimiento e interés en una necesidad o solución. |
-| Go-to-Market | Estrategia para llevar una oferta a un mercado y facilitar su adopción. |
-| Influenciador | Participante que condiciona o recomienda una decisión de compra. |
-| Inteligencia comercial | Conversión de información de mercado en decisiones y acciones comerciales. |
-| LTV | Valor económico estimado de la relación con un cliente durante su permanencia. |
-| Lead | Contacto que puede convertirse en una oportunidad; su nivel de calificación depende del criterio definido. |
-| Margen de contribución | Ingresos menos costos variables atribuibles. |
-| Mercado objetivo | Segmento que la empresa decide priorizar. |
-| MEDDIC | Marco de calificación de ventas complejas basado en métricas, comprador económico, criterios, proceso, problema y champion. |
-| MQL | Contacto que cumple criterios definidos por marketing. |
-| Necesidad | Carencia, dificultad o resultado que una persona u organización busca atender. |
-| NPS | Indicador de disposición declarada a recomendar una organización o servicio. |
-| Onboarding | Proceso de incorporación y puesta en marcha de un cliente. |
-| Oferta | Bien o servicio disponible para atender una necesidad. |
-| Pipeline | Conjunto organizado de oportunidades comerciales abiertas. |
+| Customer Success | Gestión orientada a que el cliente alcance resultados con una solución. |
+| ELM | Modelo de probabilidad de elaboración con rutas central y periférica de persuasión. |
+| Elasticidad precio | Sensibilidad porcentual de la cantidad demandada ante cambios porcentuales de precio. |
+| Embudo | Representación de etapas por las que avanzan contactos u oportunidades. |
+| ERRC | Marco de océano azul: eliminar, reducir, incrementar y crear. |
+| FAB | Estructura que conecta características, ventajas y beneficios. |
+| FODA | Análisis de fortalezas, oportunidades, debilidades y amenazas. |
+| Growth loop | Ciclo en el que una acción genera resultados que alimentan nuevas acciones de crecimiento. |
+| ICP | Perfil de organización que presenta alta compatibilidad con una oferta B2B. |
+| ICE | Priorización por impacto, confianza y facilidad. |
+| KPI | Indicador clave de desempeño vinculado a un objetivo. |
+| LTV | Valor económico estimado de la relación con un cliente. |
+| MEDDIC | Calificación de ventas complejas por métricas, comprador económico, criterios, proceso, problema y champion. |
+| NPS | Indicador de disposición declarada a recomendar. |
+| OKR | Sistema de objetivos y resultados clave. |
+| Onboarding | Proceso de incorporación y puesta en marcha del cliente. |
+| PESTEL | Análisis del entorno político, económico, social, tecnológico, ecológico y legal. |
+| PLG | Enfoque de crecimiento en el que el producto desempeña un papel central en adquisición y expansión. |
+| Poka-Yoke | Mecanismo diseñado para prevenir errores o hacerlos evidentes. |
 | Posicionamiento | Lugar que ocupa una oferta en la percepción del público frente a alternativas. |
-| Prospección | Identificación e inicio de contacto con posibles compradores. |
-| Propuesta de valor | Explicación del beneficio relevante que una oferta busca entregar a un segmento. |
-| Retención | Proporción de clientes que permanecen durante un período definido. |
-| RFM | Método de análisis por recencia, frecuencia y valor monetario de compras. |
-| Segmentación | División de un mercado en grupos con características relevantes compartidas. |
-| SQL | Oportunidad aceptada para gestión comercial bajo criterios acordados. |
+| Prospect Theory | Teoría de decisión bajo riesgo basada en puntos de referencia y evaluación asimétrica de pérdidas y ganancias. |
+| RAG | Generación aumentada por recuperación de información. |
+| RFM | Análisis de clientes por recencia, frecuencia y valor monetario. |
+| RICE | Priorización por alcance, impacto, confianza y esfuerzo. |
+| ROAS | Ingresos atribuidos a publicidad divididos entre gasto publicitario; no equivale a beneficio. |
+| SAM | Parte del mercado total que una oferta puede atender por cobertura y características. |
+| SEO | Optimización para mejorar visibilidad orgánica en buscadores. |
+| SEM | Marketing en buscadores, frecuentemente asociado a campañas pagadas. |
+| SIPOC | Mapa de proveedores, entradas, proceso, salidas y clientes. |
+| SOM | Porción del mercado disponible que se espera captar razonablemente. |
+| SPIN | Preguntas de situación, problema, implicación y necesidad-beneficio. |
+| STP | Segmentación, selección del mercado objetivo y posicionamiento. |
 | TAM | Mercado total potencial de una categoría. |
-| SAM | Parte del mercado que una oferta puede atender por alcance y características. |
-| SOM | Parte del mercado disponible que se espera captar razonablemente. |
-| SPIN Selling | Enfoque de preguntas de situación, problema, implicación y necesidad-beneficio. |
-| Statu quo | Preferencia por mantener la situación existente. |
-| Sustituto | Alternativa diferente que resuelve una necesidad similar. |
-| Ticket promedio | Ingreso medio por transacción bajo un período definido. |
-| Upselling | Oferta de una versión superior o ampliada pertinente. |
-| Cross-selling | Oferta de productos o servicios complementarios pertinentes. |
+| TOWS | Matriz que cruza factores FODA para formular opciones estratégicas. |
+| TPB | Teoría del comportamiento planificado de Ajzen. |
+| VRIO | Análisis de recursos por valor, rareza, imitabilidad y organización. |
 | Win rate | Proporción de oportunidades elegibles que se ganan. |
 | ZOPA | Zona de posible acuerdo entre límites aceptables de negociación. |
 
-## Distinciones esenciales
+## Distinciones importantes
 
-- **Lead y prospecto:** un lead es un contacto registrado; prospecto suele implicar que existe una evaluación inicial de compatibilidad. Las definiciones internas deben documentarse.
-- **Cliente y usuario:** el cliente paga o contrata; el usuario utiliza. Pueden ser la misma persona.
-- **Ingreso y beneficio:** el ingreso no descuenta todos los costos.
+- **Marketing y publicidad:** la publicidad es una herramienta; marketing también comprende investigación, producto, precio, canales y experiencia.
+- **Marca e identidad visual:** la identidad visual es un componente; la marca incluye asociaciones y experiencias.
+- **Lead y oportunidad:** un contacto no es automáticamente una oportunidad calificada.
+- **Ingreso y rentabilidad:** facturar no demuestra que exista beneficio.
+- **ROAS y ROI:** ROAS compara ingresos atribuidos con gasto publicitario; ROI requiere considerar costos y retorno neto.
+- **Correlación y causalidad:** una relación observada no prueba que una variable provoque otra.
 - **Satisfacción y retención:** una evaluación positiva no garantiza continuidad.
-- **Interés y demanda:** el interés no demuestra capacidad y disposición de compra.
-- **Métrica y objetivo:** una métrica describe; un objetivo define un resultado deseado.
+- **Modelo y realidad:** una herramienta simplifica la realidad y depende de supuestos.
 
-[Volver a la portada](./README.md) · [Índice general](./INDICE-GENERAL.md).
+[Volver a la portada](./README.md) · [Índice general](./INDICE-GENERAL.md) · [Biblioteca avanzada](./biblioteca-avanzada/README.md).
