@@ -272,3 +272,13 @@ Una persona experimentada no pregunta únicamente cuánto vendimos. Pregunta qu�
 ### 6. Experimento de validación del modelo
 
 Antes de invertir en una operación completa, probar una hipótesis de alto riesgo: por ejemplo, que un segmento pagará por mantenimiento preventivo. Realizar entrevistas, presentar una oferta concreta, medir solicitudes de piloto y comprobar disposición real de pago. Una opinión favorable no equivale a una compra.
+
+### 1.7. Matriz FODA de cuatro cuadrantes
+
+| **Fortalezas: interno y favorable** | **Debilidades: interno y desfavorable** |
+|---|---|
+| Capacidades técnicas, reputación, recursos, procesos sólidos | Falta de datos, baja capacidad, costos altos, dependencia |
+| **Oportunidades: externo y favorable** | **Amenazas: externo y desfavorable** |
+| Nuevas necesidades, tecnología, alianzas, cambios de mercado | Competencia, regulación, sustitutos, cambios de costos |
+
+La matriz se convierte en estrategia al cruzar los cuadrantes: FO, DO, FA y DA. Cada combinación debe producir una iniciativa concreta, un responsable y un indicador. No confundir una oportunidad externa con una fortaleza interna.
