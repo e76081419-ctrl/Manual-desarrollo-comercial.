@@ -1,0 +1,141 @@
+# Modelos de negocio y finanzas para decisiones comerciales
+
+## 1. Por qué el área comercial debe comprender finanzas
+
+Una estrategia puede aumentar ventas y destruir valor si los costos, descuentos, inventarios, plazos de cobro o necesidades de capital no se comprenden. La dirección comercial debe saber cómo una decisión afecta ingresos, margen, caja y riesgo.
+
+## 2. Business Model Canvas
+
+El Business Model Canvas representa nueve bloques:
+1. Segmentos de clientes.
+2. Propuesta de valor.
+3. Canales.
+4. Relaciones con clientes.
+5. Fuentes de ingresos.
+6. Recursos clave.
+7. Actividades clave.
+8. Socios clave.
+9. Estructura de costos.
+
+Su función es visualizar hipótesis y coherencia. No demuestra viabilidad por sí solo; cada bloque requiere evidencia.
+
+## 3. Lean Canvas
+
+Lean Canvas adapta el análisis a emprendimientos con alta incertidumbre y enfatiza problema, segmentos, propuesta única, solución, canales, ingresos, costos, métricas clave y ventaja difícil de copiar.
+
+Puede ayudar a formular hipótesis iniciales, pero no sustituye entrevistas, experimentos ni análisis financiero.
+
+## 4. Ingresos y reconocimiento
+
+Ingreso, facturación y cobro no siempre ocurren al mismo tiempo. Una venta a crédito puede reconocerse como ingreso bajo criterios contables aplicables, aunque el efectivo llegue después.
+
+Por eso se deben separar:
+- Ventas o ingresos.
+- Cuentas por cobrar.
+- Cobros.
+- Devoluciones y descuentos.
+- Impuestos.
+- Costos de prestación.
+- Gastos operativos.
+
+## 5. Estado de resultados y flujo de caja
+
+El estado de resultados muestra ingresos, costos, gastos y resultado durante un período. El flujo de caja muestra entradas y salidas de efectivo.
+
+Una empresa puede mostrar utilidad y tener problemas de liquidez si cobra tarde, mantiene mucho inventario o paga proveedores antes de cobrar.
+
+## 6. Capital de trabajo y ciclo de conversión de efectivo
+
+El ciclo de conversión de efectivo aproxima el tiempo entre pagar recursos operativos y recuperar efectivo de clientes.
+
+Una forma común:
+**CCC = días de inventario + días de cuentas por cobrar - días de cuentas por pagar.**
+
+Un ciclo más largo puede aumentar necesidad de financiamiento. Las definiciones exactas deben adaptarse al modelo y a los estados financieros.
+
+## 7. Economía unitaria
+
+Analizar por cliente, pedido, proyecto o suscripción:
+- Ingreso neto.
+- Costos variables.
+- Margen de contribución.
+- CAC.
+- Costo de soporte.
+- Retención.
+- Reembolso o morosidad.
+- Capital requerido.
+
+No se debe usar un promedio general cuando los segmentos tienen economías muy diferentes.
+
+## 8. Modelo de ingresos y riesgos
+
+| Modelo | Cómo ingresa dinero | Riesgo que debe evaluarse |
+|---|---|---|
+| Venta unitaria | Pago por transacción | Variabilidad de demanda |
+| Suscripción | Pago periódico | Churn y costo de servicio |
+| Comisión | Porcentaje o tarifa por operación | Volumen y dependencia del mercado |
+| Licencia | Derecho de uso | Renovación y cumplimiento |
+| Proyecto | Precio por alcance | Cambios y desviación de horas |
+| Alquiler | Pago por período | Utilización, mantenimiento y activos |
+
+## 9. Presupuesto comercial
+
+Un presupuesto debe separar:
+- Publicidad.
+- Personal y comisiones.
+- Tecnología.
+- Producción de contenido.
+- Eventos.
+- Distribución.
+- Investigación.
+- Capacitación.
+- Atención y retención.
+
+Para cada partida se define objetivo, responsable, período, costo, resultado esperado y regla de revisión.
+
+## 10. Pronóstico de ventas
+
+Puede elaborarse por:
+- Historial y estacionalidad.
+- Pipeline ponderado.
+- Capacidad operativa.
+- Segmentos y canales.
+- Escenarios.
+
+El pipeline ponderado multiplica valor de oportunidad por probabilidad estimada, pero esa probabilidad debe basarse en datos históricos y etapas definidas. No equivale a dinero garantizado.
+
+## 11. Escenarios
+
+Un modelo debe contemplar escenario base, favorable y adverso. Cambiar variables como volumen, precio, conversión, churn, costo de adquisición, margen y plazo de cobro permite observar sensibilidad.
+
+No se debe modificar todas las variables arbitrariamente; registrar qué supuesto cambia y por qué.
+
+## 12. Ejemplo integrado
+
+Una empresa vende un servicio por S/ 500. Sus costos variables son S/ 220. El margen de contribución es S/ 280. Tiene costos fijos de S/ 14,000 mensuales.
+
+Punto de equilibrio aproximado = 14,000 / 280 = 50 servicios al mes.
+
+Si ofrece 10 % de descuento, el precio baja a S/ 450. Si los costos variables permanecen en S/ 220, el margen baja a S/ 230. El nuevo punto de equilibrio = 14,000 / 230 ≈ 61 servicios.
+
+El descuento exige aproximadamente 22 % más servicios para cubrir los mismos costos fijos, bajo estos supuestos. El ejemplo muestra por qué no debe ofrecerse descuento sin calcular su impacto.
+
+## 13. Riesgos y controles
+
+- Ventas a crédito sin evaluación.
+- Concentración en pocos clientes.
+- Inventario excesivo.
+- Descuentos no autorizados.
+- Costos de servicio no registrados.
+- Comisiones que premian ventas no rentables.
+- Pronósticos basados en oportunidades no calificadas.
+
+## 14. Referencias
+
+- Osterwalder, A. y Pigneur, Y. *Business Model Generation*.
+- Maurya, A. *Running Lean*.
+- Horngren, C. T. et al. *Cost Accounting: A Managerial Emphasis*.
+- Ross, S. A., Westerfield, R. y Jordan, B. D. *Fundamentals of Corporate Finance*.
+- Atrill, P. y McLaney, E. *Accounting and Finance for Non-Specialists*.
+
+[Volver a la biblioteca avanzada](./00-como-estudiar-y-usar-el-manual.md).
