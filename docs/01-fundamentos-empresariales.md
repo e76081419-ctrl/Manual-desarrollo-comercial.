@@ -188,3 +188,87 @@ La viabilidad requiere comprobar cuántas flotas existen en la zona, cuánto pag
 - ¿Qué segmento tiene mejor relación entre ingreso y costo de servir?
 - ¿Qué ocurriría si el volumen creciera 50 %?
 - ¿Qué promesa comercial debería modificarse si la capacidad no alcanza?
+
+## Laboratorio visual: comprender la empresa como un sistema
+
+### 1. Mapa del sistema de creación y captura de valor
+
+~~~mermaid
+flowchart LR
+ A[Necesidad del mercado] --> B[Propuesta de valor]
+ B --> C[Marketing y ventas]
+ C --> D[Entrega y operaciones]
+ D --> E[Experiencia del cliente]
+ E --> F[Retención y recomendación]
+ F --> G[Ingresos y aprendizaje]
+ G --> H[Inversión y capacidades]
+ H --> D
+ G --> B
+~~~
+
+La empresa no crea valor únicamente cuando vende. Lo crea cuando identifica una necesidad, diseña una respuesta, la comunica, la entrega y aprende de la experiencia. Los ingresos permiten sostener y mejorar las capacidades.
+
+### 2. Mapa mental del modelo de negocio
+
+~~~mermaid
+mindmap
+  root((Modelo de negocio))
+    Cliente
+      Segmento
+      Necesidad
+      Decisor
+      Usuario
+    Valor
+      Problema resuelto
+      Beneficio
+      Diferencia
+      Evidencia
+    Entrega
+      Actividades
+      Recursos
+      Socios
+      Canales
+    Economía
+      Ingresos
+      Costos
+      Margen
+      Caja
+    Sostenibilidad
+      Riesgos
+      Capacidades
+      Impacto
+      Aprendizaje
+~~~
+
+### 3. Diagnóstico FODA / SWOT: de la lista a la decisión
+
+| Dimensión | Pregunta correcta | Ejemplo ilustrativo |
+|---|---|---|
+| Fortalezas | ¿Qué capacidad interna está demostrada? | Equipo técnico con experiencia certificada |
+| Oportunidades | ¿Qué cambio externo puede aprovecharse? | Crece la demanda de trazabilidad |
+| Debilidades | ¿Qué limitación interna reduce el desempeño? | No existe registro único de clientes |
+| Amenazas | ¿Qué factor externo puede perjudicar? | Competidor con mayor cobertura |
+
+El FODA no es una colección de adjetivos. Después de completarlo, construir estrategias cruzadas: FO (usar fortalezas para aprovechar oportunidades), DO (corregir debilidades), FA (reducir amenazas con capacidades) y DA (proteger continuidad).
+
+### 4. Tablero de dirección empresarial
+
+| Dimensión | Indicador ilustrativo | Qué pregunta responde |
+|---|---|---|
+| Mercado | Participación o clientes nuevos | ¿Llegamos al mercado elegido? |
+| Cliente | Retención y reclamaciones | ¿La propuesta sigue siendo valiosa? |
+| Operación | Entrega a tiempo y retrabajo | ¿Podemos cumplir lo prometido? |
+| Finanzas | Margen de contribución y caja | ¿El modelo es sostenible? |
+| Personas | Competencias y rotación | ¿Tenemos capacidad para ejecutar? |
+
+Cada KPI necesita definición, línea base, responsable, frecuencia y acción si se desvía.
+
+### 5. Cómo piensa una persona con experiencia en dirección
+
+Una persona experimentada no pregunta únicamente cuánto vendimos. Pregunta qué segmento produjo esas ventas, qué margen dejaron, si operaciones pudo cumplir la promesa, cuánto tardó en cobrarse y si el cliente volverá. Conecta variables que suelen analizarse por separado.
+
+**Idea de Peter Drucker, en paráfrasis:** la gestión debe partir del propósito de crear clientes y comprender qué valoran. La pregunta práctica es qué valor reconoce el cliente y cómo se entregará de manera sostenible.
+
+### 6. Experimento de validación del modelo
+
+Antes de invertir en una operación completa, probar una hipótesis de alto riesgo: por ejemplo, que un segmento pagará por mantenimiento preventivo. Realizar entrevistas, presentar una oferta concreta, medir solicitudes de piloto y comprobar disposición real de pago. Una opinión favorable no equivale a una compra.
