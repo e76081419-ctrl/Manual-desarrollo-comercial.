@@ -106,12 +106,12 @@ Para cada modelo, responder:
 
 Los capítulos ahora incorporan diagramas de proceso, mapas mentales, matrices FODA/TOWS, mapas de experiencia del cliente, Service Blueprints, árboles de métricas, tableros KPI, hojas de negociación, experimentos y ejercicios de pensamiento profesional.
 
-- [Marketing estratégico: cascada estratégica, FODA y Ansoff](./biblioteca-avanzada/01-marketing-estrategico-metodos.md)
+- [Marketing estratégico: PESTEL, FODA/TOWS, Ansoff, BCG y ERRC](./biblioteca-avanzada/01-marketing-estrategico-metodos.md)
 - [Psicología: COM-B, conducta y experimentos éticos](./biblioteca-avanzada/02-psicologia-comportamiento-persuasion.md)
 - [Investigación: diseño, muestreo y evidencia](./biblioteca-avanzada/03-investigacion-mercado-metodos.md)
 - [Marca: identidad, posicionamiento y auditoría](./biblioteca-avanzada/04-marca-posicionamiento-branding.md)
 - [Marketing digital: embudo, canales y medición](./biblioteca-avanzada/05-marketing-digital-canales-conversion.md)
-- [Ventas y negociación: conversación, BATNA, SPIN y práctica de labia](./biblioteca-avanzada/06-metodologias-ventas-negociacion.md)
+- [Ventas y negociación: SPIN, BATNA, objeciones, PREP y práctica de labia durante 30 días](./biblioteca-avanzada/06-metodologias-ventas-negociacion.md)
 - [Precios: arquitectura, margen y experimentos](./biblioteca-avanzada/07-estrategia-precios-economia-unitaria.md)
 - [CRM: Customer Journey, Blueprint y churn](./biblioteca-avanzada/08-crm-retencion-experiencia-clientes.md)
 - [Growth: bucles, North Star y experimentación](./biblioteca-avanzada/09-growth-experimentacion-y-product-led.md)
