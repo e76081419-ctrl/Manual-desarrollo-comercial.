@@ -186,3 +186,9 @@ La mención de un autor no significa que todos los modelos estén universalmente
 - Gobierno de China / Xinhua. (2026, 19 de octubre). [Measures to boost technology-driven innovation in commerce](https://english.www.gov.cn/news/202610/19/content_WS6ad5dd29c6d00ca5f9a0dcad.html).
 
 **Criterio de lectura:** las páginas corporativas describen capacidades anunciadas por sus propios proveedores. Las métricas de éxito deben leerse con su metodología y no asumirse como resultados independientes. Cuando un producto se describe como beta, prototipo, vista previa o prueba por invitación, esa condición debe conservarse en cualquier análisis.
+
+## 16. Fuentes complementarias: comercio agéntico y pruebas de producto en China (noviembre de 2026)
+
+- 36Kr. (2026, noviembre). [Doubao Shopping: evaluación de recomendación de productos y experiencia de compra](https://eu.36kr.com/en/p/4096118265288328). Reporte de prueba de producto; conservar las limitaciones observadas y el estado de prueba limitada.
+- Ebrun. (2026, 25 de noviembre). [Doubao App beta tests “Doubao Shopping” feature](https://english.ebrun.com/20261125/722997.shtml).
+- Alibaba Group. (2026, 27 de marzo). [Tmall Deepens Brand Investment and Rolls Out Agentic Capabilities for Merchants](https://home.alibabagroup.com/en-US/document-1975267612359131136).
