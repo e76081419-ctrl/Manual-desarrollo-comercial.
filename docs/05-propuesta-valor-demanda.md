@@ -207,3 +207,72 @@ Una campaña que produce menos contactos, pero más clientes rentables, puede se
 ### 5.19. Ejercicio: propuesta y evidencia
 
 Elige una empresa real. Escribe una propuesta de valor de una sola oración. Luego descompón cada afirmación y señala qué evidencia se necesita para sostenerla. Identifica una afirmación que debería eliminarse porque la empresa no puede demostrarla.
+
+## Laboratorio visual: traducir necesidades en valor comprobable
+
+### 5.20. Value Proposition Canvas
+
+~~~mermaid
+flowchart LR
+ subgraph C[Perfil del cliente]
+  J[Trabajos o tareas]
+  P[Dolores y obstáculos]
+  G[Beneficios buscados]
+ end
+ subgraph V[Mapa de valor]
+  S[Productos y servicios]
+  R[Aliviadores de dolores]
+  E[Creadores de beneficios]
+ end
+ J --> S
+ P --> R
+ G --> E
+ S --> F[Ajuste problema-solución]
+ R --> F
+ E --> F
+~~~
+
+El ajuste no se declara porque el equipo lo considere atractivo. Se demuestra cuando los clientes reconocen el problema, prueban la solución, la utilizan y muestran disposición a pagar o continuar.
+
+### 5.21. Escalera de valor: función, ventaja, beneficio y prueba
+
+| Nivel | Ejemplo de software de inventario |
+|---|---|
+| Función | Registra entradas y salidas |
+| Ventaja | Centraliza movimientos |
+| Beneficio | Facilita detectar diferencias |
+| Resultado esperado | Mejor control del inventario |
+| Prueba necesaria | Piloto con comparación antes/después |
+
+### 5.22. Proceso para construir una propuesta
+
+~~~mermaid
+flowchart TD
+ A[Investigar al cliente] --> B[Priorizar problema]
+ B --> C[Definir resultado buscado]
+ C --> D[Diseñar solución]
+ D --> E[Identificar diferencia]
+ E --> F[Reunir evidencia]
+ F --> G[Probar con clientes]
+ G --> H[Reformular y validar]
+~~~
+
+### 5.23. Arquitectura de mensajes por etapa
+
+| Etapa | Mensaje central | Evidencia adecuada |
+|---|---|---|
+| Reconoce el problema | Qué dificultad existe | Datos y explicación |
+| Busca solución | Qué opciones tiene | Guías y criterios |
+| Compara proveedores | Qué diferencia ofrece la empresa | Demostración y casos |
+| Decide | Qué incluye, cuánto cuesta y qué riesgo asume | Propuesta y condiciones |
+| Usa | Cómo obtener el resultado | Onboarding y soporte |
+
+### 5.24. Experimento de propuesta de valor
+
+Preparar dos versiones de mensaje que expresen beneficios diferentes, pero verdaderos. Asignar públicos comparables y medir no solo clics, sino consultas calificadas, reuniones, ventas, margen y calidad de clientes.
+
+### 5.25. Cómo piensa un profesional de producto y marketing
+
+No se enamora de la solución; se concentra en comprender el problema. Si la gente no compra, revisa si el problema importa, si la oferta se entiende, si el beneficio es creíble y si existe una alternativa más sencilla.
+
+**Idea de Clayton Christensen, en paráfrasis:** las personas «contratan» productos y servicios para avanzar en una situación concreta. Investigar ese progreso ayuda a comprender competidores que no parecen pertenecer a la misma categoría.
