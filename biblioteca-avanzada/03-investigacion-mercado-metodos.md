@@ -317,3 +317,105 @@ Cada hallazgo debe contener:
 - siguiente acción de validación.
 
 No presentar porcentajes sin denominador. «El 60 % está insatisfecho» requiere explicar cuántas personas respondieron, a quiénes representan, qué pregunta se hizo y cuándo.
+
+## 15. Cómo formular un problema de investigación sólido
+
+Un problema útil contiene población, fenómeno, contexto y decisión. Por ejemplo: «La empresa no sabe por qué las pequeñas clínicas que solicitan una demostración no contratan el sistema de citas». Esto delimita un grupo y un comportamiento.
+
+A partir de allí se pueden formular objetivos:
+- describir las etapas de evaluación;
+- identificar objeciones frecuentes;
+- comparar conversiones por tamaño de clínica;
+- estimar la importancia de integración, precio y soporte;
+- proponer una prueba para reducir fricción.
+
+Evitar objetivos que ya presuponen la causa, como «demostrar que el precio es demasiado alto». La investigación debe permitir que la hipótesis resulte falsa.
+
+## 16. Validez, confiabilidad y calidad de medición
+
+La **validez** pregunta si el instrumento mide el concepto que se pretende medir. Una encuesta de satisfacción que solo pregunta por rapidez no representa toda la experiencia.
+
+La **confiabilidad** se relaciona con la consistencia de la medición. Un instrumento puede producir resultados consistentes y, aun así, medir el concepto equivocado.
+
+La **validez de contenido** revisa si los ítems cubren las dimensiones relevantes. La **validez de constructo** examina si la medición se comporta como cabría esperar para el concepto teórico. La **validez de criterio** compara la medición con un criterio externo pertinente.
+
+Para mejorar calidad:
+1. Definir el concepto y sus dimensiones.
+2. Redactar ítems observables.
+3. Revisar lenguaje con personas del público.
+4. Realizar prueba piloto.
+5. Detectar preguntas ambiguas o dobles.
+6. Analizar no respuesta y patrones de respuesta.
+7. Documentar límites de interpretación.
+
+## 17. Sesgos de investigación
+
+- **Sesgo de selección:** quienes participan difieren de quienes no participan.
+- **Sesgo de no respuesta:** la probabilidad de responder está relacionada con el tema estudiado.
+- **Sesgo de recuerdo:** el participante no recuerda con precisión una experiencia pasada.
+- **Deseabilidad social:** responde lo que considera aceptable.
+- **Efecto del entrevistador:** la forma de preguntar influye en la respuesta.
+- **Sesgo de confirmación:** el investigador presta más atención a información que apoya su hipótesis.
+- **Sesgo de supervivencia:** se estudia a quienes permanecieron y se ignora a quienes abandonaron.
+
+Una muestra grande no elimina automáticamente estos sesgos. La calidad depende del diseño y del proceso de selección.
+
+## 18. Cómo analizar entrevistas cualitativas
+
+Una ruta de análisis temática puede seguir estos pasos:
+1. Transcribir o resumir con fidelidad.
+2. Leer el material completo.
+3. Marcar unidades de significado.
+4. Crear códigos iniciales con definiciones.
+5. Agrupar códigos en temas.
+6. Buscar casos que contradigan el patrón.
+7. Comparar grupos y contextos.
+8. Seleccionar citas que ilustren, sin sustituir el análisis.
+9. Explicar cómo se llegó a la interpretación.
+
+Ejemplo: varias personas dicen «no sabía qué incluía el precio». Puede codificarse como falta de transparencia de alcance. Antes de concluir que el precio es alto, revisar si la dificultad está en la información, en costos adicionales o en valor percibido.
+
+## 19. Estadística descriptiva e inferencial para investigación comercial
+
+La estadística descriptiva resume lo observado:
+- media y mediana para tendencia central;
+- rango y desviación estándar para dispersión;
+- frecuencias y proporciones para categorías;
+- percentiles para distribución.
+
+La media puede distorsionarse por valores extremos; por eso conviene revisar también mediana y distribución.
+
+La estadística inferencial estima incertidumbre al generalizar desde una muestra. Un intervalo de confianza no significa que el parámetro tenga una probabilidad del 95 % de estar dentro de un intervalo ya calculado bajo la interpretación frecuentista; expresa el comportamiento del procedimiento en muestreos repetidos bajo sus supuestos.
+
+El valor p no mide la probabilidad de que la hipótesis nula sea verdadera ni la importancia comercial del efecto. Debe interpretarse junto con tamaño del efecto, intervalo de confianza, diseño y calidad de datos.
+
+## 20. Diferencia entre asociación y causalidad
+
+Si quienes reciben más correos compran más, no se puede concluir inmediatamente que los correos causaron la compra. Puede que los clientes más interesados reciban más comunicaciones. Esta variable previa sería una explicación alternativa.
+
+Para evaluar causalidad:
+- experimento aleatorio cuando sea viable;
+- grupo de control comparable;
+- asignación clara de tratamiento;
+- medición previa y posterior;
+- control de contaminación;
+- análisis de pérdidas y cumplimiento.
+
+Cuando no es posible aleatorizar, pueden considerarse diseños cuasiexperimentales, como diferencias en diferencias o discontinuidad de regresión, siempre que se justifiquen sus supuestos. Ninguna técnica estadística compensa una pregunta mal definida.
+
+## 21. Triangulación de fuentes
+
+Triangular significa contrastar una pregunta con fuentes o métodos distintos. Por ejemplo:
+- entrevistas para conocer motivos;
+- registros CRM para observar etapas;
+- encuestas para medir frecuencia de opiniones;
+- datos de facturación para verificar comportamiento;
+- observación para comprender el proceso real.
+
+Si las fuentes discrepan, no se debe ocultar la contradicción. Puede indicar que las personas recuerdan de forma distinta, que el sistema registra mal o que existen segmentos con experiencias diferentes.
+
+## 22. Informe de investigación que sí sirve para decidir
+
+Cada hallazgo debe contener pregunta que responde, población y período, fuente y método, resultado, interpretación, limitación, implicación y siguiente acción de validación.
+
+No presentar porcentajes sin denominador. «El 60 % está insatisfecho» requiere explicar cuántas personas respondieron, a quiénes representan, qué pregunta se hizo y cuándo.
