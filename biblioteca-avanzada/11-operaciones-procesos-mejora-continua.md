@@ -138,3 +138,49 @@ Medir tiempo mediano, errores, retrabajo y margen. No asumir que digitalizar el 
 - Shingo, S. *Zero Quality Control: Source Inspection and the Poka-Yoke System*.
 
 [Volver a la biblioteca avanzada](./00-como-estudiar-y-usar-el-manual.md).
+
+## 14. Diagnóstico de causas: 5 porqués e Ishikawa
+
+Los 5 porqués consisten en preguntar sucesivamente por qué ocurrió un problema hasta encontrar causas que puedan verificarse y corregirse. No es obligatorio que sean exactamente cinco preguntas; el objetivo es evitar detenerse en una explicación superficial.
+
+Ejemplo:
+- Problema: cotizaciones salen con precios incorrectos.
+- ¿Por qué? Se usa una lista desactualizada.
+- ¿Por qué? No existe una fuente única.
+- ¿Por qué? Cada área guarda su archivo.
+- ¿Por qué? No hay responsable del catálogo.
+- ¿Por qué? El proceso no asignó propiedad ni control de versiones.
+
+La causa no es «el vendedor se equivocó» si el sistema facilita el error. Verificar cada respuesta con evidencia.
+
+El diagrama de Ishikawa agrupa posibles causas en categorías como personas, métodos, materiales, equipos, medición y entorno. Es una herramienta para generar hipótesis; después hay que comprobarlas.
+
+## 15. Variabilidad y capacidad de proceso
+
+Un proceso no produce siempre el mismo resultado. Conviene medir su variabilidad, identificar causas comunes y causas especiales, y comprobar si puede cumplir especificaciones de forma consistente.
+
+No se debe reaccionar a cada fluctuación como si fuera una falla estructural. Tampoco se debe ignorar una señal anómala. Las cartas de control pueden ayudar a distinguir patrones, siempre que los datos y supuestos sean adecuados.
+
+## 16. Cuellos de botella y flujo
+
+La capacidad del sistema está limitada por su restricción. Aumentar producción antes o después del cuello de botella puede crear inventario y espera sin elevar la salida final.
+
+Para mejorar: medir capacidad por etapa, identificar dónde se acumula trabajo, comprender por qué se detiene el flujo, proteger el tiempo del recurso restrictivo, evitar que actividades no prioritarias lo interrumpan, ajustar el ritmo de las etapas anteriores y revisar si la restricción se desplazó.
+
+## 17. Calidad del servicio y brechas
+
+La calidad percibida depende de lo que el cliente esperaba y de lo que experimentó. Las brechas pueden originarse en entender mal las expectativas, diseñar estándares inadecuados, ejecutar de manera inconsistente o comunicar promesas que la operación no cumple.
+
+Para diagnosticar, comparar promesa publicitaria con prestación real, revisar tiempos y errores, analizar reclamaciones, entrevistar clientes, observar el servicio y revisar transferencias entre áreas.
+
+No atribuir toda insatisfacción al personal de contacto si las causas están en sistemas, políticas o capacidad.
+
+## 18. Estandarización y mejora continua
+
+Un procedimiento estándar debe describir secuencia, criterios, responsables, herramientas, registros y excepciones. Debe ser accesible y fácil de utilizar. Cuando una mejora demuestra mejores resultados, actualizar el estándar y capacitar al equipo.
+
+La mejora continua requiere seguimiento. Una prueba que mejora el tiempo durante una semana puede no sostenerse si depende de horas extra o de una persona excepcional.
+
+## 19. Ejercicio de proceso
+
+Una empresa tarda siete días en entregar una propuesta. Mide cada etapa y descubre que el trabajo efectivo suma cinco horas, pero existen esperas por datos incompletos y aprobación. Dibuja el proceso, clasifica actividades con valor y sin valor, identifica la restricción y propone un piloto. Mide tiempo total, errores, retrabajo y margen; no solo velocidad.
