@@ -184,3 +184,56 @@ La mejora continua requiere seguimiento. Una prueba que mejora el tiempo durante
 ## 19. Ejercicio de proceso
 
 Una empresa tarda siete días en entregar una propuesta. Mide cada etapa y descubre que el trabajo efectivo suma cinco horas, pero existen esperas por datos incompletos y aprobación. Dibuja el proceso, clasifica actividades con valor y sin valor, identifica la restricción y propone un piloto. Mide tiempo total, errores, retrabajo y margen; no solo velocidad.
+
+## Atlas visual: operaciones, calidad y mejora continua
+
+### Mapa de flujo de valor simplificado
+
+~~~mermaid
+flowchart LR
+ A[Solicitud] --> B[Espera]
+ B --> C[Trabajo efectivo]
+ C --> D[Revisión]
+ D --> E[Retrabajo si hay error]
+ E --> C
+ D --> F[Entrega]
+~~~
+
+Distinguir tiempo de proceso y tiempo de espera. El cliente experimenta el tiempo total, no solo las horas de trabajo efectivo.
+
+### Ciclo PDCA
+
+~~~mermaid
+flowchart TD
+ A[Plan: definir problema y cambio] --> B[Do: probar a pequeña escala]
+ B --> C[Check: medir y comparar]
+ C --> D[Act: estandarizar o ajustar]
+ D --> A
+~~~
+
+### Herramientas de diagnóstico
+
+| Herramienta | Para qué sirve | Qué no demuestra |
+|---|---|---|
+| SIPOC | Delimitar proceso | Causa raíz |
+| Mapa de flujo | Ver pasos y esperas | Efecto causal |
+| Ishikawa | Generar causas posibles | Que todas sean verdaderas |
+| 5 porqués | Profundizar una cadena causal | Que exista una sola causa |
+| Pareto | Priorizar categorías frecuentes | Que las categorías sean independientes |
+| Carta de control | Observar variación del proceso | Capacidad sin revisar especificaciones |
+
+### Matriz de desperdicios
+
+| Desperdicio | Ejemplo de servicio | Pregunta de mejora |
+|---|---|---|
+| Espera | Cliente espera aprobación | ¿Qué decisión puede simplificarse? |
+| Retrabajo | Cotización corregida varias veces | ¿Qué dato falta al inicio? |
+| Movimiento | Buscar archivos en varias carpetas | ¿Existe una fuente única? |
+| Sobreproceso | Doble registro sin uso | ¿Qué control aporta valor? |
+| Inventario | Casos acumulados | ¿Dónde está la restricción? |
+
+### Cómo piensa un líder de operaciones
+
+Sigue el trabajo donde ocurre, no solo en el informe. Observa variación, restricciones, seguridad, carga y consecuencias para el cliente. No elimina controles por rapidez sin evaluar el riesgo.
+
+**Idea de Taiichi Ohno, en paráfrasis:** la mejora operativa exige identificar actividades que consumen recursos sin crear valor para el cliente y rediseñar el flujo para hacer visibles los problemas.
