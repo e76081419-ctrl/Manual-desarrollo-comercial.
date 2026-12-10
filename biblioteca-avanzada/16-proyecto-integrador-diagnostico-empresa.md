@@ -208,3 +208,72 @@ La exposición debe responder, en este orden:
 8. ¿Qué riesgos y límites existen?
 
 El objetivo no es mostrar todas las herramientas utilizadas, sino explicar el razonamiento que llevó a una decisión defendible.
+
+## Atlas visual: del diagnóstico a la implementación
+
+### Arquitectura completa del proyecto
+
+~~~mermaid
+flowchart TD
+ A[Contexto y decisión] --> B[Diagnóstico]
+ B --> C[Investigación y evidencia]
+ C --> D[Análisis de causas]
+ D --> E[Alternativas]
+ E --> F[Evaluación económica y de riesgo]
+ F --> G[Recomendación]
+ G --> H[Piloto]
+ H --> I[Implementación]
+ I --> J[Medición y aprendizaje]
+ J --> B
+~~~
+
+### Matriz de trazabilidad
+
+| Problema | Evidencia | Causa confirmada | Decisión | Acción | KPI |
+|---|---|---|---|---|---|
+| Demora de respuesta | Registro de tiempos | Asignación manual | Automatizar asignación | Piloto en un equipo | Tiempo de primera respuesta |
+| Cotización incorrecta | Auditoría de propuestas | Lista desactualizada | Fuente única de precios | Control de versiones | Tasa de corrección |
+| Poca renovación | Cohortes y entrevistas | Bajo uso y falta de resultados | Plan de activación | Seguimiento de clientes | Retención por cohorte |
+
+Los ejemplos son didácticos. En un proyecto real, cada causa y decisión debe respaldarse con evidencia propia.
+
+### Mapa de actores y gobierno
+
+~~~mermaid
+flowchart LR
+ A[Patrocinador ejecutivo] --> B[Líder del proyecto]
+ B --> C[Equipo comercial]
+ B --> D[Operaciones]
+ B --> E[Finanzas]
+ B --> F[Datos y tecnología]
+ C --> G[Cliente]
+ D --> G
+ E --> B
+ F --> B
+~~~
+
+### Tablero de proyecto
+
+| Dimensión | Indicador | Umbral de alerta |
+|---|---|---|
+| Alcance | Entregables aceptados | Hito incumplido |
+| Tiempo | Desviación del cronograma | Retraso crítico |
+| Costo | Variación presupuestaria | Límite aprobado superado |
+| Calidad | Defectos y retrabajo | Aumento sostenido |
+| Resultado | KPI de negocio | No mejora frente a línea base |
+| Adopción | Uso del nuevo proceso | Participación insuficiente |
+| Riesgo | Incidentes abiertos | Riesgo alto sin mitigación |
+
+### Cómo piensa una persona consultora experimentada
+
+Distingue entre el problema que el cliente menciona y la decisión que necesita tomar. Construye una narrativa verificable: evidencia, análisis, alternativas, recomendación y consecuencias. No llena el informe de herramientas para impresionar; elige solo las que ayudan a resolver el problema.
+
+### Presentación ejecutiva de una página
+
+1. Decisión solicitada.
+2. Problema y evidencia.
+3. Causa principal y causas descartadas.
+4. Alternativas comparadas.
+5. Recomendación y razones.
+6. Costo, plazo y responsable.
+7. KPI, riesgos y condición de revisión.
