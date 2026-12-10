@@ -335,3 +335,60 @@ La psicología comercial debe facilitar decisiones informadas, no explotar ansie
 Un comprador dice: «Prefiero seguir con el sistema que ya tenemos». No asumir que es resistencia al cambio. Puede significar que el sistema actual es suficiente, que cambiar es costoso, que teme perder datos, que no tiene autoridad o que la alternativa no demuestra valor.
 
 Formula tres preguntas neutrales para distinguir esas explicaciones. Luego identifica qué evidencia necesitarías antes de recomendar una migración.
+
+## Atlas visual: conducta, influencia y experimentación ética
+
+### Del estímulo a la conducta
+
+~~~mermaid
+flowchart LR
+ A[Contexto y estímulo] --> B[Atención]
+ B --> C[Interpretación]
+ C --> D[Emoción y evaluación]
+ D --> E[Decisión]
+ E --> F[Conducta]
+ F --> G[Consecuencia y aprendizaje]
+ G --> B
+~~~
+
+### Modelo COM-B y diseño de intervención
+
+| Componente | Pregunta diagnóstica | Intervención posible |
+|---|---|---|
+| Capacidad | ¿Sabe y puede realizar la acción? | Instrucción, práctica, accesibilidad |
+| Oportunidad | ¿El entorno facilita la acción? | Reducir pasos, mejorar acceso |
+| Motivación | ¿Percibe valor y tiene razones para actuar? | Explicar beneficios y consecuencias reales |
+
+No utilizar una intervención motivacional cuando la barrera es estructural. Un recordatorio no resuelve la falta de tiempo, conexión o recursos.
+
+### Diseño de experimento psicológico aplicado
+
+~~~mermaid
+flowchart TD
+ A[Pregunta conductual] --> B[Definir conducta observable]
+ B --> C[Hipótesis y mecanismo]
+ C --> D[Consentimiento y salvaguardas]
+ D --> E[Asignación a condiciones]
+ E --> F[Medir conducta y efectos]
+ F --> G[Analizar diferencias]
+ G --> H[Revisar daños y sesgos]
+ H --> I[Conclusión limitada al diseño]
+~~~
+
+En investigación con personas se requieren revisión ética, consentimiento informado cuando corresponda, protección de datos y especial cuidado con grupos vulnerables. Una prueba comercial no debe disfrazarse de experimento clínico.
+
+### Persuasión ética frente a manipulación
+
+| Persuasión responsable | Manipulación |
+|---|---|
+| Explica el beneficio y el costo | Oculta costos relevantes |
+| Usa evidencia comprobable | Inventa resultados |
+| Permite comparar alternativas | Crea confusión deliberada |
+| Respeta la decisión | Dificulta rechazar o cancelar |
+| Declara límites | Fabrica urgencia o escasez |
+
+### Cómo piensa un especialista en comportamiento
+
+Observa antecedentes, contexto y consecuencias. No concluye que una persona es «perezosa», «irracional» o «desleal» por una conducta aislada. Investiga qué condiciones hacen más probable una acción y si el diseño del entorno facilita una decisión autónoma.
+
+**Idea de Robert Cialdini, en paráfrasis:** la influencia se comprende mejor al estudiar principios sociales como reciprocidad, compromiso, autoridad, prueba social, simpatía y escasez; conocerlos implica también utilizarlos con transparencia y responsabilidad.
