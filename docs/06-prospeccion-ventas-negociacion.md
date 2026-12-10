@@ -189,3 +189,64 @@ Definir siempre el período y el denominador de cada tasa.
 Una empresa de software identifica 80 distribuidores. Diseñe criterios para priorizarlos, una ficha de investigación, un mensaje inicial, preguntas de diagnóstico y estructura de propuesta. Defina qué evidencia debe existir para considerar que una oportunidad está calificada.
 
 **Siguiente capítulo:** [Experiencia, retención y suscripciones](./07-retencion-suscripciones.md).
+
+## Ampliación: convertir la prospección en un sistema comercial profesional
+
+### 6.15. Preparación antes del contacto
+
+Una buena prospección comienza con una hipótesis específica. Investigar qué hace la organización, qué segmento atiende, qué señales públicas existen, qué proceso podría ser relevante y por qué la oferta podría encajar.
+
+No inventar problemas ni afirmar que se conoce la operación interna. El mensaje debe distinguir lo observado de lo que se desea confirmar.
+
+### 6.16. Estructura de un primer contacto
+
+Un primer contacto profesional contiene:
+1. Identificación clara del remitente.
+2. Contexto real que explica la pertinencia.
+3. Hipótesis de necesidad, expresada como pregunta.
+4. Beneficio o tema que justifica la conversación.
+5. Próximo paso pequeño y voluntario.
+
+Evitar textos genéricos que elogian a la empresa sin razón, mensajes excesivamente largos o urgencias artificiales. Respetar las preferencias de contacto y las normas aplicables.
+
+### 6.17. Cadencias y seguimiento
+
+Una cadencia organiza contactos a lo largo del tiempo y por canal. Debe tener una razón para cada interacción: aportar información, aclarar una pregunta, compartir un caso pertinente o confirmar si el tema sigue siendo prioritario.
+
+No repetir «solo hago seguimiento» sin añadir valor. Definir límites de frecuencia, reglas para detenerse y exclusiones cuando el prospecto no desea más comunicaciones.
+
+### 6.18. Diagnóstico antes de presentar
+
+Antes de mostrar una solución, comprender:
+- situación actual;
+- dificultad;
+- impacto;
+- resultado deseado;
+- urgencia;
+- restricciones;
+- participantes;
+- criterios de evaluación.
+
+Resumir lo escuchado y pedir confirmación. Esta práctica reduce el riesgo de presentar una solución técnicamente correcta, pero irrelevante para el comprador.
+
+### 6.19. Propuesta y caso económico
+
+Una propuesta puede incluir un caso económico cuando existan datos suficientes. Identificar línea base, costos actuales, inversión, ahorro o ingreso potencial, período y supuestos.
+
+Ejemplo: no decir «ahorrará S/ 10,000» sin saber cuántas horas se utilizan, cuál es su costo, qué parte puede reducirse y qué inversión adicional se necesita. Presentar escenarios y advertir que son estimaciones.
+
+### 6.20. Gestión de objeciones y negociación
+
+La objeción se investiga antes de responder. Si el comprador cuestiona el precio, aclarar si compara alcance, presupuesto, valor, riesgo o condiciones. Si cuestiona el plazo, revisar capacidad y dependencias. Si cuestiona confianza, presentar evidencia pertinente.
+
+Toda concesión debe analizarse por su efecto en margen, alcance y capacidad. Una venta que exige condiciones imposibles puede ser peor que no cerrar.
+
+### 6.21. Calidad del pipeline y aprendizaje
+
+Revisar periódicamente oportunidades estancadas, tiempo por etapa, conversión, motivos de pérdida y precisión del pronóstico. Si muchas propuestas no avanzan, investigar calidad de calificación, claridad de alcance y acceso a decisores.
+
+El pipeline es una herramienta de gestión, no una lista optimista de ingresos futuros.
+
+### 6.22. Ejercicio de role-play
+
+En parejas, una persona representa a una empresa que solicita un precio bajo y otra al proveedor. El vendedor no puede ofrecer descuento durante los primeros cinco minutos: debe descubrir alcance, prioridad, criterios, alternativas y restricciones. Después presenta dos opciones y justifica sus diferencias. Evaluar escucha, precisión, transparencia y coherencia económica.
