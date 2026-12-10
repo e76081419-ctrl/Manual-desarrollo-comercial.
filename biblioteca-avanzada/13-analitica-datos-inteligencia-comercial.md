@@ -167,3 +167,63 @@ Definir quién puede consultar, modificar, exportar y eliminar información. Apl
 ## 20. Ejercicio de diagnóstico
 
 Las ventas mensuales aumentan 12 %, pero las reclamaciones aumentan 35 %. Segmenta por producto, canal, vendedor, causa y antigüedad de cliente. Comprueba si el crecimiento se concentró en una oferta con problemas operativos. Propón una métrica de protección para que el equipo no optimice ventas sacrificando calidad.
+
+## Atlas visual: de los datos a la decisión
+
+### Arquitectura de analítica comercial
+
+~~~mermaid
+flowchart LR
+ A[CRM, ventas, web y soporte] --> B[Integración y calidad]
+ B --> C[Modelo de datos]
+ C --> D[Métricas definidas]
+ D --> E[Dashboard y análisis]
+ E --> F[Decisión]
+ F --> G[Acción y medición]
+ G --> A
+~~~
+
+### Árbol de descomposición de ventas
+
+~~~mermaid
+flowchart TD
+ A[Ingresos] --> B[Número de clientes]
+ A --> C[Frecuencia de compra]
+ A --> D[Valor promedio]
+ B --> E[Adquisición]
+ B --> F[Retención]
+ D --> G[Precio]
+ D --> H[Mezcla]
+~~~
+
+El árbol ayuda a investigar impulsores. No prueba causalidad: cada relación debe contrastarse con datos y contexto.
+
+### Dashboard ejecutivo: ejemplo de estructura
+
+| Bloque | Indicadores | Filtro recomendado |
+|---|---|---|
+| Resultado | Ingresos, margen, caja | Mes y unidad |
+| Embudo | Contactos, oportunidades, cierre | Canal y segmento |
+| Cliente | Retención, churn, reclamos | Cohorte |
+| Operación | Tiempo, errores, entregas | Proceso |
+| Pronóstico | Forecast y desviación | Escenario |
+| Calidad de datos | Faltantes y duplicados | Fuente |
+
+### Flujo de investigación de una anomalía
+
+~~~mermaid
+flowchart TD
+ A[Alerta o variación] --> B[Validar definición y fuente]
+ B --> C[Comparar período y segmento]
+ C --> D[Separar mezcla, volumen y precio]
+ D --> E[Formular explicaciones]
+ E --> F[Contrastar con evidencia]
+ F --> G[Comunicar hallazgo y límites]
+ G --> H[Decidir y monitorear]
+~~~
+
+### Cómo piensa un analista senior
+
+Primero pregunta si el dato es confiable, si el denominador es correcto y si cambió la definición. Luego segmenta, compara y busca explicaciones alternativas. No empieza por el gráfico más bonito; empieza por la decisión que necesita información.
+
+**Idea de Hans Rosling, en paráfrasis:** las cifras necesitan contexto, escalas y comparaciones adecuadas; sin ellos, los datos pueden crear una impresión equivocada.
