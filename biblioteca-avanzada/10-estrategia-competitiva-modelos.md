@@ -200,3 +200,43 @@ La revisión no consiste en cambiar de dirección ante cada variación mensual. 
 ## 18. Ejercicio: ventaja competitiva
 
 Una empresa de logística afirma competir por «calidad y buen precio». Identifica qué actividades producen realmente su ventaja. ¿Tiene mejor planificación de rutas, mayor puntualidad, trazabilidad, cobertura o atención de incidencias? Selecciona una diferencia, define cómo comprobarla y explica qué capacidades deben sostenerla.
+
+## 13. Cadena de valor y sistema de actividades
+
+La cadena de valor de Porter descompone actividades primarias y de apoyo para comprender dónde se crea valor y dónde se incurre en costos.
+
+Actividades primarias habituales: logística de entrada, operaciones, logística de salida, marketing y ventas, y servicio. Actividades de apoyo: infraestructura, gestión de personas, desarrollo tecnológico y abastecimiento.
+
+El análisis no busca únicamente recortar costos. Busca identificar actividades que explican una diferencia valorada por el cliente y cómo se conectan entre sí. Una empresa que compite por rapidez puede necesitar inventario disponible, programación flexible y procesos de aprobación cortos. Cambiar solo la publicidad no crea esa capacidad.
+
+## 14. Análisis de competidores y grupos estratégicos
+
+No todos los actores de una industria compiten de la misma manera. Agruparlos por alcance, precio, especialización, canal, integración, calidad o tipo de cliente permite reconocer grupos estratégicos.
+
+Para cada competidor estudiar segmentos atendidos, propuesta de valor, precios y condiciones observables, canales y cobertura, capacidades y alianzas, reputación y experiencia, puntos fuertes y vulnerabilidades, y respuesta probable ante cambios.
+
+No inferir costos, ventas o estrategia interna solo por la publicidad. Marcar qué es observable y qué es hipótesis.
+
+## 15. Escenarios y análisis de incertidumbre
+
+Cuando el futuro es incierto, construir escenarios coherentes en vez de una sola predicción. Por ejemplo, una empresa importadora puede analizar variaciones de tipo de cambio, costos logísticos, demanda y regulación.
+
+Cada escenario debe incluir variables críticas, dirección y magnitud plausibles, señales tempranas, impacto en ingresos, costos y capacidad, y respuesta estratégica.
+
+Los escenarios no son pronósticos con probabilidades inventadas. Son herramientas para preparar decisiones robustas ante futuros diferentes.
+
+## 16. Trade-offs y renuncias estratégicas
+
+Una estrategia clara define qué no hará la empresa. Una clínica que decide especializarse en atención programada puede renunciar a competir por emergencias de alta complejidad. Una consultora que ofrece proyectos personalizados puede no ser la opción más económica para clientes que buscan paquetes estandarizados.
+
+Las renuncias protegen coherencia y recursos. Sin ellas, cada solicitud comercial puede introducir una excepción que eleva complejidad y costos.
+
+## 17. Implementación y revisión de estrategia
+
+Una estrategia debe convertirse en objetivos por unidad, iniciativas, responsables, recursos, dependencias, indicadores, calendario de revisión y criterios para continuar, ajustar o detener.
+
+La revisión no consiste en cambiar de dirección ante cada variación mensual. Debe distinguir ruido de cambio estructural y comprobar si los supuestos originales siguen vigentes.
+
+## 18. Ejercicio: ventaja competitiva
+
+Una empresa de logística afirma competir por «calidad y buen precio». Identifica qué actividades producen realmente su ventaja. ¿Tiene mejor planificación de rutas, mayor puntualidad, trazabilidad, cobertura o atención de incidencias? Selecciona una diferencia, define cómo comprobarla y explica qué capacidades deben sostenerla.
