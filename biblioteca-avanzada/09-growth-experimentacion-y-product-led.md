@@ -274,3 +274,65 @@ ICE y RICE ayudan a comparar oportunidades, pero las puntuaciones dependen de es
 ## 18. Ejercicio: identificar la restricción de crecimiento
 
 Una aplicación tiene muchas descargas, pocos usuarios que completan el registro y una retención baja entre quienes sí ingresan. No conviene ejecutar campañas adicionales de inmediato. Analizar el primer valor que ofrece, los errores del registro, el tiempo de configuración, la utilidad de la primera sesión y las razones de abandono. Formular una hipótesis para cada etapa y priorizar la restricción con evidencia.
+
+## Atlas visual: sistema de crecimiento y aprendizaje experimental
+
+### Growth loop de producto
+
+~~~mermaid
+flowchart TD
+ A[Usuario obtiene valor] --> B[Uso recurrente]
+ B --> C[Invita o comparte]
+ C --> D[Nuevos usuarios]
+ D --> E[Activación]
+ E --> F[Valor y retención]
+ F --> A
+~~~
+
+### Árbol de métricas
+
+~~~mermaid
+flowchart TD
+ A[Valor entregado] --> B[Adquisición compatible]
+ A --> C[Activación]
+ A --> D[Retención]
+ A --> E[Expansión]
+ B --> F[Margen y sostenibilidad]
+ C --> F
+ D --> F
+ E --> F
+ F --> G[Calidad y confianza]
+~~~
+
+### Tarjeta de experimento
+
+| Campo | Qué debe escribirse |
+|---|---|
+| Problema | Qué conducta o resultado se observa |
+| Evidencia | Datos y período |
+| Hipótesis | Intervención y mecanismo esperado |
+| Segmento | Quién participa y quién queda fuera |
+| Diseño | Tratamiento, control y asignación |
+| Métrica primaria | Resultado principal |
+| Guardrails | Calidad, privacidad, quejas y margen |
+| Duración | Regla basada en muestra y ciclo |
+| Decisión | Escalar, iterar o detener |
+
+### Revisión de experimentos
+
+~~~mermaid
+flowchart LR
+ A[Hipótesis] --> B[Prueba]
+ B --> C[Datos]
+ C --> D[Interpretación]
+ D --> E{Aprendizaje}
+ E -->|Apoya| F[Escalar con control]
+ E -->|No apoya| G[Descartar o reformular]
+ E -->|Incierto| H[Mejorar diseño]
+~~~
+
+### Cómo piensa un líder de Growth
+
+No se enamora de una métrica ni de una idea. Busca la restricción del sistema, separa correlación de causalidad y exige que cada experimento tenga una hipótesis falsable. También protege la calidad: crecer más rápido no es éxito si aumenta cancelaciones, abuso o costos de soporte.
+
+**Idea de Andrew Chen, en paráfrasis:** los bucles de crecimiento sostenibles conectan producto, distribución y comportamiento de usuarios; no dependen únicamente de comprar tráfico.
