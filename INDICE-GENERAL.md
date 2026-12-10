@@ -136,3 +136,5 @@ La inteligencia artificial tiene un recorrido propio dentro del manual. No se li
 La investigación de actualidad tiene corte al 10 de diciembre de 2026. Los estados de disponibilidad, precios y condiciones de los productos pueden cambiar; verificar fuentes oficiales antes de una decisión de compra.
 
 - [14G. Humanos digitales, avatares interactivos y comercio en vivo con IA](./biblioteca-avanzada/14G-humanos-digitales-livestream-comercio-ia.md)
+
+- [14H. Ruta de aprendizaje desde cero: herramientas para crear avatares y vendedores digitales con IA](./biblioteca-avanzada/14H-ruta-aprendizaje-avatares-ia-desde-cero.md)
