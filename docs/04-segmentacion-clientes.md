@@ -169,3 +169,61 @@ Para cada uno evalúe:
 Concluya qué segmento investigaría primero y qué información falta antes de tomar una decisión.
 
 **Siguiente capítulo:** [Propuesta de valor, posicionamiento y demanda](./05-propuesta-valor-demanda.md).
+
+## Ampliación: segmentación, priorización y economía de clientes
+
+### 4.14. Segmentación basada en necesidades
+
+Dos compradores de la misma edad y ciudad pueden tener necesidades completamente diferentes. La segmentación por necesidad agrupa a quienes buscan resultados similares o enfrentan dificultades comparables.
+
+Para construirla:
+1. Reunir entrevistas y datos de uso.
+2. Identificar tareas, problemas y resultados buscados.
+3. Agrupar patrones de necesidad.
+4. Comprobar que los grupos se distinguen en decisiones relevantes.
+5. Evaluar tamaño, accesibilidad y economía.
+6. Traducir los segmentos a mensajes y ofertas diferenciadas.
+
+La segmentación debe producir decisiones. Si dos grupos necesitan el mismo producto, compran por el mismo canal y responden a la misma propuesta, quizá no sea necesario tratarlos como segmentos separados.
+
+### 4.15. Segmentación conductual y ciclo de vida
+
+Se puede segmentar por frecuencia, recencia, gasto, uso, ocasión, lealtad, sensibilidad al precio y etapa de relación. Un cliente nuevo requiere onboarding; uno recurrente puede necesitar continuidad; uno inactivo puede requerir investigación de abandono antes de recibir una promoción.
+
+La conducta pasada es informativa, pero no determina automáticamente el futuro. Los segmentos deben revisarse cuando cambian necesidades, contexto o producto.
+
+### 4.16. Priorización económica: atractivo y costo de servir
+
+El valor de una cuenta no depende solo de cuánto compra. También importa cuánto cuesta adquirirla, implementarla, atenderla y mantenerla.
+
+Una cuenta con ingreso alto puede ser poco rentable si exige personalización continua, visitas frecuentes y descuentos elevados. Por ello conviene estimar margen de contribución por segmento y costo de servir.
+
+### 4.17. Segmentación B2B: firmografía, tecnografía y madurez
+
+Además de sector y tamaño, pueden analizarse:
+- número de sedes;
+- complejidad de procesos;
+- sistemas tecnológicos existentes;
+- nivel de digitalización;
+- regulación;
+- estructura de compra;
+- madurez operativa;
+- volumen de transacciones.
+
+Estos criterios ayudan a determinar compatibilidad técnica y costo de implementación. Deben usarse como indicadores, no como sustitutos de una conversación con el comprador.
+
+### 4.18. Señales de intención y puntuación
+
+Una señal de intención puede ser solicitar una demostración, consultar precios, descargar una ficha técnica o asistir a un evento. Su valor depende del contexto: descargar un documento no significa necesariamente que exista presupuesto o decisión inmediata.
+
+Una puntuación de oportunidad debe combinar ajuste del cliente y señales de necesidad. Debe validarse con resultados reales, revisar falsos positivos y permitir corrección por el equipo.
+
+### 4.19. Revisión de segmentos
+
+Los segmentos no son permanentes. Revisarlos cuando cambia el entorno, aparece una nueva tecnología, se modifica el precio, surge un competidor o cambian los resultados de adquisición y retención.
+
+Una empresa puede descubrir que el segmento que genera más contactos no produce los mejores márgenes. La estrategia debe priorizar clientes adecuados, no solo el volumen de interesados.
+
+### 4.20. Ejercicio aplicado
+
+Una empresa de capacitación atiende estudiantes, profesionales independientes y equipos corporativos. Compara necesidades, urgencia, forma de compra, presupuesto, duración del ciclo, canal, costo de atención y posibilidad de renovación. Selecciona un segmento inicial y explica qué datos adicionales necesita antes de ampliar la oferta.
