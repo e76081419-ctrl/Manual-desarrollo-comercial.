@@ -272,3 +272,60 @@ Los reportes de plataforma suelen atribuir conversiones según ventanas y reglas
 La incrementalidad pregunta cuántas conversiones adicionales se produjeron por la campaña respecto de lo que habría ocurrido sin ella. Puede estimarse mediante grupos de control o experimentos adecuados.
 
 La medición debe respetar consentimiento, minimización de datos, transparencia y normativa aplicable. No recopilar identificadores o datos sensibles sin necesidad y fundamento.
+
+## 14. Cómo elegir canales digitales según el comportamiento del comprador
+
+La selección de canales debe responder a la forma en que el público descubre, compara y compra. No se empieza porque una plataforma esté de moda.
+
+- **Búsqueda orgánica:** adecuada cuando las personas expresan una necesidad mediante consultas y existe oportunidad de responder con contenido útil.
+- **Búsqueda pagada:** útil para capturar intención explícita, siempre que la página de destino y la economía de adquisición sean viables.
+- **Redes sociales:** pueden ayudar a descubrimiento, comunidad, demostración y atención. Su papel cambia por plataforma y segmento.
+- **Email y mensajería:** sirven para continuidad y comunicación solicitada, con respeto a consentimiento y preferencias.
+- **Marketplaces:** ofrecen acceso a demanda existente, pero implican comisiones, reglas, competencia directa y dependencia de plataforma.
+- **Alianzas y afiliados:** pueden facilitar confianza y distribución, pero requieren transparencia sobre incentivos y calidad del tráfico.
+
+Construir una matriz con alcance, intención, costo, tiempo hasta resultado, control de datos, capacidad de producción y calidad de clientes.
+
+## 15. Intención de búsqueda y arquitectura de contenidos
+
+Una palabra clave no es solamente una frase con volumen. Detrás puede existir una intención: informativa, navegacional, comercial o transaccional. Una página que intenta vender inmediatamente a quien busca una explicación puede no responder a su necesidad.
+
+La arquitectura de contenidos debe agrupar temas y crear rutas: guía introductoria, comparación, ficha de producto, caso y solicitud de cotización. El contenido debe resolver la consulta mejor que una repetición de palabras clave. La optimización técnica facilita que los buscadores encuentren y entiendan la página, pero no sustituye utilidad, precisión ni experiencia.
+
+## 16. Publicidad pagada: estructura y economía
+
+Una campaña necesita objetivo, público, propuesta, creatividad, página, presupuesto, medición y regla de optimización. Separar campaña, grupo de anuncios, anuncio, destino y conversión.
+
+La optimización debe mirar calidad posterior. Un anuncio puede generar contactos baratos que no tienen necesidad, presupuesto o compatibilidad. Comparar CPL con tasa de calificación, cierre, margen y CAC.
+
+## 17. Diseño de contenido por función
+
+Un calendario no debe ser una lista de publicaciones aleatorias. Cada pieza cumple una función: explicar un problema, enseñar un procedimiento, comparar alternativas, demostrar una capacidad, responder una objeción, mostrar evidencia, facilitar uso o apoyar renovación.
+
+Una pieza técnica puede ser menos viral y, aun así, generar consultas de alta calidad. La evaluación debe corresponder a la función del contenido.
+
+## 18. Email lifecycle y automatización
+
+El correo debe responder a un evento y a una necesidad: bienvenida después de una suscripción legítima, entrega de recurso solicitado, onboarding tras una compra, recordatorio de una tarea acordada, aviso de renovación o recuperación de una cuenta inactiva cuando exista base legítima.
+
+Cada flujo debe tener condición de entrada, exclusiones, frecuencia, salida, control de duplicados y tratamiento de bajas. Evitar automatizaciones que sigan enviando ofertas después de una cancelación o solicitud de no contacto.
+
+## 19. Diseño de landing page y reducción de incertidumbre
+
+La página debe responder rápidamente: qué es, para quién, qué problema resuelve, cómo funciona, qué incluye y excluye, qué evidencia existe, cuánto cuesta o cómo se cotiza, qué sucede al enviar el formulario y cómo se tratarán los datos.
+
+La cantidad de campos debe corresponder al valor y riesgo de la conversión. Pedir demasiados datos en una consulta inicial puede reducir finalización; pedir muy pocos puede impedir atender correctamente. Probar y medir.
+
+## 20. CRO: del síntoma a la hipótesis
+
+Ejemplo: una página recibe visitas, pero pocos formularios completos. No concluir inmediatamente que el botón es poco visible. Investigar fuente y calidad del tráfico, dispositivo, velocidad, errores, claridad de oferta, confianza, precio y campos requeridos.
+
+Hipótesis: «Al explicar qué ocurre después de enviar el formulario, aumentará la finalización porque reducirá incertidumbre». La prueba debe cambiar esa información y medir conversión, calidad de contactos y solicitudes inválidas.
+
+## 21. Atribución, incrementalidad y privacidad
+
+Los reportes de plataforma suelen atribuir conversiones según ventanas y reglas propias. Diferentes plataformas pueden reclamar crédito por una misma compra. Por eso los resultados no siempre suman el total real.
+
+La incrementalidad pregunta cuántas conversiones adicionales se produjeron por la campaña respecto de lo que habría ocurrido sin ella. Puede estimarse mediante grupos de control o experimentos adecuados.
+
+La medición debe respetar consentimiento, minimización de datos, transparencia y normativa aplicable. No recopilar identificadores o datos sensibles sin necesidad y fundamento.
