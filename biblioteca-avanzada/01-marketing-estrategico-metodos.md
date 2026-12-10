@@ -321,3 +321,51 @@ Una empresa de capacitación vende cursos abiertos a todo público, pero recibe 
 6. ¿Qué experimento pequeño permitiría validar la hipótesis antes de aumentar la inversión?
 
 No se debe recomendar más publicidad hasta identificar en qué parte del sistema se pierde la oportunidad.
+
+## Atlas visual: estrategia, diagnóstico y elección de mercado
+
+### Cascada de decisiones estratégicas
+
+~~~mermaid
+flowchart TD
+ A[Propósito y objetivos] --> B[Diagnóstico externo e interno]
+ B --> C[Elección de mercado]
+ C --> D[Posicionamiento]
+ D --> E[Capacidades y actividades]
+ E --> F[Plan comercial]
+ F --> G[Indicadores y aprendizaje]
+ G --> B
+~~~
+
+### Matriz FODA cruzada
+
+|  | Oportunidades | Amenazas |
+|---|---|---|
+| Fortalezas | FO: aprovechar capacidades para capturar oportunidades | FA: usar capacidades para reducir exposición |
+| Debilidades | DO: desarrollar capacidades faltantes | DA: reducir vulnerabilidades y proteger continuidad |
+
+Ejemplo: una empresa tiene técnicos certificados (fortaleza), crece la demanda de mantenimiento preventivo (oportunidad), pero carece de CRM (debilidad) y enfrenta nuevos competidores (amenaza). La decisión no es «publicar más»: puede crear un proceso de seguimiento, documentar resultados y especializarse en un segmento.
+
+### Matriz de crecimiento de Ansoff
+
+| | Mercado actual | Mercado nuevo |
+|---|---|---|
+| Producto actual | Penetración: vender mejor a clientes y segmentos actuales | Desarrollo de mercado: llevar la oferta a nuevas zonas o públicos |
+| Producto nuevo | Desarrollo de producto: resolver nuevas necesidades del mercado actual | Diversificación: nueva oferta para nuevo mercado; mayor incertidumbre |
+
+La matriz orienta conversaciones, no garantiza que una alternativa sea rentable. Cada cuadrante requiere investigación de demanda, capacidad y riesgo.
+
+### Tablero estratégico tipo Balanced Scorecard
+
+| Perspectiva | Pregunta | Indicador de ejemplo |
+|---|---|---|
+| Financiera | ¿Cómo se crea valor económico? | Margen y flujo de caja |
+| Cliente | ¿Qué valor recibe el mercado? | Retención y satisfacción |
+| Procesos | ¿Qué debe ejecutarse bien? | Calidad y tiempo de entrega |
+| Aprendizaje | ¿Qué capacidades se desarrollan? | Competencias y mejora |
+
+### Cómo piensa un estratega de marketing
+
+Conecta elección y renuncia. No intenta ganar en todos los segmentos ni comunicar todos los beneficios al mismo tiempo. Decide dónde competir, qué valor ofrecer y qué actividades deben ser distintas para sostenerlo.
+
+**Idea de Michael Porter, en paráfrasis:** la estrategia implica elegir una posición y un sistema de actividades coherentes; hacer más de lo mismo con mayor eficiencia no siempre crea una ventaja diferenciada.
