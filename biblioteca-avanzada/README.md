@@ -76,3 +76,27 @@ flowchart TD
 - [Proyecto integrador](./16-proyecto-integrador-diagnostico-empresa.md)
 
 La biblioteca seguirá creciendo por módulos. La prioridad editorial es ampliar la profundidad y la calidad de las explicaciones, no acumular nombres de herramientas.
+
+## Edición ampliada: qué contiene cada capítulo
+
+Los capítulos no se limitan a nombrar metodologías. Se ampliaron con explicaciones conceptuales, fundamentos, procedimientos, ejemplos, criterios de comparación, limitaciones, ejercicios y preguntas para transferir el conocimiento a nuevos casos.
+
+La ampliación incorpora, entre otros desarrollos:
+- Marketing estratégico: orientación al mercado, atractivo de segmentos, ICP, coherencia entre posicionamiento y mezcla, objetivos y control.
+- Psicología: atención, percepción, memoria, heurísticas, sesgos, riesgo, confianza, influencia social y aplicación ética.
+- Investigación: validez, confiabilidad, sesgos, análisis cualitativo, estadística, causalidad, triangulación e informes.
+- Marca: identidad, prisma de Kapferer, diferenciación, auditoría, arquitectura y medición.
+- Marketing digital: selección de canales, intención de búsqueda, campañas, contenidos, automatización, CRO e incrementalidad.
+- Ventas: descubrimiento, mapas de decisión, cuantificación de problemas, propuestas, negociación, pipeline y ética comercial.
+- Precios: estructura de costos, elasticidad, margen, descuentos, segmentación de precios y modelos de suscripción.
+- CRM: ciclo de vida, health score, churn, LTV, recuperación del servicio y fidelización.
+- Growth: growth accounting, North Star, viralidad, experimentación y priorización.
+- Estrategia: cadena de valor, grupos estratégicos, escenarios, renuncias y ejecución.
+- Operaciones: causa raíz, variabilidad, cuellos de botella, calidad y estandarización.
+- Finanzas: estados de resultados, caja, capital de trabajo, presupuestos, forecast e inversión.
+- Analítica: modelos de datos, árboles de métricas, variaciones, pronósticos y gobernanza.
+- IA: evaluación, alucinaciones, RAG, niveles de riesgo, supervisión humana y retorno de automatización.
+- Copywriting: conciencia del público, jerarquía, titulares, evidencia, formatos y pruebas.
+- Proyecto integrador: trazabilidad de evidencia, causa raíz, plan de implementación y presentación ejecutiva.
+
+**Criterio editorial:** la extensión no se considera profundidad por sí sola. Cada afirmación debe poder explicarse, cada fórmula debe mostrar sus supuestos y cada ejemplo debe diferenciarse de un resultado real.
