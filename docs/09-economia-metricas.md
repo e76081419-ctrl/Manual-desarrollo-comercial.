@@ -219,3 +219,78 @@ Cada indicador necesita definición, responsable, frecuencia y decisión asociad
 ### 9.23. Ejercicio de análisis
 
 Una empresa aumenta ingresos 20 %, pero el margen cae 8 %, las cuentas por cobrar suben 25 % y las reclamaciones se duplican. Propón un análisis por precio, mezcla, descuentos, plazos de cobro, capacidad y calidad. Explica por qué no sería correcto concluir que el negocio mejoró solo porque vendió más.
+
+## Laboratorio visual: economía unitaria y control financiero
+
+### 9.24. Mapa de economía unitaria
+
+~~~mermaid
+flowchart TD
+ A[Precio neto] --> C[Ingreso por cliente]
+ B[Cantidad o frecuencia] --> C
+ C --> D[Restar costos variables]
+ D --> E[Margen de contribución]
+ E --> F[Restar costos fijos]
+ F --> G[Resultado operativo]
+ G --> H[Impuestos, deuda y otros efectos]
+ H --> I[Resultado neto y caja]
+~~~
+
+La caja no es igual a la utilidad. El flujo de cobros y pagos puede diferir del reconocimiento contable.
+
+### 9.25. Punto de equilibrio: lectura gráfica conceptual
+
+~~~mermaid
+flowchart LR
+ A[Costos fijos] --> C[Costos totales]
+ B[Costo variable por unidad] --> C
+ D[Precio por unidad y volumen] --> E[Ingresos totales]
+ C --> F[Comparar ingresos y costos]
+ E --> F
+ F --> G[Volumen de equilibrio]
+~~~
+
+En un gráfico cartesiano, los ingresos parten del origen y crecen con las unidades; los costos totales parten del nivel de costos fijos y crecen según costo variable. Su intersección representa el equilibrio bajo los supuestos del modelo.
+
+### 9.26. Waterfall de precio y margen
+
+| Concepto | Ejemplo |
+|---|---:|
+| Precio de lista | S/ 250 |
+| Descuento comercial | -S/ 20 |
+| Precio neto | S/ 230 |
+| Costo variable de entrega | -S/ 95 |
+| Comisión atribuible | -S/ 15 |
+| Contribución unitaria | S/ 120 |
+
+El ejemplo es ilustrativo. Incluir impuestos, devoluciones, logística y costos de canal cuando corresponda.
+
+### 9.27. Dashboard económico
+
+| Indicador | Pregunta directiva |
+|---|---|
+| Margen bruto | ¿La oferta cubre costo de venta o prestación? |
+| Margen de contribución | ¿Cuánto aporta cada venta a costos fijos? |
+| CAC | ¿Cuánto cuesta adquirir un cliente? |
+| LTV | ¿Qué contribución puede generar en el tiempo? |
+| Payback | ¿Cuánto tarda en recuperarse la adquisición? |
+| Días de cobro | ¿Cuánto demora en entrar el efectivo? |
+| Capital de trabajo | ¿Cuánto dinero exige operar? |
+| Caja disponible | ¿Puede sostenerse el plan? |
+
+### 9.28. Análisis de escenarios
+
+| Variable | Conservador | Base | Favorable |
+|---|---|---|---|
+| Volumen | Menor al plan | Según evidencia central | Mayor, con capacidad |
+| Precio neto | Presión de descuento | Nivel esperado | Mejor mezcla |
+| Costos | Aumentan | Estables | Eficiencias demostradas |
+| Cobranza | Más lenta | Según historial | Mejor cumplimiento |
+
+No asignar probabilidades arbitrarias. Explicar qué señales harían cambiar de escenario.
+
+### 9.29. Cómo piensa un director financiero comercial
+
+No se deja impresionar por facturación aislada. Pregunta cuánto queda después de descuentos, comisiones y costo de entrega; cuándo se cobra; qué inversión exige el crecimiento; y qué pasa si la venta tarda más de lo esperado. Distingue rentabilidad, liquidez y riesgo.
+
+**Idea de Aswath Damodaran, en paráfrasis:** el valor económico depende de flujos futuros, crecimiento y riesgo; las historias empresariales deben traducirse en supuestos verificables.
