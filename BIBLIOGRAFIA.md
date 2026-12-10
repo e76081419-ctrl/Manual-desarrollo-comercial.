@@ -149,5 +149,9 @@ La mención de un autor no significa que todos los modelos estén universalmente
 - Simon, H. *Confessions of the Pricing Man*. Gestión estratégica de precios.
 - Damodaran, A. *Applied Corporate Finance*. Finanzas corporativas y valoración.
 - Peppers, D. y Rogers, M. *Managing Customer Experience and Relationships*. Gestión de relaciones y experiencia.
+- Christensen, C. M., Hall, T., Dillon, K. y Duncan, D. S. *Competing Against Luck*. Jobs to Be Done y progreso buscado por el cliente.
+- Michie, S., van Stralen, M. M. y West, R. (2011). The Behaviour Change Wheel: A New Method for Characterising and Designing Behaviour Change Interventions. *Implementation Science, 6*, 42.
+- Hopkins, C. *Scientific Advertising*. Publicidad, prueba y medición.
+- Wiener, N. *The Human Use of Human Beings: Cybernetics and Society*. Automatización, control y responsabilidad social.
 
 **Nota sobre las frases destacadas:** las ideas atribuidas a autores dentro del manual se presentan como paráfrasis formativas, no como citas textuales. Para utilizarlas en trabajos académicos, consultar la obra original y verificar la formulación y edición.
