@@ -297,3 +297,53 @@ Una distribuidora solicita «un CRM barato». No presentes todavía un software.
 - qué resultado demostraría que la inversión valió la pena.
 
 Después compara si necesita un CRM completo, una mejora de proceso o simplemente una disciplina de seguimiento. La solución más costosa no siempre es la adecuada.
+
+## 15. Descubrimiento comercial: conducir una conversación útil
+
+La primera reunión no debería convertirse en una presentación extensa del catálogo. Su propósito es determinar si existe un problema relevante y si la empresa puede ayudar.
+
+Una agenda profesional puede incluir: acordar duración y propósito, comprender contexto y proceso actual, explorar dificultades y consecuencias, identificar resultado deseado, comprender criterios y participantes, revisar restricciones y tiempos, y acordar qué información falta y el siguiente paso.
+
+El vendedor debe escuchar y resumir. Una buena síntesis permite que el comprador corrija interpretaciones antes de construir una propuesta.
+
+## 16. Mapa de decisión B2B
+
+En compras organizacionales rara vez decide una sola persona. Puede existir usuario, influenciador, evaluador técnico, compras, comprador económico, aprobador legal o de cumplimiento y patrocinador interno.
+
+El mapa debe registrar intereses, criterios, autoridad y nivel de participación. No asumir que quien solicita una cotización tiene poder para aprobarla.
+
+## 17. Diagnóstico y cuantificación del problema
+
+La venta consultiva necesita comprender el costo actual del problema. Se puede analizar horas de trabajo, retrabajo, desperdicio, ventas perdidas, tiempos de espera, riesgo de incumplimiento, costo de mantenimiento y costo de oportunidad.
+
+Ejemplo: si una empresa pierde 12 horas mensuales conciliando inventario, se puede estimar el costo laboral con la tarifa real correspondiente. No se debe afirmar que el software ahorrará todas esas horas: primero hay que comprobar qué parte del proceso puede automatizarse y qué trabajo seguirá siendo necesario.
+
+## 18. Construcción de una propuesta comercial
+
+Una propuesta sólida contiene contexto y necesidad entendida, objetivo del proyecto, alcance y entregables, método y fases, responsabilidades del proveedor y del cliente, calendario y dependencias, precio y condiciones, exclusiones y supuestos, riesgos y criterios de aceptación, vigencia y siguiente paso.
+
+La propuesta no debe ocultar costos adicionales ni utilizar lenguaje ambiguo. Si el resultado depende de información que debe entregar el cliente, esa dependencia debe quedar escrita.
+
+## 19. Negociación: preparación y variables
+
+Antes de negociar, definir objetivo y mínimo aceptable, conocer BATNA, estimar intereses de la otra parte, identificar variables intercambiables, preparar criterios objetivos, determinar quién puede aprobar y establecer límites éticos y legales.
+
+No todo se negocia mediante descuento. Pueden negociarse alcance, calendario, volumen, soporte, forma de pago, capacitación, nivel de servicio o duración. Cada concesión debe tener una contraprestación clara y un impacto económico calculado.
+
+## 20. Pronóstico y gestión de pipeline
+
+Un pipeline saludable requiere etapas con criterios verificables: contacto, necesidad explorada, oportunidad calificada, solución validada, propuesta, negociación y resultado ganado o perdido.
+
+La probabilidad por etapa debe basarse en datos históricos, no en optimismo del vendedor. Registrar motivos de pérdida ayuda a diferenciar problemas de precio, producto, competencia, urgencia o falta de autoridad.
+
+## 21. Ética comercial y calidad de cierre
+
+Un cierre de calidad ocurre cuando el comprador comprende lo que contrata, el proveedor puede cumplirlo y las condiciones están claras. Una venta obtenida mediante información engañosa puede convertirse en cancelación, reclamo o daño reputacional.
+
+Antes de cerrar, confirmar necesidad y compatibilidad, alcance y exclusiones, precio total, responsabilidades, fechas, condiciones de cancelación, soporte, tratamiento de datos y aceptación documentada.
+
+## 22. Ejercicio de venta consultiva
+
+Una distribuidora solicita «un CRM barato». No presentes todavía un software. Diseña una conversación para descubrir cuántos vendedores existen, cómo se registran clientes, qué información se pierde, cómo se hace seguimiento, qué sistemas deben integrarse, quién utilizará y aprobará, y qué resultado demostraría que la inversión valió la pena.
+
+Después compara si necesita un CRM completo, una mejora de proceso o simplemente una disciplina de seguimiento. La solución más costosa no siempre es la adecuada.
