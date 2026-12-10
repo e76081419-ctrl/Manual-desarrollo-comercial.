@@ -145,3 +145,65 @@ No declarar causalidad si el diseño no controla factores alternativos.
 Diseñe una propuesta para una empresa de capacitación profesional. Defina un segmento, necesidad, resultado, mecanismo, evidencia y canal. Luego redacte dos mensajes: uno para quien desconoce el problema y otro para quien ya compara proveedores.
 
 **Siguiente capítulo:** [Prospección, ventas consultivas y negociación](./06-prospeccion-ventas-negociacion.md).
+
+## Ampliación: construir una propuesta que el mercado pueda reconocer y comprobar
+
+### 5.13. De características a resultados
+
+Una característica describe lo que contiene el producto. Una ventaja explica qué permite hacer. Un beneficio indica por qué eso importa. Un resultado expresa el cambio que se espera observar.
+
+Ejemplo de una plataforma de inventario:
+- Característica: registro de entradas y salidas.
+- Ventaja: centraliza movimientos en un historial.
+- Beneficio: facilita revisar diferencias.
+- Resultado esperado: mayor trazabilidad y mejor control, sujeto a calidad de registro y adopción.
+
+La comunicación debe evitar saltos lógicos: disponer de una función no garantiza por sí sola un resultado empresarial.
+
+### 5.14. Ajuste problema-solución
+
+El ajuste problema-solución existe cuando una oferta responde a un problema que un grupo reconoce como importante y está dispuesto a resolver. No se demuestra mediante elogios a una idea, sino con señales de comportamiento: uso, prueba, pago, continuidad o cambio de proceso.
+
+Antes de escalar, comprobar:
+- frecuencia y gravedad del problema;
+- alternativas actuales;
+- prioridad;
+- disposición de pago;
+- capacidad de entrega;
+- repetición o recomendación.
+
+### 5.15. Pruebas de valor
+
+Una promesa puede respaldarse mediante demostración, piloto, datos de clientes, certificaciones, garantías, metodología, comparaciones transparentes o evidencia técnica.
+
+Cada prueba debe corresponder a la afirmación. Un testimonio sobre atención amable no demuestra ahorro de costos. Un caso de una empresa grande no garantiza resultados iguales en una empresa pequeña.
+
+### 5.16. Mensaje según conciencia del comprador
+
+Si el público no reconoce el problema, explicar el contexto sin exagerarlo. Si reconoce el problema, ayudar a comprender sus causas. Si conoce soluciones, comparar métodos. Si evalúa proveedores, mostrar alcance, precio, evidencia, soporte y riesgos.
+
+El mismo producto puede requerir mensajes distintos para usuarios, responsables técnicos y compradores económicos.
+
+### 5.17. Arquitectura de adquisición
+
+Una ruta de adquisición puede combinar contenido educativo, búsqueda, demostración, conversación comercial, propuesta y seguimiento. No todas las personas deben recorrer cada etapa ni todos los canales deben tener el mismo papel.
+
+Definir para cada etapa:
+- objetivo;
+- público;
+- mensaje;
+- canal;
+- acción esperada;
+- indicador;
+- responsable;
+- criterio de salida.
+
+### 5.18. Medir la calidad de la demanda
+
+La demanda no se evalúa solo por cantidad de leads. Medir porcentaje de contactos compatibles, reuniones efectivas, oportunidades calificadas, conversión, margen y retención por fuente.
+
+Una campaña que produce menos contactos, pero más clientes rentables, puede ser superior a otra con gran volumen y baja calidad.
+
+### 5.19. Ejercicio: propuesta y evidencia
+
+Elige una empresa real. Escribe una propuesta de valor de una sola oración. Luego descompón cada afirmación y señala qué evidencia se necesita para sostenerla. Identifica una afirmación que debería eliminarse porque la empresa no puede demostrarla.
