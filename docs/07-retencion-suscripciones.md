@@ -168,3 +168,52 @@ Una posible intervención es rediseñar onboarding y primeras actividades. El re
 5. ¿Qué consecuencias tiene crecer mediante adquisición mientras la retención empeora?
 
 **Siguiente capítulo:** [Estrategia, alianzas y crecimiento empresarial](./08-estrategia-crecimiento.md).
+
+## Ampliación: diseñar relaciones de largo plazo y economía recurrente
+
+### 7.13. Activación y primer valor
+
+La activación no debe definirse como una acción superficial, como abrir una cuenta o iniciar sesión. Debe representar el primer momento en que el cliente obtiene una utilidad concreta. En una plataforma educativa puede ser completar una primera actividad; en software de inventario, registrar correctamente un movimiento y consultar existencias; en mantenimiento, recibir el primer diagnóstico documentado.
+
+Para diseñar activación:
+1. Identificar el resultado inicial que el cliente busca.
+2. Determinar qué pasos son indispensables para conseguirlo.
+3. Eliminar requisitos que no aportan valor en esa etapa.
+4. Acompañar los pasos complejos.
+5. Medir tiempo hasta el primer valor y porcentaje que lo alcanza.
+6. Investigar a quienes no llegan a ese punto.
+
+### 7.14. Adopción y profundidad de uso
+
+La adopción mide si las personas incorporan una solución a su trabajo habitual. La profundidad de uso analiza qué funciones o servicios se utilizan y con qué frecuencia. Más uso no siempre significa más valor: una herramienta compleja puede registrar muchas interacciones porque obliga a repetir tareas.
+
+Se debe identificar el uso que se relaciona con el resultado del cliente. En una plataforma de aprendizaje, completar ejercicios relevantes puede importar más que abrir muchas veces la aplicación.
+
+### 7.15. Retención por cohortes
+
+La retención debe medirse comparando grupos que comenzaron en períodos similares. Una cohorte adquirida en enero se sigue durante sus meses de vida; otra adquirida en febrero se compara en el mismo mes de antigüedad, no solamente en la misma fecha calendario.
+
+La curva de retención permite observar si existe una caída inicial, una estabilización o un deterioro progresivo. Las causas deben investigarse mediante comportamiento, entrevistas y experiencia de servicio.
+
+### 7.16. Expansión y contracción de ingresos
+
+En suscripciones B2B conviene separar:
+- nueva venta;
+- expansión de cuentas existentes;
+- contracción de planes;
+- cancelación;
+- reactivación.
+
+Esto permite reconocer si el crecimiento viene de nuevos clientes o de mayor valor entregado a clientes actuales. Una expansión saludable debe responder a una necesidad real y no a funciones que el cliente no utilizará.
+
+### 7.17. Cancelación y diseño ético
+
+El proceso de cancelación debe ser claro, accesible y coherente con el contrato y la normativa aplicable. Se puede preguntar voluntariamente por el motivo y ofrecer una alternativa pertinente, pero no crear obstáculos ocultos ni dificultar la salida.
+
+La retención sostenible ocurre cuando el cliente decide continuar porque obtiene valor. Retener mediante fricción puede aumentar temporalmente ingresos y deteriorar confianza y reputación.
+
+### 7.18. Plan de éxito del cliente
+
+Un plan de éxito documenta resultado esperado, línea base, hitos, responsables, riesgos, frecuencia de revisión y evidencia de valor. No debe ser un documento genérico: debe reflejar el contexto del cliente.
+
+Ejemplo: una empresa de distribución contrata un sistema de inventario. Los hitos pueden incluir configuración, carga de datos, capacitación, primer cierre de inventario y revisión de diferencias. El éxito se evalúa por adopción correcta y mejora operativa, no solo por instalación.
