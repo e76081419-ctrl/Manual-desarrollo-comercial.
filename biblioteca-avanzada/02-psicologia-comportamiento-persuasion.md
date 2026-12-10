@@ -183,3 +183,82 @@ No se deben explotar vulnerabilidades, fabricar escasez, ocultar costos, crear f
 - Solomon, M. R. *Consumer Behavior: Buying, Having, and Being*.
 
 [Volver a la biblioteca avanzada](./00-como-estudiar-y-usar-el-manual.md).
+
+## 19. Procesos psicológicos que intervienen antes de una compra
+
+### Atención y percepción selectiva
+
+Las personas reciben más estímulos de los que pueden procesar. La atención selecciona parte de esa información según objetivos, expectativas, novedad y contexto. Por eso una oferta puede no ser considerada aunque esté disponible: no alcanzó la atención o no se interpretó como relevante.
+
+La percepción no es una copia exacta del estímulo. El consumidor interpreta señales a partir de experiencias previas, conocimientos y expectativas. Un mismo precio puede percibirse como razonable, caro o sospechosamente bajo dependiendo de la categoría y del punto de comparación.
+
+### Memoria y asociaciones
+
+La memoria influye en qué marcas vienen a la mente cuando aparece una necesidad. La repetición puede facilitar reconocimiento, pero la repetición vacía no garantiza una asociación favorable. Para construir recuerdo útil, la marca debe asociarse de forma consistente con una categoría, un problema y una experiencia.
+
+### Emoción y evaluación
+
+Las emociones pueden orientar atención, valoración de riesgo y recuerdo. No significa que toda compra sea irracional. En decisiones complejas, las emociones y el análisis deliberado suelen interactuar. Una persona puede comparar técnicamente dos seguros y, al mismo tiempo, buscar tranquilidad frente a una incertidumbre.
+
+## 20. Heurísticas y sesgos: explicación aplicada
+
+Las heurísticas son atajos de juicio que permiten decidir con información limitada. Pueden ser útiles, pero también generar errores sistemáticos.
+
+- **Anclaje:** una cifra inicial influye en evaluaciones posteriores. Si una propuesta presenta primero un paquete de alcance amplio, el comprador puede usarlo como referencia al evaluar el paquete básico. El anclaje no determina automáticamente la decisión; importa la credibilidad y relevancia de la referencia.
+- **Disponibilidad:** se juzga la frecuencia o probabilidad de un evento por la facilidad con que vienen ejemplos a la mente. Una noticia reciente puede hacer que un riesgo parezca más común de lo que indican los datos.
+- **Representatividad:** se estima que algo pertenece a una categoría por su parecido con un estereotipo, ignorando tasas base. En selección comercial puede llevar a creer que toda empresa de cierto sector tiene el mismo problema.
+- **Efecto de encuadre:** la forma de presentar una misma información cambia su interpretación. «90 % de cumplimiento» y «10 % de incumplimiento» pueden describir el mismo dato, pero generan énfasis distintos. Ambos deben acompañarse del período y denominador.
+- **Efecto por defecto:** una opción preseleccionada puede elevar su adopción porque cambiarla requiere esfuerzo. El diseño responsable hace visible la selección, explica consecuencias y facilita modificarla.
+- **Aversión al statu quo:** algunas personas prefieren mantener la situación existente, incluso cuando una alternativa podría ser mejor, porque cambiar implica incertidumbre, esfuerzo o riesgo percibido.
+- **Contabilidad mental:** el dinero se organiza psicológicamente en categorías distintas. Una empresa puede tratar una suscripción como gasto fijo y una compra única como inversión, aunque el costo total deba compararse en el mismo horizonte.
+- **Efecto señuelo:** una tercera alternativa puede modificar la comparación entre dos opciones. Si se utiliza, las características y precios deben ser reales; no se debe crear una opción ficticia para confundir.
+
+Estos efectos no deben diagnosticarse en una persona a partir de una sola frase. Son hipótesis de comportamiento que se investigan a nivel de contexto o grupo.
+
+## 21. Riesgo percibido y confianza
+
+El comprador puede percibir riesgo financiero, funcional, temporal, social, psicológico o relacionado con privacidad. La importancia de cada riesgo depende de la categoría. En la compra de maquinaria pesa la continuidad operativa; en un servicio de salud, la seguridad y confidencialidad; en software, la integración, disponibilidad y protección de datos.
+
+La confianza se construye mediante señales coherentes:
+- información verificable;
+- condiciones transparentes;
+- experiencia consistente;
+- capacidad demostrable;
+- referencias auténticas;
+- respuesta adecuada ante errores.
+
+Un testimonio no reemplaza una prueba técnica. Una certificación debe estar vigente y corresponder al alcance anunciado.
+
+## 22. Influencia social y grupos de referencia
+
+Familia, amistades, colegas, comunidades profesionales y expertos pueden influir en la búsqueda y evaluación. En B2B, la decisión suele ser colectiva: usuario, área técnica, compras, finanzas y dirección pueden tener criterios diferentes.
+
+El mapa de influencia debe distinguir:
+- quién utiliza la solución;
+- quién recomienda;
+- quién evalúa técnicamente;
+- quién controla el presupuesto;
+- quién autoriza;
+- quién puede bloquear la decisión.
+
+La prueba social debe ser representativa y contextualizada. Mostrar un caso de una gran corporación no demuestra que el resultado sea replicable en una microempresa.
+
+## 23. Aplicación: investigación conductual sin manipulación
+
+Para comprender una decisión real, reconstruir un episodio específico en lugar de preguntar solamente qué haría alguien en el futuro. Preguntar qué ocurrió, qué información consultó, qué alternativas descartó, qué le preocupaba y qué hizo finalmente.
+
+Después:
+1. Identificar patrones entre participantes.
+2. Distinguir observación de interpretación.
+3. Formular una hipótesis conductual.
+4. Diseñar una intervención transparente.
+5. Medir resultados y posibles daños.
+6. Retirar la intervención si confunde o perjudica.
+
+La psicología comercial debe facilitar decisiones informadas, no explotar ansiedad, endeudamiento, soledad, enfermedad o vulnerabilidad.
+
+## 24. Ejercicio: interpretar una objeción
+
+Un comprador dice: «Prefiero seguir con el sistema que ya tenemos». No asumir que es resistencia al cambio. Puede significar que el sistema actual es suficiente, que cambiar es costoso, que teme perder datos, que no tiene autoridad o que la alternativa no demuestra valor.
+
+Formula tres preguntas neutrales para distinguir esas explicaciones. Luego identifica qué evidencia necesitarías antes de recomendar una migración.
