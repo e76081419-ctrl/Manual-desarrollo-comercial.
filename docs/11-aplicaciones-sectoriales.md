@@ -157,3 +157,47 @@ Lo que permanece es el método: investigar, segmentar, comprender, proponer, adq
 **Ejercicio:** seleccione una industria no desarrollada aquí y construya su mapa de actores, detonantes, criterios de compra, canales, riesgos e indicadores.
 
 **Siguiente capítulo:** [Casos, ejercicios y evaluación](./12-casos-evaluacion.md).
+
+## Ampliación: diferencias de compra y operación entre industrias
+
+### 11.12. Comercio minorista y distribución
+
+En retail y distribución importan rotación, disponibilidad, surtido, margen por categoría, estacionalidad, ubicación, reposición, promociones y capital de trabajo. La venta no termina cuando se registra el pedido: debe comprobarse entrega, devolución, quiebre de stock y rentabilidad por canal.
+
+Un proveedor que vende a distribuidores debe comprender márgenes del canal, cobertura, crédito, inventario y conflictos de territorio. El precio al distribuidor no puede analizarse separado del precio final y de los incentivos del canal.
+
+### 11.13. Turismo y hospitalidad
+
+La compra está influida por temporada, reputación, disponibilidad, confianza, ubicación, experiencia y facilidad de reserva. Los servicios tienen capacidad perecible: una habitación no vendida para una noche no puede almacenarse para la siguiente.
+
+La gestión de precios debe considerar demanda, anticipación, cancelaciones y capacidad. La reputación requiere consistencia entre fotografías, descripción, condiciones y experiencia real.
+
+### 11.14. Servicios financieros
+
+Los productos financieros requieren especial atención a transparencia, idoneidad, riesgo, información contractual, protección de datos y regulación. La adquisición no debe optimizarse mediante promesas confusas ni ocultamiento de costos. La confianza depende de claridad, seguridad y tratamiento responsable de consultas y reclamaciones.
+
+### 11.15. Manufactura e industria
+
+Las compras industriales pueden implicar especificaciones técnicas, homologación, pruebas, mantenimiento, repuestos, seguridad, continuidad de suministro y contratos de largo plazo. El comprador no evalúa solo el precio inicial: considera costo total de propiedad, disponibilidad, soporte y riesgo de parada.
+
+### 11.16. Comercio electrónico
+
+Además de tráfico y conversión, revisar catálogo, fotografías fieles, inventario, checkout, pagos, logística, devoluciones, atención y fraude. Una mejora en conversión que aumente pedidos no entregables puede empeorar la experiencia y el costo operativo.
+
+### 11.17. Organizaciones sin fines de lucro
+
+El «cliente» puede ser beneficiario, donante, voluntario, institución aliada o financiador. La propuesta de valor debe distinguir a quién se entrega el servicio y quién financia su continuidad. La medición debe priorizar resultados sociales y transparencia en el uso de recursos, no solo volumen de campañas.
+
+### 11.18. Matriz de adaptación sectorial
+
+Antes de aplicar una metodología, revisar:
+- quién usa, paga y decide;
+- frecuencia y duración del ciclo de compra;
+- nivel de riesgo;
+- regulación y certificaciones;
+- evidencia que exige el comprador;
+- capacidad y restricciones;
+- modelo de ingresos;
+- indicadores de resultado.
+
+El método general se mantiene, pero las variables y controles cambian con la industria.
