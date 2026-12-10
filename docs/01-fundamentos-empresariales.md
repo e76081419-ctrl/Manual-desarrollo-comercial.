@@ -132,3 +132,59 @@ Un taller recibe solicitudes para reparaciones, pero su ingreso depende casi por
 El análisis comercial debe comenzar por comprender cómo funciona la organización. La oferta, el mercado, los ingresos, los costos y la capacidad de entrega forman un sistema. Una estrategia de adquisición solo es sólida cuando está conectada con ese sistema.
 
 **Siguiente capítulo:** [Investigación e inteligencia de mercado](./02-investigacion-inteligencia-mercado.md).
+
+## Ampliación conceptual: cómo analizar un modelo de negocio
+
+### La empresa como sistema de decisiones interdependientes
+
+Una empresa no funciona como una suma de departamentos aislados. La estrategia comercial modifica la demanda; la demanda cambia la carga operativa; la operación afecta tiempos, calidad y costos; la experiencia influye en recompra y reputación; y el resultado financiero condiciona la inversión futura. Por eso, una decisión local puede generar consecuencias en todo el sistema.
+
+Por ejemplo, ofrecer entrega en 24 horas puede aumentar la conversión, pero también exige inventario, turnos, transporte y coordinación. Si esos costos no se incluyen en el precio ni se controlan en la operación, la promesa comercial puede aumentar ventas y reducir rentabilidad.
+
+### Modelo de negocio frente a plan de negocio
+
+El modelo de negocio explica la lógica de creación, entrega y captura de valor. El plan de negocio desarrolla cómo se pretende poner esa lógica en funcionamiento: análisis de mercado, estrategia, operaciones, equipo, presupuesto, proyecciones, riesgos y cronograma.
+
+El modelo puede resumirse en un Canvas, pero el Canvas no demuestra viabilidad. Cada bloque contiene hipótesis que deben contrastarse. «Los clientes pagarán una suscripción» es una hipótesis hasta que se comprueba disposición de pago, retención y economía unitaria.
+
+### Cómo evaluar una propuesta de negocio
+
+Una evaluación inicial puede seguir cinco preguntas:
+1. **Problema:** ¿existe una dificultad relevante y frecuente?
+2. **Comprador:** ¿quién la experimenta y quién puede pagar?
+3. **Alternativa:** ¿cómo se resuelve hoy y qué insatisfacción permanece?
+4. **Entrega:** ¿qué recursos, capacidades y aliados se necesitan?
+5. **Economía:** ¿el ingreso esperado puede cubrir adquisición, prestación, estructura y riesgo?
+
+No es suficiente que una idea parezca novedosa. Debe resolver un problema de manera preferible a las alternativas y sostener una operación viable.
+
+### Estructura de costos y margen de contribución
+
+Los costos variables cambian con el volumen de actividad; los fijos permanecen relativamente estables dentro de un rango y período. La distinción ayuda a evaluar decisiones de precio y volumen.
+
+**Margen de contribución unitario = precio neto unitario - costo variable unitario.**
+
+Si un servicio se vende a S/ 180 y cuesta S/ 75 en recursos variables, su contribución es S/ 105. Esa cantidad todavía debe cubrir alquiler, administración, tecnología, marketing y otros costos fijos. No debe llamarse utilidad neta.
+
+### Caso desarrollado: empresa de mantenimiento de flotas
+
+Supongamos una empresa ficticia que atiende vehículos de pequeñas compañías de transporte. Ofrece diagnóstico, mantenimiento programado y reportes por unidad.
+
+- Segmento: flotas pequeñas que necesitan continuidad operativa.
+- Problema: reparaciones reactivas y poca visibilidad del historial.
+- Oferta: calendario de mantenimiento, registro de trabajos y seguimiento.
+- Canal: venta directa y alianzas con proveedores de repuestos.
+- Ingreso: tarifa por unidad y servicios adicionales.
+- Recursos: técnicos, herramientas, sistema de registro y movilidad.
+- Costos: personal, repuestos, desplazamiento, equipos y administración.
+
+La viabilidad requiere comprobar cuántas flotas existen en la zona, cuánto pagan actualmente, qué frecuencia de servicio necesitan, qué margen deja cada vehículo y cuántas unidades puede atender el equipo sin retrasar los trabajos.
+
+### Preguntas para el análisis directivo
+
+- ¿Qué actividad crea el mayor valor para el cliente?
+- ¿Qué actividad consume más recursos?
+- ¿Qué parte del modelo depende de un solo proveedor?
+- ¿Qué segmento tiene mejor relación entre ingreso y costo de servir?
+- ¿Qué ocurriría si el volumen creciera 50 %?
+- ¿Qué promesa comercial debería modificarse si la capacidad no alcanza?
