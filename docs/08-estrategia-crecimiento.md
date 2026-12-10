@@ -267,3 +267,70 @@ ICE utiliza impacto, confianza y facilidad; RICE añade alcance y divide por esf
 No pregunta qué campaña hacemos ahora. Pregunta cuál es la restricción que impide crecer, qué evidencia la demuestra y qué experimento pequeño puede reducir la incertidumbre. Un buen equipo también sabe detener una iniciativa que produce volumen sin retención o margen.
 
 **Idea de Sean Ellis, en paráfrasis:** el crecimiento sostenible requiere entender qué valor hace que los usuarios quieran volver y recomendar, antes de escalar adquisición.
+
+## Laboratorio visual: crecimiento, experimentación y priorización
+
+### 8.19. Bucles de crecimiento
+
+~~~mermaid
+flowchart LR
+ A[Cliente obtiene valor] --> B[Comparte experiencia]
+ B --> C[Nuevo usuario conoce la oferta]
+ C --> D[Prueba y obtiene valor]
+ D --> A
+~~~
+
+Un bucle se diferencia de una campaña aislada porque una salida del sistema alimenta una nueva entrada. Medir si el ciclo ocurre, cuánto tarda y qué calidad tienen los nuevos usuarios.
+
+### 8.20. Árbol de North Star Metric
+
+Ejemplo didáctico para un servicio de reservas:
+
+~~~mermaid
+flowchart TD
+ A[Reservas completadas con éxito] --> B[Usuarios activos con necesidad]
+ A --> C[Disponibilidad de proveedores]
+ A --> D[Tasa de reserva completada]
+ D --> E[Facilidad de búsqueda]
+ D --> F[Pago y confirmación]
+ D --> G[Asistencia y cancelaciones]
+~~~
+
+La métrica principal debe representar valor recibido. Acompañarla con métricas de protección para evitar crecimiento a costa de mala experiencia.
+
+### 8.21. Ciclo de experimentación
+
+~~~mermaid
+flowchart TD
+ A[Detectar oportunidad] --> B[Formular hipótesis]
+ B --> C[Estimar impacto y riesgo]
+ C --> D[Diseñar prueba]
+ D --> E[Definir métricas y muestra]
+ E --> F[Ejecutar]
+ F --> G[Analizar incertidumbre]
+ G --> H{¿Evidencia suficiente?}
+ H -->|Sí| I[Escalar o institucionalizar]
+ H -->|No| J[Aprender y rediseñar]
+ J --> B
+~~~
+
+### 8.22. Matriz ICE y RICE
+
+ICE utiliza impacto, confianza y facilidad; RICE añade alcance y divide por esfuerzo. Son marcos de priorización, no algoritmos objetivos. Cada puntuación debe explicarse con evidencia y acompañarse de filtros de riesgo, cumplimiento y capacidad.
+
+### 8.23. Dashboard de crecimiento
+
+| Área | Indicador | Riesgo de optimizarlo aisladamente |
+|---|---|---|
+| Adquisición | CAC por canal | Comprar contactos de baja calidad |
+| Activación | Tiempo hasta primer valor | Forzar pasos superficiales |
+| Retención | Retención por cohorte | Ignorar valor real |
+| Ingreso | Margen y expansión | Incentivar ventas inadecuadas |
+| Referencia | Invitaciones convertidas | Generar spam |
+| Calidad | Reclamos y cancelaciones | Ocultar efectos negativos |
+
+### 8.24. Cómo piensa un profesional de Growth
+
+No pregunta qué campaña hacemos ahora. Pregunta cuál es la restricción que impide crecer, qué evidencia la demuestra y qué experimento pequeño puede reducir la incertidumbre. Un buen equipo también sabe detener una iniciativa que produce volumen sin retención o margen.
+
+**Idea de Sean Ellis, en paráfrasis:** el crecimiento sostenible requiere entender qué valor hace que los usuarios quieran volver y recomendar, antes de escalar adquisición.
