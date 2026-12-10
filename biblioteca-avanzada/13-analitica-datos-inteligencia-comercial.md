@@ -1,0 +1,131 @@
+# Analítica de datos e inteligencia comercial
+
+## 1. De los datos a las decisiones
+
+La analítica comercial convierte registros de marketing, ventas, clientes, operaciones y finanzas en información útil para decidir. Un tablero no es valioso por mostrar muchos gráficos, sino por permitir detectar cambios, explicar diferencias y actuar.
+
+## 2. Cuatro niveles de analítica
+
+- Descriptiva: ¿qué ocurrió?
+- Diagnóstica: ¿qué factores podrían explicarlo?
+- Predictiva: ¿qué podría ocurrir?
+- Prescriptiva: ¿qué acción conviene evaluar?
+
+La analítica predictiva estima probabilidades, no certezas. La prescriptiva depende de objetivos, restricciones y consecuencias.
+
+## 3. Calidad de datos
+
+Antes de analizar:
+1. Verificar origen y responsable.
+2. Definir cada campo.
+3. Revisar fechas y zona horaria.
+4. Identificar duplicados.
+5. Tratar faltantes.
+6. Comprobar unidades y monedas.
+7. Revisar consistencia entre sistemas.
+8. Documentar transformaciones.
+
+Un CRM puede tener 10,000 contactos y aun así ser poco útil si hay duplicados, datos desactualizados y estados comerciales inconsistentes.
+
+## 4. Modelo de datos comercial
+
+Entidades comunes:
+- Cliente.
+- Contacto.
+- Cuenta.
+- Oportunidad.
+- Cotización.
+- Pedido.
+- Producto.
+- Interacción.
+- Campaña.
+- Incidencia.
+- Factura y cobro.
+
+Las relaciones deben diseñarse para evitar contar varias veces una misma venta o cliente. Una oportunidad puede tener múltiples contactos; una cuenta puede realizar múltiples pedidos.
+
+## 5. Métricas y definiciones
+
+Cada KPI debe tener:
+- Nombre.
+- Propósito.
+- Fórmula.
+- Unidad.
+- Población.
+- Período.
+- Fuente.
+- Frecuencia.
+- Responsable.
+- Segmentos.
+- Limitaciones.
+
+Ejemplo: «tasa de conversión» es incompleta sin aclarar si se calcula sobre visitantes, contactos, leads calificados o propuestas.
+
+## 6. Segmentación analítica
+
+Se puede comparar comportamiento por:
+- Canal.
+- Región.
+- Producto.
+- Tipo de cliente.
+- Antigüedad.
+- Tamaño de cuenta.
+- Vendedor.
+- Cohorte de adquisición.
+
+La segmentación debe tener una razón. Crear demasiados cortes puede producir conclusiones inestables o revelar datos personales.
+
+## 7. Embudo y análisis de pérdidas
+
+Medir el volumen y conversión por etapa. Si 100 oportunidades calificadas producen 60 reuniones, 30 propuestas y 9 ventas:
+- Reunión sobre oportunidad: 60 %.
+- Propuesta sobre reunión: 50 %.
+- Venta sobre propuesta: 30 %.
+- Venta sobre oportunidad: 9 %.
+
+La etapa con menor tasa no necesariamente es el principal problema; debe considerarse impacto, volumen, duración y calidad.
+
+## 8. Análisis de cohortes
+
+Agrupar clientes por fecha o característica y observar retención, ingresos y uso en períodos equivalentes. Ayuda a detectar si un cambio de canal o producto está asociado con clientes de mejor permanencia.
+
+## 9. Atribución comercial
+
+Los modelos de atribución distribuyen crédito entre interacciones. El primer contacto puede haber generado descubrimiento; el último puede haber facilitado conversión. Ninguno demuestra por sí solo el efecto incremental.
+
+Cuando se necesita medir causalidad, diseñar experimentos o utilizar métodos cuasiexperimentales.
+
+## 10. Forecasting
+
+Un pronóstico combina historial, estacionalidad, pipeline, capacidad y supuestos. Debe incluir error histórico y escenarios.
+
+No confundir:
+- Meta: lo que se desea alcanzar.
+- Pronóstico: estimación de lo que probablemente ocurrirá.
+- Compromiso: resultado asumido por un responsable bajo condiciones explícitas.
+
+## 11. Visualización
+
+Elegir gráfico según pregunta:
+- Línea: evolución temporal.
+- Barras: comparación entre categorías.
+- Dispersión: relación entre variables.
+- Histograma: distribución.
+- Cohorte o mapa de calor: comportamiento por período y grupo.
+- Tabla: detalle y trazabilidad.
+
+No usar gráficos 3D innecesarios, ejes truncados que exageren cambios ni colores que sugieran causalidad.
+
+## 12. Caso de análisis
+
+Las ventas suben 18 %, pero el margen cae 7 %. Descomponer por producto, canal, segmento, descuento y costo de entrega. Puede que la mezcla haya cambiado hacia productos de menor margen o que aumenten ventas urgentes. El promedio general no revela la causa.
+
+## 13. Referencias
+
+- Provost, F. y Fawcett, T. *Data Science for Business*.
+- Few, S. *Information Dashboard Design*.
+- Farris, P. W. et al. *Marketing Metrics*.
+- Davenport, T. H. y Harris, J. G. *Competing on Analytics*.
+- Kohavi, R., Tang, D. y Xu, Y. *Trustworthy Online Controlled Experiments*.
+
+[Volver a la biblioteca avanzada](./00-como-estudiar-y-usar-el-manual.md).
