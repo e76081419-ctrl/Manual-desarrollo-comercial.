@@ -206,3 +206,15 @@ La mención de un autor no significa que todos los modelos estén universalmente
 - TikTok Shop. [AI-Generated Content Restrictions and Requirements](https://seller-us.tiktok.com/university/essay?knowledge_id=491489038501663).
 
 **Nota:** las cifras de GMV y adopción publicadas por JD.com son datos de la propia empresa. Las funciones y políticas de TikTok Shop pueden variar por mercado; la documentación estadounidense no debe interpretarse como política universal para Perú.
+
+## 18. Ruta de aprendizaje de avatares y humanos digitales
+
+- HeyGen. [Sitio oficial](https://www.heygen.com/).
+- HeyGen. [LiveAvatar: introducción](https://help.heygen.com/en/articles/12758516-introducing-liveavatar).
+- HeyGen. [Guía de creación de avatar personalizado](https://help.heygen.com/en/articles/9612935-liveavatar-custom-liveavatar-creation-guide).
+- BytePlus. [Sitio oficial](https://www.byteplus.com/).
+- BytePlus. [Digital Human overview](https://docs.byteplus.com/es/docs/byteplus-livesaas/digital-human-overview).
+- BytePlus. [Preparación de audio y video](https://docs.byteplus.com/en/docs/byteplus-livesaas/preparing-audio-and-video-for-digital-human-livestreaming).
+- Syntopia. [Sitio oficial](https://syntopia.ai/).
+- Tencent Cloud. [Sitio oficial](https://www.tencentcloud.com/).
+- Baidu. [General Business](https://ir.baidu.com/baidu-general-business/).
