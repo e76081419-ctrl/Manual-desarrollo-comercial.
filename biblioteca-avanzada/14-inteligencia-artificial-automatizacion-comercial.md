@@ -155,3 +155,59 @@ La automatización no es conveniente si el costo de supervisión y riesgo supera
 - Davenport, T. H. y Ronanki, R. (2018). Artificial Intelligence for the Real World. *Harvard Business Review*.
 
 [Volver a la biblioteca avanzada](./00-como-estudiar-y-usar-el-manual.md).
+
+## 13. Cómo evaluar una respuesta generada por IA
+
+La evaluación debe considerar exactitud factual, completitud, relevancia, consistencia, citas y trazabilidad, cumplimiento de instrucciones, privacidad, tono y claridad, y comportamiento ante falta de información.
+
+Crear un conjunto de pruebas con ejemplos reales anonimizados, casos difíciles y preguntas cuya respuesta correcta sea «no hay información suficiente». No evaluar el sistema únicamente con demostraciones seleccionadas.
+
+## 14. Alucinaciones y verificación
+
+Un modelo generativo produce respuestas plausibles, pero puede inventar referencias, cifras o relaciones. Para reducir el riesgo: exigir fuente para afirmaciones verificables, abrir y revisar la fuente, comprobar fecha y contexto, recalcular cifras, separar citas textuales de paráfrasis, señalar incertidumbre y abstenerse cuando falta evidencia.
+
+Una respuesta fluida no equivale a una respuesta verdadera.
+
+## 15. RAG: recuperación de conocimiento con fuentes
+
+Un sistema RAG necesita una colección documental autorizada, un proceso de indexación, recuperación de fragmentos, generación y evaluación. La calidad depende de vigencia del documento, permisos, metadatos, segmentación, estrategia de búsqueda, ranking de resultados, instrucciones de respuesta y trazabilidad de fuentes.
+
+Si un documento antiguo contradice una política actual, el sistema debe reconocer vigencia y autoridad. No basta recuperar el fragmento con mayor coincidencia textual.
+
+## 16. Automatización y niveles de riesgo
+
+Clasificar automatizaciones:
+- bajo riesgo: organizar archivos o resumir material no sensible;
+- riesgo moderado: clasificar solicitudes o sugerir respuestas;
+- alto riesgo: decisiones que afectan acceso, crédito, empleo, salud, derechos o condiciones importantes.
+
+Cuanto mayor sea el impacto, más controles se requieren: revisión humana competente, registro, explicación, posibilidad de corregir, pruebas, monitoreo y mecanismo de apelación.
+
+## 17. Human-in-the-loop
+
+La supervisión humana debe ser real, no un botón de aprobación automática. La persona debe contar con información, tiempo, autoridad y capacidad para rechazar la recomendación del modelo.
+
+Definir cuándo se escala: baja confianza, datos contradictorios, cliente vulnerable, solicitud legal, incidente de seguridad o decisión de alto impacto.
+
+## 18. Caso de uso: asistente de ventas
+
+Un asistente puede resumir reuniones y preparar borradores de seguimiento. El flujo seguro:
+1. informar y obtener permisos necesarios para grabar o procesar;
+2. limitar acceso a la transcripción;
+3. generar un resumen con hechos y tareas;
+4. permitir corrección por el vendedor;
+5. no enviar automáticamente sin aprobación;
+6. registrar cambios;
+7. eliminar o retener según política.
+
+El modelo no debe inventar compromisos ni atribuir al cliente una aceptación que no expresó.
+
+## 19. Cálculo de valor de automatización
+
+Comparar costo actual con costo futuro: tiempo humano ahorrado, costo de tecnología, integración, capacitación, revisión, errores, soporte, seguridad y mantenimiento.
+
+Una automatización puede reducir minutos por tarea y aumentar el volumen de errores. Evaluar calidad total, no solo velocidad.
+
+## 20. Ejercicio de gobernanza
+
+Una empresa quiere utilizar IA para priorizar clientes potenciales. Define variables permitidas, datos prohibidos, finalidad, evaluación de sesgo, métricas de error, revisión humana y procedimiento de reclamo. Explica por qué una puntuación no debe ser la única razón para excluir a un posible cliente.
