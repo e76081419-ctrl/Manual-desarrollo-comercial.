@@ -156,3 +156,44 @@ Para cada capítulo:
 7. Escribir una recomendación de una página con evidencia y supuestos.
 
 La meta es construir criterio aplicable, no memorizar vocabulario.
+
+## Atlas visual de aprendizaje y desarrollo profesional
+
+### Ruta para estudiar cualquier disciplina
+
+~~~mermaid
+flowchart TD
+ A[Concepto nuevo] --> B[Definir con palabras propias]
+ B --> C[Comprender teoría y autor]
+ C --> D[Observar un caso real]
+ D --> E[Aplicar una herramienta]
+ E --> F[Evaluar límites y errores]
+ F --> G[Diseñar una prueba]
+ G --> H[Explicar y enseñar a otra persona]
+ H --> I[Transferir a otro sector]
+~~~
+
+### Escalera de dominio
+
+| Nivel | Qué puede hacer el estudiante |
+|---|---|
+| Reconocer | Identifica términos y conceptos |
+| Explicar | Describe el significado y la lógica |
+| Aplicar | Ejecuta el método en un caso |
+| Analizar | Compara causas, datos y alternativas |
+| Evaluar | Detecta límites y defiende una decisión |
+| Crear | Diseña un método o experimento pertinente |
+
+### Ficha de lectura de un profesional
+
+Al estudiar a un autor o experto, registrar: problema que intentaba resolver, época y contexto, concepto central, método que desarrolló, evidencia utilizada, límites reconocidos, críticas posteriores y aplicación actual. Así se aprende a comprender una perspectiva y no solo memorizar una frase.
+
+### Cuaderno de pensamiento profesional
+
+Después de cada tema, escribir:
+- ¿Qué observa un principiante que el experto podría pasar por alto?
+- ¿Qué variable importante todavía no estoy midiendo?
+- ¿Qué explicación alternativa existe?
+- ¿Qué evidencia cambiaría mi opinión?
+- ¿Qué decisión sería prematura?
+- ¿Qué puedo practicar esta semana?
