@@ -356,3 +356,70 @@ No escucha únicamente la demanda («baje el precio»); busca el interés detrá
 | Margen por venta | Contribución después de costos atribuibles |
 | Motivos de pérdida | Razones registradas y verificadas |
 | Renovación | Clientes que continúan según período definido |
+
+### 6.32. Laboratorio de persuasión: ordenar una idea para que convenza
+
+Una explicación persuasiva debe ser comprensible, relevante y demostrable. Puede utilizar la estructura PREP:
+
+- **Punto:** presentar la idea principal.
+- **Razón:** explicar por qué importa.
+- **Ejemplo o evidencia:** mostrar un caso, dato o demostración.
+- **Punto de cierre:** resumir la conclusión y proponer el siguiente paso.
+
+Ejemplo: «Recomiendo comenzar con un piloto de un área. Así limitamos el riesgo y comprobamos la adopción antes de invertir en toda la empresa. En una prueba de alcance similar podremos medir tiempo, errores y uso. Si los resultados cumplen los criterios acordados, escalamos».
+
+### 6.33. Storytelling profesional sin inventar historias
+
+Una historia comercial puede organizarse en contexto, dificultad, decisión, acción, resultado y aprendizaje. El caso debe ser real o identificarse como hipotético. Si se presentan cifras, señalar período, población y fuente.
+
+No exagerar un caso aislado ni convertir una correlación en promesa. La historia sirve para hacer comprensible la evidencia, no para reemplazarla.
+
+### 6.34. Catálogo de objeciones y preguntas de precisión
+
+| Objeción | Pregunta para comprender | Respuesta profesional posible |
+|---|---|---|
+| «Está caro» | ¿Con qué alternativa o presupuesto lo compara? | Comparar alcance, costo total y resultados |
+| «No es el momento» | ¿Qué tendría que cambiar para que sea prioritario? | Acordar una fecha o criterio de revisión |
+| «Ya tenemos proveedor» | ¿Qué aspectos valora y qué mejoraría? | Explorar diferencia sin descalificar |
+| «No confío todavía» | ¿Qué evidencia o garantía necesita? | Demostración, piloto o referencias verificables |
+| «Debo consultarlo» | ¿Quién participa y qué necesita evaluar? | Preparar información para todos los decisores |
+| «No necesitamos eso» | ¿Cómo resuelven actualmente esa tarea? | Confirmar si existe un problema real; aceptar que quizá no hay encaje |
+| «Envíame información» | ¿Qué aspecto le sería más útil comparar? | Enviar material breve y pertinente |
+
+### 6.35. Voz, presencia y comunicación no verbal
+
+La comunicación profesional combina contenido, voz y conducta:
+- **Ritmo:** hablar suficientemente despacio para que se entienda, sin sonar artificial.
+- **Pausas:** separar ideas y permitir que el interlocutor piense.
+- **Articulación:** pronunciar con claridad y evitar terminar frases sin energía.
+- **Volumen:** adecuarlo al espacio, sin competir por imponerse.
+- **Mirada y postura:** mostrar atención, sin convertir el contacto visual en presión.
+- **Escucha:** no preparar la respuesta mientras la otra persona todavía explica.
+
+La comunicación no verbal no permite leer pensamientos con certeza. Interpretar gestos como hipótesis y confirmar mediante preguntas.
+
+### 6.36. Plan de práctica de comunicación y negociación: 30 días
+
+| Semana | Entrenamiento | Evidencia de progreso |
+|---|---|---|
+| 1. Escucha | Resumir, preguntar y confirmar | El interlocutor valida el resumen |
+| 2. Claridad | Pitch, PREP y explicación de 2 minutos | Idea entendida sin aclaraciones repetidas |
+| 3. Objeciones | Role-play con objeciones difíciles | Respuestas sin defensividad ni exageración |
+| 4. Negociación | BATNA, intereses, opciones y cierre | Acuerdo documentado y margen calculado |
+
+### 6.37. Rúbrica para evaluar una conversación
+
+Puntuar de 1 a 5: preparación, claridad, escucha, calidad de preguntas, comprensión de intereses, evidencia, manejo emocional, creatividad de opciones, transparencia y cierre. Grabar simulaciones con consentimiento y revisar un aspecto por práctica, no diez a la vez.
+
+### 6.38. Negociación difícil y manejo de desacuerdo
+
+Cuando la conversación se tensa:
+1. Bajar el ritmo y no responder al ataque con otro ataque.
+2. Separar la relación personal del asunto concreto.
+3. Nombrar el desacuerdo sin atribuir intenciones.
+4. Volver a intereses y criterios verificables.
+5. Proponer opciones reversibles o una prueba limitada.
+6. Confirmar qué quedó acordado y qué sigue abierto.
+7. Pausar o retirarse si existe presión indebida, engaño o falta de condiciones para un acuerdo responsable.
+
+La meta no es «ganar la discusión», sino alcanzar un acuerdo claro y sostenible o reconocer que no existe una zona viable de acuerdo.
