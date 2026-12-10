@@ -105,16 +105,16 @@ La ampliación incorpora, entre otros desarrollos:
 
 | Volumen | Recursos visuales incorporados |
 |---|---|
-| 01 Marketing estratégico | Cascada estratégica, FODA cruzado, Ansoff y Balanced Scorecard |
+| 01 Marketing estratégico | PESTEL, FODA/TOWS, Ansoff, BCG, ERRC y Balanced Scorecard |
 | 02 Psicología | Flujo de conducta, COM-B, experimentos y matriz de persuasión ética |
 | 03 Investigación | Flujo de investigación, comparación de métodos y tablero de calidad |
 | 04 Branding | Identidad-experiencia, arquitectura y auditoría de marca |
 | 05 Marketing digital | Embudo, bucle de adquisición y dashboard por etapas |
-| 06 Ventas y negociación | SPIN, mapa de decisores, BATNA, concesiones y entrenamiento de comunicación |
+| 06 Ventas y negociación | SPIN, mapa de decisores, BATNA, concesiones, PREP, objeciones y práctica oral de 30 días |
 | 07 Pricing | Flujo de precio, paquetes, experimento y dashboard de rentabilidad |
 | 08 CRM | Ciclo de vida, Journey Map, Blueprint y salud de clientes |
 | 09 Growth | Growth loops, árbol de métricas y tarjeta experimental |
-| 10 Estrategia competitiva | Cinco fuerzas, grupos estratégicos y posición |
+| 10 Estrategia competitiva | Cinco fuerzas, grupos estratégicos, VRIO y posición |
 | 11 Operaciones | Flujo de valor, PDCA, SIPOC e Ishikawa |
 | 12 Finanzas | Modelo de negocio, estado de resultados y ciclo de caja |
 | 13 Analítica | Arquitectura de datos, árboles de KPI y dashboard |
