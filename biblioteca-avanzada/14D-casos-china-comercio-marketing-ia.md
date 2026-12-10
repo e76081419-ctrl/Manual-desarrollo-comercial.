@@ -346,3 +346,23 @@ Completa:
 **Conclusión del laboratorio:** la ventaja competitiva no está en tener más agentes. Está en conectar bien la inteligencia con el producto, los datos, la distribución, el servicio y la confianza.
 
 [Volver al volumen 14A](./14A-panorama-mundial-china-modelos-productos-2026.md) · [Volver al volumen 14](./14-inteligencia-artificial-automatizacion-comercial.md)
+
+## 3.5. Actualización: Doubao Shopping en prueba limitada
+
+A finales de noviembre de 2026, reportes de medios tecnológicos describieron una prueba limitada de una entrada «Doubao Shopping» dentro de Doubao, conectada con el ecosistema de Douyin E-commerce. La experiencia se describió como una mezcla de catálogo, comparación conversacional y acceso a la tienda.
+
+Un análisis de producto publicado por 36Kr observó que, durante las pruebas, el asistente ayudaba a resumir y comparar productos, pero no se comportaba en todos los escenarios como un agente plenamente autónomo: algunas acciones y cambios de pantalla seguían dependiendo del usuario, y se reportaron dificultades de continuidad de contexto en ciertas interacciones. [36Kr: evaluación de Doubao Shopping](https://eu.36kr.com/en/p/4096118265288328) · [Ebrun: prueba beta de Doubao Shopping](https://english.ebrun.com/20261125/722997.shtml)
+
+**Lección profesional:** no confundir una interfaz de compra conversacional con autonomía completa. Evaluar por separado recomendación, memoria de contexto, carrito, pago, postventa y autorización.
+
+## 4.4. Tmall Business Advisor y Dianxiaomi: agentes para el comerciante
+
+Alibaba informó en marzo de 2026 que Tmall ampliaría las capacidades agénticas de Business Advisor para apoyar análisis de tiendas, colocación de anuncios, servicio al cliente y procesos posteriores a la venta. También comunicó que Dianxiaomi, su herramienta de atención con IA, había sido probada por 200,000 comerciantes y que la empresa reportaba un aumento de conversión del 30% en ese piloto. Esta cifra es un resultado reportado por Alibaba y no una evaluación independiente controlada. [Alibaba: Tmall merchant agentic capabilities, 27 marzo 2026](https://home.alibabagroup.com/en-US/document-1975267612359131136)
+
+**Qué aprender:** los agentes no solo atienden al comprador. También pueden trabajar para el comerciante: inspeccionar la tienda, analizar ventas, preparar anuncios, producir materiales y resolver tareas de postventa.
+
+## 5.1. Tencent AIM+: IA para optimización de publicidad
+
+En su documentación corporativa de 2026, Tencent describió AIM+ como una solución automatizada de gestión de campañas que ayuda a los anunciantes a ejecutar y ajustar la compra de medios en su inventario publicitario. Tencent informó que AIM+ representaba aproximadamente el 30% del gasto de servicios de marketing de sus anunciantes en el primer trimestre de 2026. Se trata de una cifra comunicada por la propia compañía y debe leerse como dato de adopción de su plataforma, no como prueba independiente de incremento de rentabilidad. [Tencent: documento corporativo 2026](https://www.tencent.com/wp-content/uploads/2026/10/c700_Joshua-PS-Publication-Announcement.pdf)
+
+**Qué aprender:** la IA puede intervenir en la selección de inventario publicitario, pujas, recomendación y optimización de campañas. El anunciante debe seguir midiendo margen incremental, calidad de cliente y atribución.
