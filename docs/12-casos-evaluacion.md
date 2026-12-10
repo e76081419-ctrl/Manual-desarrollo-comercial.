@@ -253,3 +253,59 @@ Para cada caso, elaborar:
 - **Avanzado:** integra estrategia, economía, operaciones y comportamiento; reconoce incertidumbre y diseña una intervención verificable.
 
 La calificación debe valorar la calidad del razonamiento, no la cantidad de matrices presentadas.
+
+## Laboratorio visual: método universal para resolver casos
+
+### 12.10. Árbol de diagnóstico
+
+~~~mermaid
+flowchart TD
+ A[Problema observado] --> B{¿Está bien medido?}
+ B -->|No| C[Definir indicador y línea base]
+ B -->|Sí| D[Segmentar y localizar]
+ C --> D
+ D --> E[Formular causas alternativas]
+ E --> F[Buscar evidencia]
+ F --> G{¿Causa respaldada?}
+ G -->|No| H[Recolectar más información]
+ H --> E
+ G -->|Sí| I[Diseñar alternativas]
+ I --> J[Comparar impacto, costo y riesgo]
+ J --> K[Piloto y métricas]
+ K --> L[Escalar, ajustar o detener]
+~~~
+
+### 12.11. Matriz para comparar alternativas
+
+| Criterio | Alternativa A | Alternativa B | Evidencia necesaria |
+|---|---|---|---|
+| Impacto esperado | Alto/medio/bajo | Alto/medio/bajo | Línea base y mecanismo |
+| Costo total | Estimación | Estimación | Cotización y horas |
+| Tiempo | Plazo | Plazo | Capacidad y dependencias |
+| Riesgo | Operativo/comercial | Operativo/comercial | Escenarios |
+| Reversibilidad | Fácil/difícil | Fácil/difícil | Plan de salida |
+| Efecto en cliente | Positivo/neutral/negativo | Positivo/neutral/negativo | Prueba y feedback |
+
+### 12.12. Dashboard de seguimiento del proyecto
+
+| Dimensión | Indicador | Frecuencia | Responsable |
+|---|---|---|---|
+| Alcance | Entregables aceptados | Semanal | Líder |
+| Tiempo | Hitos cumplidos | Semanal | PM |
+| Presupuesto | Real frente a plan | Mensual | Finanzas |
+| Resultado | KPI principal | Según ciclo | Dueño del proceso |
+| Calidad | Errores y retrabajo | Semanal | Calidad |
+| Cliente | Satisfacción y reclamos | Mensual | Servicio |
+| Riesgo | Riesgos abiertos | Semanal | Equipo |
+
+### 12.13. Guion para defender una recomendación
+
+«El problema que observamos es ____. La evidencia principal es ____. Consideramos tres causas posibles: ____. Las contrastamos mediante ____. Recomendamos ____ porque ofrece el mejor equilibrio entre impacto, costo, tiempo y riesgo. La principal limitación es ____. Mediremos el resultado con ____ y revisaremos la decisión si ____».
+
+### 12.14. Cómo piensa una persona consultora experimentada
+
+No llega con una solución preparada para cualquier empresa. Primero delimita el problema, pregunta qué decisión debe tomarse, busca datos, contrasta explicaciones y presenta alternativas. Sabe decir «todavía no tenemos evidencia suficiente». Su autoridad proviene del método y la claridad.
+
+### 12.15. Ejercicio de pensamiento crítico
+
+Para cada caso del manual, escribe una recomendación contraria a tu primera intuición. Después busca qué evidencia permitiría decidir entre ambas. Esta práctica reduce el sesgo de confirmación y fortalece la capacidad de argumentar.
