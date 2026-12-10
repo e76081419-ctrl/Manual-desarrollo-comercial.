@@ -147,3 +147,5 @@ La sección 14 se amplía en seis volúmenes para estudiar IA desde fundamentos 
 | [14F. Laboratorio práctico](./14F-laboratorio-prompts-experimentos-casos.md) | Prompts, ejercicios, simulaciones, experimentos y evaluación final |
 
 **Corte de actualidad:** 10 de diciembre de 2026. Los anuncios de proveedores se identifican como tales; las pruebas limitadas, betas y vistas previas no se presentan como disponibilidad general. Revisar la documentación original antes de contratar o implementar.
+
+| [14G. Humanos digitales y LIVE selling con IA](./14G-humanos-digitales-livestream-comercio-ia.md) | Avatares realistas, voz, gestos, comentarios en vivo, TikTok/Shopee, ventas, métricas, casos de China y laboratorio |
