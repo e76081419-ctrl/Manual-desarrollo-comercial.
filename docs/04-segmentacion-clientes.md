@@ -227,3 +227,69 @@ Una empresa puede descubrir que el segmento que genera más contactos no produce
 ### 4.20. Ejercicio aplicado
 
 Una empresa de capacitación atiende estudiantes, profesionales independientes y equipos corporativos. Compara necesidades, urgencia, forma de compra, presupuesto, duración del ciclo, canal, costo de atención y posibilidad de renovación. Selecciona un segmento inicial y explica qué datos adicionales necesita antes de ampliar la oferta.
+
+## Laboratorio visual: construir segmentos que permitan actuar
+
+### 4.21. Flujo de segmentación
+
+~~~mermaid
+flowchart TD
+ A[Mercado amplio] --> B[Datos y entrevistas]
+ B --> C[Variables de necesidad y conducta]
+ C --> D[Grupos con patrones comunes]
+ D --> E[Validar diferencias]
+ E --> F[Medir atractivo y costo de servir]
+ F --> G[Elegir segmento prioritario]
+ G --> H[Diseñar oferta y canal]
+ H --> I[Medir y revisar]
+~~~
+
+### 4.22. Matriz de atractivo de segmentos
+
+Puntuar cada criterio con una escala definida antes de evaluar. Los pesos son ilustrativos y deben adaptarse a la estrategia.
+
+| Criterio | Peso ejemplo | Segmento A | Segmento B |
+|---|---:|---:|---:|
+| Intensidad del problema | 25 % | 4 | 3 |
+| Capacidad de pago | 20 % | 3 | 5 |
+| Accesibilidad | 15 % | 5 | 2 |
+| Margen potencial | 20 % | 4 | 4 |
+| Compatibilidad operativa | 20 % | 5 | 3 |
+
+Puntaje ponderado = suma de peso por puntuación. La matriz ordena hipótesis, no reemplaza datos. Hacer análisis de sensibilidad para comprobar si pequeñas variaciones cambian la prioridad.
+
+### 4.23. Perfil de cliente ideal (ICP) y persona
+
+~~~mermaid
+flowchart LR
+ A[Sector y tamaño] --> D[ICP: ajuste de cuenta]
+ B[Problema y urgencia] --> D
+ C[Tecnología y capacidad] --> D
+ D --> E[Roles de compra]
+ E --> F[Usuario]
+ E --> G[Evaluador]
+ E --> H[Comprador económico]
+ E --> I[Autorizador]
+~~~
+
+El ICP describe condiciones de una cuenta compatible. La persona representa un rol o patrón de decisión basado en investigación; no es una caricatura demográfica.
+
+### 4.24. Mapa de recorrido por segmento
+
+| Etapa | Pregunta del cliente | Respuesta que debe diseñar la empresa |
+|---|---|---|
+| Descubrimiento | ¿Esto resuelve mi problema? | Contenido relevante |
+| Evaluación | ¿Es adecuado para mi situación? | Comparación y demostración |
+| Compra | ¿Qué incluye y cuánto cuesta? | Alcance y condiciones claras |
+| Uso | ¿Cómo obtengo el resultado? | Incorporación y soporte |
+| Renovación | ¿Sigue aportando valor? | Evidencia de resultados |
+
+### 4.25. Dashboard de segmentación
+
+Indicadores mínimos: tamaño estimado, contactos compatibles, tasa de calificación, conversión, CAC, margen, retención, costo de servicio y tiempo del ciclo. Comparar cohortes y no solo promedios generales.
+
+### 4.26. Cómo piensa un estratega de segmentación
+
+Busca dónde coinciden una necesidad importante, disposición real a pagar y capacidad de entrega rentable. También sabe a quién no conviene atender todavía. Elegir un segmento implica renunciar temporalmente a otros para concentrar recursos.
+
+**Idea de Philip Kotler, en paráfrasis:** el marketing estratégico exige elegir mercados y diseñar una oferta que responda a sus necesidades, no limitarse a promover productos existentes.
