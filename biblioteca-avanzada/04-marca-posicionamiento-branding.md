@@ -269,3 +269,43 @@ Conviene combinar indicadores de conocimiento, asociaciones, consideración, pre
 ## 20. Ejercicio de posicionamiento
 
 Una empresa de capacitación ofrece cursos de administración, Excel, ventas y liderazgo. Su comunicación afirma «calidad, innovación y excelencia», atributos demasiado generales. Selecciona un segmento específico, identifica un resultado laboral importante, compara alternativas reales, elige un atributo demostrable, redacta una declaración de posicionamiento y define tres pruebas operativas que hagan creíble la promesa. Indica también qué no debería prometer.
+
+## Atlas visual: identidad, posicionamiento y gestión de marca
+
+### De identidad a experiencia
+
+~~~mermaid
+flowchart TD
+ A[Propósito y estrategia] --> B[Identidad de marca]
+ B --> C[Posicionamiento deseado]
+ C --> D[Mensajes y códigos]
+ D --> E[Experiencia en cada punto de contacto]
+ E --> F[Percepción del público]
+ F --> G[Medición y ajuste]
+ G --> B
+~~~
+
+### Arquitectura de marca: decisión estructural
+
+| Modelo | Lógica | Ventaja | Riesgo |
+|---|---|---|---|
+| Marca única | Una marca principal para varias ofertas | Aprovecha reconocimiento | Un fallo puede afectar todo |
+| Marcas respaldadas | Marcas de producto con respaldo corporativo | Equilibra autonomía y confianza | Arquitectura compleja |
+| Marcas independientes | Cada oferta tiene identidad propia | Segmentación clara | Mayor inversión y gestión |
+
+### Auditoría visual de marca
+
+| Dimensión | Qué observar | Evidencia |
+|---|---|---|
+| Reconocimiento | ¿Identifican la marca? | Pruebas espontáneas y asistidas |
+| Asociaciones | ¿Qué ideas relacionan? | Entrevistas y encuestas |
+| Diferenciación | ¿Qué la distingue? | Comparación competitiva |
+| Coherencia | ¿La experiencia cumple la promesa? | Auditoría de canales y servicio |
+| Preferencia | ¿La consideran? | Estudios por segmento |
+| Valor económico | ¿Aporta margen o retención? | Datos comerciales y financieros |
+
+### Cómo piensa un director de marca
+
+No confunde identidad visual con marca. Sabe que un logotipo puede ser reconocible, pero si el servicio incumple la promesa, la experiencia destruye la confianza. Protege consistencia, pero también adapta el lenguaje a los contextos y públicos sin perder significado.
+
+**Idea de David Aaker, en paráfrasis:** el valor de marca se construye con activos como conocimiento, asociaciones, calidad percibida y lealtad; no se reduce al diseño del símbolo.
