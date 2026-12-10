@@ -347,3 +347,77 @@ Antes de cerrar, confirmar necesidad y compatibilidad, alcance y exclusiones, pr
 Una distribuidora solicita «un CRM barato». No presentes todavía un software. Diseña una conversación para descubrir cuántos vendedores existen, cómo se registran clientes, qué información se pierde, cómo se hace seguimiento, qué sistemas deben integrarse, quién utilizará y aprobará, y qué resultado demostraría que la inversión valió la pena.
 
 Después compara si necesita un CRM completo, una mejora de proceso o simplemente una disciplina de seguimiento. La solución más costosa no siempre es la adecuada.
+
+## Atlas visual: conversación, influencia y negociación profesional
+
+### Mapa de una conversación de descubrimiento
+
+~~~mermaid
+flowchart TD
+ A[Acordar propósito y tiempo] --> B[Explorar contexto]
+ B --> C[Identificar dificultad]
+ C --> D[Cuantificar impacto]
+ D --> E[Definir resultado deseado]
+ E --> F[Identificar criterios y decisores]
+ F --> G[Comprobar encaje]
+ G --> H[Acordar siguiente paso]
+~~~
+
+### Mapa de poder e influencia en una compra B2B
+
+| Rol | Qué le importa | Cómo conversar |
+|---|---|---|
+| Usuario | Facilidad y utilidad | Demostración del trabajo cotidiano |
+| Responsable técnico | Integración y seguridad | Evidencia técnica |
+| Compras | Precio y condiciones | Comparación de alcance |
+| Finanzas | Retorno, caja y riesgo | Caso económico con supuestos |
+| Dirección | Prioridad y resultado | Síntesis ejecutiva |
+| Bloqueador potencial | Riesgo o carga de cambio | Escuchar objeciones y diseñar mitigación |
+
+### Preparación de negociación: hoja de trabajo
+
+| Elemento | Pregunta antes de entrar |
+|---|---|
+| Objetivo | ¿Qué resultado sería excelente y realista? |
+| Punto de reserva | ¿Cuál es el límite que no debo cruzar? |
+| BATNA | ¿Qué haré si no hay acuerdo? |
+| Intereses | ¿Qué necesita realmente cada parte? |
+| Opciones | ¿Qué variables se pueden intercambiar? |
+| Criterios | ¿Qué referencias objetivas hacen justo el acuerdo? |
+| Relación | ¿Cómo preservar respeto y claridad? |
+
+### Secuencia para manejar una objeción
+
+~~~mermaid
+flowchart LR
+ A[Escuchar sin interrumpir] --> B[Parafrasear]
+ B --> C[Preguntar para precisar]
+ C --> D[Responder con evidencia]
+ D --> E[Ofrecer alternativas]
+ E --> F[Confirmar comprensión]
+~~~
+
+### Desarrollo de la labia: entrenamiento deliberado
+
+La capacidad de expresarse se construye practicando escucha, estructura, vocabulario, síntesis y control emocional. Ejercicios:
+1. **Pitch de 30 segundos:** explicar el valor sin adjetivos vacíos.
+2. **Explicación de 2 minutos:** describir un problema, su impacto y una solución.
+3. **Escucha espejo:** resumir fielmente la postura del interlocutor antes de responder.
+4. **Preguntas de profundidad:** practicar preguntas abiertas, de precisión y de consecuencia.
+5. **Objeción inesperada:** responder sin ponerse a la defensiva.
+6. **Cierre claro:** resumir acuerdos, responsables y fecha.
+
+### Frases útiles que abren conversación sin presionar
+
+- «Para no asumir algo incorrecto, ¿me puede explicar cómo lo resuelven hoy?»
+- «¿Qué tendría que ocurrir para que esta alternativa valga la pena?»
+- «¿Qué riesgo le preocupa más de hacer el cambio?»
+- «Si el presupuesto no pudiera variar, ¿qué parte del alcance sería prioritaria?»
+- «¿Qué información necesitaría para tomar una decisión con tranquilidad?»
+- «Por lo que entiendo, el punto principal no es solo el precio, sino… ¿lo estoy interpretando bien?»
+
+### Cómo piensa un negociador de alto nivel
+
+Prepara alternativas antes de entrar, escucha intereses y no confunde firmeza con agresividad. No improvisa descuentos. Distingue entre una objeción real, una solicitud de información, una táctica de negociación y una falta de encaje. Sabe que el silencio puede dar espacio para pensar y que un acuerdo mal entendido no es un buen cierre.
+
+**Idea de Chris Voss, en paráfrasis:** escuchar activamente, etiquetar emociones con respeto y formular preguntas calibradas puede ayudar a comprender lo que la otra parte necesita; estas técnicas no sustituyen honestidad ni preparación.
