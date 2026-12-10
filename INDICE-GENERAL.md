@@ -120,3 +120,17 @@ Los capítulos ahora incorporan diagramas de proceso, mapas mentales, matrices F
 - [Proyecto integrador: trazabilidad, gobierno y dashboard](./biblioteca-avanzada/16-proyecto-integrador-diagnostico-empresa.md)
 
 Los diagramas Mermaid se muestran como gráficos en lectores compatibles, incluido GitHub. Las tablas funcionan como matrices y tableros de referencia; sus valores ilustrativos no deben confundirse con datos reales.
+
+## 9. Especialización: inteligencia artificial y automatización comercial
+
+La inteligencia artificial tiene un recorrido propio dentro del manual. No se limita al uso de asistentes para redactar: aborda modelos, datos, agentes, procesos, ventas, marketing, comercio, China y gobierno tecnológico.
+
+- [14. Fundamentos de IA aplicada al desarrollo comercial](./biblioteca-avanzada/14-inteligencia-artificial-automatizacion-comercial.md)
+- [14A. Panorama mundial, modelos, productos y China en 2026](./biblioteca-avanzada/14A-panorama-mundial-china-modelos-productos-2026.md)
+- [14B. Arquitectura técnica, agentes, RAG, APIs y protocolos](./biblioteca-avanzada/14B-arquitectura-agentes-datos-protocolos-seguridad.md)
+- [14C. Aplicaciones de IA en marketing, ventas, negociación, pricing y CRM](./biblioteca-avanzada/14C-playbooks-ia-marketing-ventas-crm.md)
+- [14D. Casos de China: Alibaba, ByteDance, Tencent, Baidu, JD, Meituan y Kuaishou](./biblioteca-avanzada/14D-casos-china-comercio-marketing-ia.md)
+- [14E. Implementación de IA para empresas y pymes latinoamericanas](./biblioteca-avanzada/14E-implementacion-ia-pymes-latinoamerica.md)
+- [14F. Laboratorio de prompts, experimentos y evaluación](./biblioteca-avanzada/14F-laboratorio-prompts-experimentos-casos.md)
+
+La investigación de actualidad tiene corte al 10 de diciembre de 2026. Los estados de disponibilidad, precios y condiciones de los productos pueden cambiar; verificar fuentes oficiales antes de una decisión de compra.
