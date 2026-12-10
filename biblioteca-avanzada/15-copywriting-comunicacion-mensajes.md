@@ -128,3 +128,55 @@ Antes de publicar, comprobar:
 - Miller, D. *Building a StoryBrand*.
 
 [Volver a la biblioteca avanzada](./00-como-estudiar-y-usar-el-manual.md).
+
+## 13. Nivel de conocimiento del público
+
+El mensaje debe corresponder a lo que el lector ya sabe:
+- no reconoce el problema;
+- reconoce el problema, pero no conoce soluciones;
+- conoce categorías de solución;
+- compara proveedores;
+- está listo para decidir.
+
+A una persona que no reconoce el problema conviene explicarle una situación y sus consecuencias. A quien compara proveedores se le deben presentar criterios, alcance, evidencia y diferencias. Repetir el mismo mensaje en todas las etapas desperdicia atención.
+
+## 14. Jerarquía de mensaje
+
+Una pieza comercial debe priorizar idea principal, beneficio relevante, mecanismo o explicación, prueba, condiciones y llamada a la acción.
+
+La jerarquía permite que el lector entienda lo esencial sin leer cada detalle, pero la información importante no debe ocultarse en letra pequeña.
+
+## 15. Titulares y claridad
+
+Un titular eficaz identifica una necesidad, resultado o pregunta relevante. Evitar superlativos sin prueba como «el mejor», «revolucionario» o «garantizado».
+
+Ejemplo:
+- Vago: «Llevamos tu negocio al siguiente nivel».
+- Más concreto: «Organiza las consultas de tus clientes y registra cada seguimiento en un solo proceso».
+
+El segundo comunica una función y un resultado comprensible, aunque todavía debe comprobarse que la solución realmente lo permita.
+
+## 16. Evidencia y credibilidad
+
+La prueba puede incluir demostración, datos con fuente y período, certificación vigente, caso documentado, metodología transparente, garantía contractual o reseñas auténticas.
+
+Una afirmación cuantitativa necesita contexto: tamaño de muestra, período, población y método. No utilizar un caso excepcional como promesa universal.
+
+## 17. Copywriting por formato
+
+- Anuncio: una necesidad, una promesa comprobable y una acción.
+- Página web: propuesta, público, funcionamiento, prueba y condiciones.
+- Email: contexto, motivo, información útil y siguiente paso.
+- Propuesta: diagnóstico, alcance, inversión, riesgos y responsabilidades.
+- Redes sociales: idea central, desarrollo útil y cierre coherente.
+- Mensaje de seguimiento: resumen fiel y acuerdo pendiente.
+
+El formato no debe cambiar la verdad de la promesa.
+
+## 18. Prueba editorial y A/B
+
+Antes de publicar revisar comprensión, exactitud, tono, accesibilidad y cumplimiento. En una prueba A/B cambiar una variable relevante cuando el diseño lo permita, asignar grupos comparables y medir la acción adecuada. No elegir una versión solo por clics si atrae contactos de baja calidad.
+
+## 19. Ejercicio de reescritura
+
+Reescribe «Somos líderes en soluciones innovadoras que transforman tu empresa» para tres públicos: una pequeña tienda, una clínica y un distribuidor. En cada caso especifica el problema, la función real de la oferta, el resultado esperado y la evidencia que necesitarías. No inventes capacidades de la empresa.
