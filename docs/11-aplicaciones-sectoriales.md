@@ -201,3 +201,55 @@ Antes de aplicar una metodología, revisar:
 - indicadores de resultado.
 
 El método general se mantiene, pero las variables y controles cambian con la industria.
+
+## Laboratorio visual: cómo cambia el proceso según la industria
+
+### 11.19. Mapa comparativo del proceso de compra
+
+~~~mermaid
+flowchart TD
+ A[Necesidad] --> B{Tipo de compra}
+ B --> C[Consumo: conveniencia y experiencia]
+ B --> D[B2B: valor, riesgo y aprobación]
+ B --> E[Industrial: especificación y continuidad]
+ B --> F[Servicio regulado: confianza y cumplimiento]
+ C --> G[Uso y evaluación]
+ D --> G
+ E --> G
+ F --> G
+ G --> H[Recompra o relación]
+~~~
+
+### 11.20. Matriz de diseño sectorial
+
+| Sector | Decisor típico | Riesgo central | Evidencia que suele importar | KPI clave |
+|---|---|---|---|---|
+| Retail | Consumidor y comprador de categoría | Precio y disponibilidad | Reseñas, surtido, entrega | Rotación y margen |
+| Turismo | Viajero y organizador | Experiencia y cancelación | Fotos fieles, condiciones | Ocupación y reputación |
+| Finanzas | Cliente y áreas de control | Riesgo, costo y privacidad | Contrato y seguridad | Mora, reclamos y retención |
+| Industria | Operaciones, ingeniería y compras | Parada y calidad | Prueba técnica y SLA | Disponibilidad y costo total |
+| E-commerce | Comprador digital | Pago y entrega | Información y seguimiento | Conversión y devolución |
+| Educación | Estudiante, familia o institución | Resultado y confianza | Diseño pedagógico y evidencia | Aprendizaje y continuidad |
+
+### 11.21. Blueprint de servicio: ejemplo de clínica
+
+~~~mermaid
+flowchart TD
+ A[Paciente solicita cita] --> B[Recepción confirma]
+ B --> C[Profesional atiende]
+ C --> D[Se registra indicación]
+ D --> E[Seguimiento y soporte]
+ F[Agenda y sistema] --> B
+ G[Historia y protocolos] --> C
+ H[Facturación y control] --> E
+~~~
+
+El ejemplo ilustra la coordinación entre contacto visible y procesos de apoyo. En salud, privacidad, habilitación, seguridad y normativa son condiciones esenciales, no atributos opcionales de marketing.
+
+### 11.22. Cómo piensa un profesional sectorial
+
+El experto conoce restricciones que no aparecen en una presentación comercial: tiempos de homologación, estacionalidad, regulación, inventario, continuidad, seguridad, costos de cambio y criterios de compra. Antes de recomendar una táctica pregunta cómo funciona realmente la industria y qué no puede fallar.
+
+### 11.23. Actividad comparativa
+
+Escoge dos sectores y describe cómo cambia el decisor, ciclo de compra, prueba de valor, canal, estructura de precio, riesgo, entrega e indicador de éxito. El método se adapta al contexto; no se copia igual en todas las industrias.
