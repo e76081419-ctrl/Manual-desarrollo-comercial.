@@ -223,3 +223,49 @@ Reformula la estrategia:
 5. Redacta una declaración de posicionamiento.
 6. Define tres pruebas operativas que hagan creíble la promesa.
 7. Indica qué no debería prometer.
+
+## 14. Identidad de marca: dimensiones estratégicas
+
+La identidad debe traducir la estrategia a señales reconocibles. Puede desarrollarse en seis dimensiones:
+1. **Propósito:** por qué existe la organización más allá de vender.
+2. **Promesa:** qué resultado o experiencia busca entregar.
+3. **Valores:** principios que guían decisiones reales.
+4. **Personalidad:** rasgos de comunicación y comportamiento.
+5. **Códigos distintivos:** nombre, símbolos, colores, sonidos, estilo visual y verbal.
+6. **Pruebas:** procesos, capacidades y evidencias que hacen creíble la promesa.
+
+Los valores no son adjetivos decorativos. Si una empresa declara transparencia, debe mostrar precios, condiciones, plazos y límites. Si declara cercanía, debe responder y resolver de forma coherente.
+
+## 15. Prisma de identidad de Kapferer
+
+El prisma de identidad organiza seis facetas: físico, personalidad, cultura, relación, reflejo y autoimagen. El físico reúne señales reconocibles; la personalidad describe el carácter expresado; la cultura refleja principios internos; la relación explica el tipo de vínculo; el reflejo muestra el usuario que la marca proyecta; y la autoimagen describe cómo puede sentirse el consumidor al utilizarla.
+
+El prisma sirve para comprobar consistencia. Una marca puede mostrar una estética juvenil, pero utilizar un servicio rígido y lenguaje distante. Esa contradicción debilita la experiencia.
+
+## 16. Diferenciación y puntos de paridad
+
+Un punto de diferencia es un atributo o asociación que el público considera relevante, distintiva y creíble. Los puntos de paridad son condiciones que una marca necesita cumplir para ser considerada dentro de una categoría.
+
+Una clínica no puede diferenciarse únicamente por decoración si los pacientes esperan seguridad, profesionales habilitados y protocolos adecuados. Primero debe cumplir condiciones básicas; después puede construir una diferencia, por ejemplo, coordinación de citas y seguimiento.
+
+La diferenciación se verifica preguntando: ¿el público valora el atributo?, ¿la competencia lo ofrece?, ¿la empresa puede sostenerlo?, ¿existe evidencia?, ¿es difícil de copiar o mantener?
+
+## 17. Auditoría de marca
+
+Una auditoría reúne evidencia interna y externa: reconocimiento espontáneo y asistido, asociaciones en entrevistas, consistencia en canales, claridad de propuesta, experiencia y reclamaciones, consideración, preferencia y desempeño por segmento.
+
+No basta revisar el logotipo. La auditoría debe detectar diferencias entre identidad deseada, experiencia entregada e imagen percibida.
+
+## 18. Arquitectura y extensión de marca
+
+Antes de lanzar un producto bajo una marca existente, analizar cercanía entre categorías, compatibilidad de valores, credibilidad en el nuevo mercado, riesgo reputacional, confusión del portafolio y recursos para sostener la extensión.
+
+Una extensión puede aprovechar reconocimiento, pero también diluir asociaciones si el producto no encaja. Las marcas independientes reducen ciertos riesgos de contagio, aunque requieren mayor inversión de construcción y gestión.
+
+## 19. Medición del valor de marca
+
+Conviene combinar indicadores de conocimiento, asociaciones, consideración, preferencia, comportamiento y desempeño económico. No atribuir todo aumento de ventas al branding: precio, distribución, disponibilidad, temporada y campañas también pueden explicar el resultado.
+
+## 20. Ejercicio de posicionamiento
+
+Una empresa de capacitación ofrece cursos de administración, Excel, ventas y liderazgo. Su comunicación afirma «calidad, innovación y excelencia», atributos demasiado generales. Selecciona un segmento específico, identifica un resultado laboral importante, compara alternativas reales, elige un atributo demostrable, redacta una declaración de posicionamiento y define tres pruebas operativas que hagan creíble la promesa. Indica también qué no debería prometer.
