@@ -180,3 +180,54 @@ Antes de publicar revisar comprensión, exactitud, tono, accesibilidad y cumplim
 ## 19. Ejercicio de reescritura
 
 Reescribe «Somos líderes en soluciones innovadoras que transforman tu empresa» para tres públicos: una pequeña tienda, una clínica y un distribuidor. En cada caso especifica el problema, la función real de la oferta, el resultado esperado y la evidencia que necesitarías. No inventes capacidades de la empresa.
+
+## Atlas visual: arquitectura del mensaje y persuasión clara
+
+### Del conocimiento del público a la acción
+
+~~~mermaid
+flowchart TD
+ A[Investigar público y contexto] --> B[Identificar etapa de conciencia]
+ B --> C[Elegir problema o resultado]
+ C --> D[Redactar promesa comprobable]
+ D --> E[Explicar mecanismo]
+ E --> F[Presentar evidencia]
+ F --> G[Explicar condiciones]
+ G --> H[Invitar a una acción clara]
+~~~
+
+### Matriz de mensaje por nivel de conciencia
+
+| Nivel | Qué piensa el público | Contenido útil |
+|---|---|---|
+| No reconoce el problema | No sabe que existe una dificultad | Situación, señales y consecuencias |
+| Reconoce el problema | Sabe que algo no funciona | Diagnóstico y causas posibles |
+| Conoce soluciones | Compara formas de resolverlo | Criterios y alternativas |
+| Conoce proveedores | Evalúa marcas y ofertas | Pruebas, alcance y diferencias |
+| Listo para decidir | Necesita reducir riesgo | Precio, condiciones y siguiente paso |
+
+### Estructura de copy: problema, mecanismo, evidencia y acción
+
+1. **Problema:** nombrar una situación real del público.
+2. **Mecanismo:** explicar cómo funciona la solución.
+3. **Beneficio:** señalar el resultado que puede aportar.
+4. **Prueba:** presentar evidencia pertinente.
+5. **Límite:** aclarar condiciones y exclusiones.
+6. **Acción:** indicar qué puede hacer la persona después.
+
+### Auditoría de un mensaje
+
+| Pregunta | Señal de calidad |
+|---|---|
+| ¿Se entiende en una lectura? | Lenguaje concreto |
+| ¿Habla de una necesidad real? | Conexión con investigación |
+| ¿La promesa es demostrable? | Evidencia |
+| ¿Se entiende el mecanismo? | Explicación sin exagerar |
+| ¿Se muestran límites? | Transparencia |
+| ¿La acción es clara? | Siguiente paso específico |
+
+### Cómo piensa un copywriter experimentado
+
+No intenta sonar ingenioso en cada frase. Busca que el público comprenda con menos esfuerzo una idea verdadera y relevante. Investiga las palabras que utilizan los clientes, identifica objeciones reales y elimina afirmaciones que no puede demostrar.
+
+**Idea de Claude Hopkins, en paráfrasis:** la publicidad debe tratarse como una actividad que puede probarse y medirse; las afirmaciones y decisiones creativas deben aprender de la respuesta real del público.
