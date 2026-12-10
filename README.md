@@ -1,69 +1,33 @@
-# Manual de Desarrollo Comercial, Inteligencia de Mercado y Adquisición de Clientes
+# Manual de Desarrollo Comercial, Marketing, Psicología del Consumidor e Inteligencia Empresarial
 
-> **Obra de formación profesional**  
-> Fundamentos, investigación, psicología del comprador, estrategia, prospección, ventas, fidelización y crecimiento empresarial.
+> **Biblioteca de formación profesional y aplicación empresarial.**  
+> Un recorrido desde los fundamentos hasta el diseño, ejecución, medición y optimización de sistemas comerciales.
 
-[![Estado](https://img.shields.io/badge/estado-en_desarrollo-1f6feb)](./INDICE-GENERAL.md)
-[![Contenido](https://img.shields.io/badge/contenido-formaci%C3%B3n_profesional-0a7f5a)](./docs/)
-[![Formato](https://img.shields.io/badge/formato-Markdown%20%2B%20Mermaid-6f42c1)](./docs/)
+[![Estado](https://img.shields.io/badge/estado-en_expansi%C3%B3n-1f6feb)](./INDICE-GENERAL.md)
+[![Biblioteca](https://img.shields.io/badge/biblioteca-17_m%C3%B3dulos-0a7f5a)](./biblioteca-avanzada/)
+[![Formato](https://img.shields.io/badge/formato-Markdown%20%2B%20Mermaid-6f42c1)](./biblioteca-avanzada/)
 
 ## Presentación
 
-Este repositorio constituye un manual de estudio estructurado para comprender cómo las organizaciones identifican mercados, reconocen necesidades, desarrollan propuestas de valor, adquieren clientes, gestionan relaciones comerciales y construyen sistemas de crecimiento sostenibles.
+Este repositorio es un manual de estudio para comprender cómo funcionan los mercados y las organizaciones, cómo se comportan los compradores, cómo se investigan oportunidades, cómo se diseñan marcas y propuestas de valor, cómo se generan clientes y cómo se construyen relaciones rentables y sostenibles.
 
-El enfoque es **multisectorial**: los principios se estudian de manera transversal y luego se aplican a industrias como automotriz, agricultura, construcción, educación, tecnología, salud, servicios profesionales, arte y entretenimiento.
+El contenido integra marketing, administración, estrategia, economía, psicología, investigación, ventas, negociación, operaciones, tecnología, analítica e inteligencia artificial. Su alcance es multisectorial: los principios se estudian de forma transversal y se aplican a automotriz, agricultura, construcción, educación, tecnología, salud, servicios profesionales, comercio, eventos y otros sectores.
 
-El manual no reduce la adquisición de clientes a publicidad o llamadas comerciales. La aborda como un sistema que integra investigación, estrategia, comportamiento humano, economía, operaciones y gestión de relaciones.
+**Este repositorio no es un listado de conceptos.** Cada método debe explicarse: qué significa, qué problema resuelve, cuáles son sus fundamentos, cómo se aplica, qué información requiere, con qué alternativas se compara, qué limitaciones tiene y cómo se evalúa.
 
-## Propósito formativo
+## Acceso rápido
 
-Al finalizar el recorrido, el lector deberá ser capaz de:
+<details>
+<summary><strong>Biblioteca avanzada de métodos y aplicaciones</strong></summary>
 
-1. Analizar el modelo de negocio y la estructura de una industria.
-2. Investigar mercados y transformar información en hipótesis comerciales.
-3. Identificar segmentos, compradores, usuarios y decisores.
-4. Comprender motivaciones, barreras, riesgos y procesos de compra.
-5. Formular propuestas de valor y estrategias de posicionamiento.
-6. Diseñar procesos de generación de demanda y prospección.
-7. Calificar oportunidades y conducir ventas consultivas.
-8. Gestionar incorporación, satisfacción, retención y expansión de clientes.
-9. Evaluar economía comercial mediante indicadores verificables.
-10. Diagnosticar restricciones y proponer estrategias de crecimiento.
+La sección de mayor profundidad reúne 17 volúmenes desarrollados con fundamentos, procedimientos, ejemplos, comparaciones, límites y referencias.
 
-## Mapa general del conocimiento
+**[ABRIR LA BIBLIOTECA AVANZADA](./biblioteca-avanzada/README.md)**
 
-~~~mermaid
-flowchart TD
-    A["Comprender el negocio"] --> B["Investigar el mercado"]
-    B --> C["Comprender al comprador"]
-    C --> D["Seleccionar segmentos"]
-    D --> E["Diseñar propuesta de valor"]
-    E --> F["Generar y captar demanda"]
-    F --> G["Prospectar y calificar"]
-    G --> H["Vender y negociar"]
-    H --> I["Entregar valor"]
-    I --> J["Retener y desarrollar clientes"]
-    J --> K["Medir resultados"]
-    K --> L["Optimizar y crecer"]
-    L --> B
-~~~
+</details>
 
-## Ruta de lectura
-
-| Etapa | Contenido | Pregunta central |
-|---|---|---|
-| I | Fundamentos empresariales | ¿Cómo funciona y gana dinero el negocio? |
-| II | Investigación e inteligencia | ¿Qué ocurre en el mercado y qué oportunidades existen? |
-| III | Psicología del comprador | ¿Por qué las personas y organizaciones deciden comprar? |
-| IV | Segmentación y clientes | ¿A quién conviene atender y cómo identificarlo? |
-| V | Marketing y demanda | ¿Cómo se construye interés y preferencia? |
-| VI | Prospección y ventas | ¿Cómo se convierte una oportunidad en un acuerdo? |
-| VII | Retención y suscripciones | ¿Cómo se mantiene y desarrolla la relación? |
-| VIII | Estrategia y crecimiento | ¿Cuál es el siguiente motor de crecimiento? |
-| IX | Economía y métricas | ¿El crecimiento es rentable y sostenible? |
-| X | Diagnóstico y aplicación | ¿Cómo se integra todo en una empresa real? |
-
-## Índice de capítulos
+<details>
+<summary><strong>Manual introductorio y capítulos fundamentales</strong></summary>
 
 1. [Fundamentos empresariales y modelo de negocio](./docs/01-fundamentos-empresariales.md)
 2. [Investigación e inteligencia de mercado](./docs/02-investigacion-inteligencia-mercado.md)
@@ -77,33 +41,75 @@ flowchart TD
 10. [Diagnóstico y diseño de un sistema comercial](./docs/10-diagnostico-sistema-comercial.md)
 11. [Aplicación comparada por industrias](./docs/11-aplicaciones-sectoriales.md)
 12. [Casos, ejercicios y evaluación](./docs/12-casos-evaluacion.md)
-13. [Glosario de conceptos](./GLOSARIO.md)
-14. [Bibliografía y fuentes de consulta](./BIBLIOGRAFIA.md)
 
-## Cómo estudiar cada capítulo
+</details>
 
-Para cada concepto se recomienda seguir cinco operaciones:
+## Mapa del conocimiento
 
-- **Definir:** explicar el concepto con precisión y delimitar qué no significa.
-- **Comprender:** identificar el problema que resuelve y los supuestos que utiliza.
-- **Aplicar:** trasladarlo a una situación empresarial concreta.
-- **Contrastar:** comparar alternativas, limitaciones y consecuencias.
-- **Evaluar:** proponer indicadores o evidencia para determinar si la aplicación funciona.
+~~~mermaid
+flowchart TD
+ A["Administración y modelo de negocio"] --> B["Estrategia competitiva"]
+ B --> C["Investigación de mercado"]
+ C --> D["Psicología del comprador"]
+ D --> E["Segmentación y marca"]
+ E --> F["Marketing y canales"]
+ F --> G["Prospección y ventas"]
+ G --> H["Experiencia y retención"]
+ H --> I["Finanzas y rentabilidad"]
+ I --> J["Analítica y experimentación"]
+ J --> K["Tecnología e inteligencia artificial"]
+ K --> B
+ L["Operaciones y mejora continua"] --> H
+ L --> I
+~~~
 
-## Criterios de rigor
+## Qué aprenderás
 
-- Los ejemplos numéricos son ilustrativos, salvo que se identifiquen expresamente como datos observados.
-- Las hipótesis comerciales no deben presentarse como hechos sin validación.
-- Las métricas deben especificar fórmula, período, población y denominador.
-- Las recomendaciones deben considerar capacidad operativa, rentabilidad, ética y regulación.
-- Las decisiones de marketing y ventas deben respetar la privacidad, el consentimiento y las normas aplicables.
+- Analizar empresas, industrias, competencia y modelos de ingresos.
+- Investigar mercados con métodos cualitativos, cuantitativos y experimentales.
+- Comprender motivaciones, procesos de decisión, sesgos y comportamiento del consumidor.
+- Aplicar segmentación, posicionamiento, branding y diseño de propuestas de valor.
+- Desarrollar marketing estratégico y operativo, marketing digital y comunicación.
+- Aplicar metodologías de venta consultiva, calificación y negociación.
+- Diseñar precios, paquetes, suscripciones y modelos de rentabilidad.
+- Gestionar CRM, experiencia, retención, fidelización y Customer Success.
+- Diseñar procesos comerciales, medir KPIs y analizar datos.
+- Aplicar automatización e IA con controles de calidad, privacidad y supervisión.
+- Formular diagnósticos, planes de acción y proyectos empresariales.
 
-## Público al que se dirige
+## Cómo está organizado el aprendizaje
 
-Estudiantes, emprendedores, profesionales comerciales, responsables de marketing, consultores, fundadores y personas que necesiten comprender cómo se desarrollan clientes y negocios en diferentes sectores.
+| Nivel | Enfoque | Resultado |
+|---|---|---|
+| Inicial | Conceptos y fundamentos | Comprender lenguaje y lógica empresarial |
+| Intermedio | Métodos y herramientas | Aplicar procedimientos con criterio |
+| Avanzado | Estrategia, finanzas y analítica | Comparar alternativas y justificar decisiones |
+| Integrador | Proyecto empresarial | Diseñar y evaluar un sistema comercial |
 
-## Alcance y mantenimiento
+## Criterio académico y editorial
 
-Este manual es una obra de formación en desarrollo. Sus capítulos pueden ampliarse con nuevas investigaciones, casos documentados, herramientas y ejercicios. Las prácticas concretas deben adaptarse al país, industria, tipo de cliente y modelo de ingresos.
+- Los conceptos se explican en lenguaje profesional, con definiciones claras.
+- Los modelos se presentan con sus componentes y procedimientos.
+- Se incluyen ejemplos, cálculos y diagramas cuando ayudan a comprender.
+- Se comparan métodos y se describen sus limitaciones.
+- Los escenarios inventados se identifican como ejemplos didácticos.
+- Las cifras, citas y conclusiones deben tener fuentes o supuestos explícitos.
+- Se diferencia entre correlación, causalidad, hipótesis y evidencia.
+- Se priorizan prácticas transparentes, privacidad, consentimiento y cumplimiento normativo.
 
-**Comenzar:** [Abrir el índice general](./INDICE-GENERAL.md).
+## Recursos complementarios
+
+- [Índice general](./INDICE-GENERAL.md)
+- [Biblioteca avanzada](./biblioteca-avanzada/README.md)
+- [Glosario](./GLOSARIO.md)
+- [Bibliografía](./BIBLIOGRAFIA.md)
+- [Criterios editoriales y contribución](./CONTRIBUTING.md)
+- [Proyecto integrador](./biblioteca-avanzada/16-proyecto-integrador-diagnostico-empresa.md)
+
+## Filosofía del manual
+
+No se trata de memorizar nombres como STP, AIDA, SPIN, PESTEL, RFM, VRIO o AARRR. Se trata de entender qué problema aborda cada herramienta, por qué funciona bajo ciertas condiciones, qué datos necesita, cuándo conviene utilizarla y qué errores pueden aparecer.
+
+**La meta es desarrollar criterio profesional:** poder entrar en una industria, investigarla, comprender a sus compradores, detectar oportunidades, diseñar una estrategia, ejecutarla, medirla y mejorarla.
+
+[**Comenzar por el índice general →**](./INDICE-GENERAL.md)
