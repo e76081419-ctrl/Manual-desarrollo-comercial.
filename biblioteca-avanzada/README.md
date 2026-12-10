@@ -100,3 +100,34 @@ La ampliación incorpora, entre otros desarrollos:
 - Proyecto integrador: trazabilidad de evidencia, causa raíz, plan de implementación y presentación ejecutiva.
 
 **Criterio editorial:** la extensión no se considera profundidad por sí sola. Cada afirmación debe poder explicarse, cada fórmula debe mostrar sus supuestos y cada ejemplo debe diferenciarse de un resultado real.
+
+## Atlas visual: navegación por diagramas y herramientas
+
+| Volumen | Recursos visuales incorporados |
+|---|---|
+| 01 Marketing estratégico | Cascada estratégica, FODA cruzado, Ansoff y Balanced Scorecard |
+| 02 Psicología | Flujo de conducta, COM-B, experimentos y matriz de persuasión ética |
+| 03 Investigación | Flujo de investigación, comparación de métodos y tablero de calidad |
+| 04 Branding | Identidad-experiencia, arquitectura y auditoría de marca |
+| 05 Marketing digital | Embudo, bucle de adquisición y dashboard por etapas |
+| 06 Ventas y negociación | SPIN, mapa de decisores, BATNA, concesiones y entrenamiento de comunicación |
+| 07 Pricing | Flujo de precio, paquetes, experimento y dashboard de rentabilidad |
+| 08 CRM | Ciclo de vida, Journey Map, Blueprint y salud de clientes |
+| 09 Growth | Growth loops, árbol de métricas y tarjeta experimental |
+| 10 Estrategia competitiva | Cinco fuerzas, grupos estratégicos y posición |
+| 11 Operaciones | Flujo de valor, PDCA, SIPOC e Ishikawa |
+| 12 Finanzas | Modelo de negocio, estado de resultados y ciclo de caja |
+| 13 Analítica | Arquitectura de datos, árboles de KPI y dashboard |
+| 14 IA | Arquitectura RAG, matriz de riesgo y evaluación |
+| 15 Copywriting | Arquitectura del mensaje y matriz de conciencia |
+| 16 Proyecto integrador | Mapa de implementación, trazabilidad y tablero de gobierno |
+
+### Cómo utilizar las ilustraciones
+
+1. Lee la explicación antes de interpretar el diagrama.
+2. Sigue las flechas y distingue actividades de decisiones.
+3. Revisa las condiciones, responsables y métricas.
+4. Reproduce el esquema con un caso real o ficticio.
+5. Señala qué parte del diagrama no representa tu contexto y adáptala.
+
+Los diagramas son modelos de trabajo, no representaciones universales. Se deben adaptar a la industria, regulación, escala y datos disponibles.
