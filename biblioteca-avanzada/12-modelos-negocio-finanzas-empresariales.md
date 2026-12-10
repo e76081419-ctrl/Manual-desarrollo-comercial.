@@ -139,3 +139,47 @@ El descuento exige aproximadamente 22 % más servicios para cubrir los mismos co
 - Atrill, P. y McLaney, E. *Accounting and Finance for Non-Specialists*.
 
 [Volver a la biblioteca avanzada](./00-como-estudiar-y-usar-el-manual.md).
+
+## 15. Leer el estado de resultados
+
+Una estructura simplificada puede mostrar ingresos netos, costo de ventas o prestación, utilidad bruta, gastos comerciales y administrativos, resultado operativo, gastos financieros e impuestos, y utilidad neta.
+
+La utilidad bruta muestra lo que queda después de costos directos o costo de ventas según la clasificación contable. El resultado operativo incorpora gastos de operación. La utilidad neta incluye otros conceptos e impuestos.
+
+Las definiciones exactas dependen de normas contables y de la presentación de cada empresa. No comparar márgenes entre empresas sin verificar qué conceptos incluye cada denominador.
+
+## 16. Flujo de caja y liquidez
+
+El flujo de caja operativo muestra efectivo generado o consumido por la actividad principal. Una empresa puede registrar ventas a crédito y no recibir dinero todavía. También puede comprar inventario que permanece almacenado y consume caja antes de venderse.
+
+Por eso deben gestionarse días de cobro, días de inventario, días de pago, morosidad, anticipos, compromisos futuros y estacionalidad. La utilidad contable y el efectivo disponible responden preguntas distintas.
+
+## 17. Capital de trabajo y ciclo de caja
+
+El capital de trabajo operativo suele relacionarse con cuentas por cobrar, inventarios y cuentas por pagar. El ciclo de conversión de efectivo ayuda a comprender cuánto tiempo queda comprometido el dinero en la operación.
+
+Una reducción de días de cobro puede liberar caja, pero ofrecer descuentos excesivos por pronto pago podría reducir margen. Aumentar días de pago puede ayudar liquidez, pero deteriorar relaciones con proveedores o incumplir contratos. Toda decisión debe evaluar consecuencias.
+
+## 18. Presupuesto y análisis de desviaciones
+
+El presupuesto traduce supuestos en ingresos, costos, gastos y recursos por período. La desviación es la diferencia entre resultado real y presupuestado.
+
+No basta señalar que el gasto publicitario fue superior. Investigar qué actividad produjo el exceso, si generó resultados adicionales, si el presupuesto estaba mal estimado, si hubo cambio de mercado, si el gasto fue autorizado y qué efecto tuvo en margen y caja.
+
+Separar desviaciones de precio, volumen y mezcla ayuda a comprender el origen.
+
+## 19. Pronóstico comercial por escenarios
+
+Un forecast debe integrar ventas históricas, estacionalidad, pipeline calificado, tasa de conversión por etapa, capacidad de entrega, precio y descuentos, cancelaciones y plazos de cobro.
+
+Construir escenario conservador, base y favorable. Registrar supuestos y actualizar con datos reales. El escenario favorable no debe convertirse automáticamente en compromiso.
+
+## 20. Decisiones de inversión comercial
+
+Antes de invertir en publicidad, software, equipo o expansión: definir problema y objetivo, estimar inversión inicial, estimar costos recurrentes, estimar ingresos o ahorros incrementales, proyectar flujos, considerar riesgos y capacidad, comparar alternativas y definir indicadores posteriores.
+
+El período de recuperación es útil, pero no considera por sí solo todos los flujos futuros. Para inversiones de mayor plazo pueden utilizarse valor presente neto y tasa interna de retorno, con supuestos explícitos sobre tasa de descuento y riesgo.
+
+## 21. Ejercicio integrado de descuento
+
+Una empresa vende 80 unidades a S/ 300, con costo variable de S/ 180 por unidad y costos fijos de S/ 6,000. Calcula ingreso, contribución y resultado. Después simula un descuento del 10 % manteniendo el costo variable. Determina cuántas unidades adicionales se necesitan para conservar la contribución anterior. Concluye si existe capacidad y demanda para ese aumento.
