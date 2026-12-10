@@ -170,3 +170,57 @@ La tarea no consiste en presionar a los pacientes, sino en investigar el recorri
 5. ¿Cómo distinguir una objeción real de una respuesta para terminar la conversación?
 
 **Siguiente capítulo:** [Segmentación, ICP y clasificación de clientes](./04-segmentacion-clientes.md).
+
+## Ampliación: procesos mentales, comportamiento y aplicación comercial
+
+### 3.14. Atención y percepción
+
+La atención es selectiva: el comprador no procesa todos los mensajes que recibe. La relevancia para una meta, la claridad, la novedad y el contexto influyen en qué estímulos reciben atención. Por eso, una campaña no fracasa necesariamente porque el producto sea malo; puede que el mensaje no conecte con una necesidad reconocida.
+
+La percepción interpreta señales. El consumidor utiliza experiencias, expectativas y conocimientos previos para atribuir significado a precio, diseño, reputación y servicio. Una etiqueta de «premium» no garantiza percepción premium: debe existir coherencia entre presentación, desempeño, atención y condiciones.
+
+### 3.15. Aprendizaje y hábitos
+
+Las experiencias anteriores modifican expectativas. Si un proveedor cumple plazos y resuelve incidencias, aumenta la probabilidad de que el cliente lo considere nuevamente. Si incumple, puede generar evitación incluso cuando después ofrece un descuento.
+
+Los hábitos se forman cuando una situación activa una conducta repetida y esta produce una consecuencia. En servicios digitales, facilitar una tarea recurrente puede favorecer uso; sin embargo, no debe diseñarse una experiencia que fomente dependencia o uso perjudicial.
+
+### 3.16. Motivación y teoría de la autodeterminación
+
+La teoría de la autodeterminación distingue necesidades psicológicas de autonomía, competencia y relación. En un contexto de formación, el estudiante puede valorar tener opciones, percibir progreso y sentirse acompañado. En un entorno laboral, una herramienta que permite resolver tareas con mayor autonomía puede ser mejor aceptada.
+
+La teoría no debe convertirse en una etiqueta universal para cada comprador. Sirve para formular preguntas sobre cómo una experiencia apoya o frustra esas necesidades.
+
+### 3.17. Modelos de decisión y sus límites
+
+El proceso clásico de decisión describe reconocimiento del problema, búsqueda, evaluación, compra y postcompra. Es útil como mapa, pero no todas las decisiones siguen una secuencia ordenada. Una compra habitual puede ser casi automática; una compra empresarial puede incluir evaluaciones simultáneas, pruebas técnicas y aprobaciones.
+
+El enfoque Jobs to Be Done pregunta qué progreso intenta conseguir una persona en una situación concreta. Ayuda a comparar productos que parecen distintos, pero que pueden resolver el mismo trabajo. No sustituye segmentación ni análisis competitivo: los complementa.
+
+### 3.18. Riesgo percibido y señales de confianza
+
+El riesgo puede ser financiero, funcional, temporal, social, psicológico o de privacidad. Para reducirlo se necesitan pruebas pertinentes: demostraciones, pilotos, garantías claras, referencias auténticas, condiciones comprensibles y soporte.
+
+Una empresa no debe afirmar «cero riesgo» si existen dependencias o incertidumbres. Es más confiable explicar qué riesgos se controlan, cuáles dependen del cliente y cómo se gestionarán.
+
+### 3.19. Entrevista conductual: reconstruir una compra
+
+En vez de preguntar «¿qué le gustaría comprar?», reconstruir la última decisión:
+1. ¿Qué ocurrió antes de buscar?
+2. ¿Qué opciones consideró?
+3. ¿Qué información consultó?
+4. ¿Qué criterio descartó una opción?
+5. ¿Qué temor o duda tuvo?
+6. ¿Quién influyó?
+7. ¿Qué pasó después de comprar?
+8. ¿Qué habría hecho abandonar la compra?
+
+Este enfoque reduce la dependencia de opiniones hipotéticas y permite identificar lenguaje y comportamiento reales.
+
+### 3.20. Aplicación ética de la psicología
+
+La persuasión responsable aclara beneficios, costos, límites y alternativas. La manipulación oculta información, inventa escasez, explota miedo o dificulta cancelar. El criterio de calidad no es únicamente si la persona compra, sino si puede decidir con información suficiente y si la oferta es adecuada para su necesidad.
+
+### 3.21. Ejercicio de observación
+
+Una persona visita tres veces una página de seguros y no compra. Formula explicaciones alternativas: falta de claridad, riesgo percibido, comparación, falta de presupuesto, necesidad de consultar a otra persona o ausencia de urgencia. Diseña una investigación que permita distinguirlas sin presionar al visitante.
