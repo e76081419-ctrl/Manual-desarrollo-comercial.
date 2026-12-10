@@ -278,3 +278,68 @@ Un programa puede aumentar transacciones subsidiando compras que ya ocurrían. L
 ## 21. Ejercicio de retención
 
 Una empresa tiene 500 clientes al inicio del trimestre, adquiere 80 nuevos y termina con 470. Bajo una definición simple de cohorte inicial, los clientes retenidos son 470 - 80 = 390; la retención es 390/500 = 78 %. Esta cuenta supone que las altas se registran dentro del período y no hay ajustes especiales. Después se debe segmentar por cohorte, canal y tipo de cliente para encontrar dónde se concentra la pérdida.
+
+## Atlas visual: CRM, experiencia y salud de la relación
+
+### Ciclo de vida gestionado por CRM
+
+~~~mermaid
+flowchart LR
+ A[Prospecto] --> B[Oportunidad]
+ B --> C[Cliente nuevo]
+ C --> D[Onboarding]
+ D --> E[Uso y soporte]
+ E --> F[Renovación]
+ F --> G[Expansión o recomendación]
+ E --> H[Señal de riesgo]
+ H --> I[Recuperación]
+ I --> E
+~~~
+
+### Customer Journey y Service Blueprint
+
+| Capa | Ejemplo en una suscripción |
+|---|---|
+| Acción del cliente | Contrata y configura |
+| Frontstage | Asesor guía la activación |
+| Backstage | Operaciones valida datos |
+| Soporte | Tecnología habilita accesos |
+| Evidencia | Confirmación y primer reporte |
+| Indicador | Tiempo hasta primer valor |
+
+### Árbol de señales de salud
+
+~~~mermaid
+flowchart TD
+ A[Health Score] --> B[Uso significativo]
+ A --> C[Resultado del cliente]
+ A --> D[Incidencias y soporte]
+ A --> E[Relación y participación]
+ A --> F[Economía y renovación]
+ B --> G[Revisión humana]
+ C --> G
+ D --> G
+ E --> G
+ F --> G
+ G --> H[Plan de acción]
+~~~
+
+La puntuación prioriza revisión; no debe reemplazar el juicio ni utilizarse como decisión automática sin controles.
+
+### Dashboard de retención
+
+| Indicador | Desglose recomendado |
+|---|---|
+| Retención de clientes | Cohorte, segmento y antigüedad |
+| Churn | Voluntario e involuntario |
+| NRR / GRR | Expansión, contracción y cancelación |
+| Activación | Tiempo hasta primer valor |
+| Uso | Funciones asociadas a resultados |
+| Soporte | Incidencias y tiempo de resolución |
+| Renovación | Riesgo y fecha de decisión |
+
+### Cómo piensa un líder de Customer Success
+
+No confunde contacto con progreso. Una llamada solo tiene valor si ayuda a resolver una necesidad, desbloquear uso o confirmar resultados. Busca señales tempranas, involucra a las áreas correctas y evita prometer soluciones que operaciones no puede entregar.
+
+**Idea de Lincoln Murphy, en paráfrasis:** el éxito del cliente se define por los resultados que este busca alcanzar y por cómo la solución contribuye a ellos; no por las métricas internas de actividad del proveedor.
