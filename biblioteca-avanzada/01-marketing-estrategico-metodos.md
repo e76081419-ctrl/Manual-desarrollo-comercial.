@@ -369,3 +369,19 @@ La matriz orienta conversaciones, no garantiza que una alternativa sea rentable.
 Conecta elección y renuncia. No intenta ganar en todos los segmentos ni comunicar todos los beneficios al mismo tiempo. Decide dónde competir, qué valor ofrecer y qué actividades deben ser distintas para sostenerlo.
 
 **Idea de Michael Porter, en paráfrasis:** la estrategia implica elegir una posición y un sistema de actividades coherentes; hacer más de lo mismo con mayor eficiencia no siempre crea una ventaja diferenciada.
+
+## Herramienta visual complementaria: FODA de cuatro cuadrantes
+
+| **Fortalezas (interno, favorable)** | **Debilidades (interno, desfavorable)** |
+|---|---|
+| Capacidades, reputación, recursos, procesos sólidos | Falta de datos, baja capacidad, costos altos, dependencia |
+| **Oportunidades (externo, favorable)** | **Amenazas (externo, desfavorable)** |
+| Nuevas necesidades, tecnología, cambios de mercado, alianzas | Competencia, regulación, sustitutos, cambios de costos |
+
+Después de llenar los cuadrantes, construir una matriz TOWS:
+- FO: ¿qué fortaleza permite capturar qué oportunidad?
+- DO: ¿qué debilidad debe corregirse para aprovecharla?
+- FA: ¿qué capacidad reduce una amenaza?
+- DA: ¿qué exposición debe disminuirse primero?
+
+La matriz debe terminar en iniciativas, responsables y KPI. Si solo genera una lista de palabras, no se ha convertido en estrategia.
