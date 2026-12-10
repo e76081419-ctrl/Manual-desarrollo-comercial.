@@ -131,3 +131,19 @@ La ampliación incorpora, entre otros desarrollos:
 5. Señala qué parte del diagrama no representa tu contexto y adáptala.
 
 Los diagramas son modelos de trabajo, no representaciones universales. Se deben adaptar a la industria, regulación, escala y datos disponibles.
+
+## Especialización ampliada: Inteligencia artificial y automatización comercial
+
+La sección 14 se amplía en seis volúmenes para estudiar IA desde fundamentos hasta diseño de sistemas, tendencias internacionales, casos chinos y aplicación práctica.
+
+| Volumen | Contenido |
+|---|---|
+| [14. Fundamentos de IA comercial](./14-inteligencia-artificial-automatizacion-comercial.md) | Evolución, modelos, arquitectura de ocho capas, prompts, métricas, riesgos y madurez |
+| [14A. Panorama mundial y China 2026](./14A-panorama-mundial-china-modelos-productos-2026.md) | Modelos, productos globales, comercio agéntico, GEO, ecosistemas chinos y tendencias |
+| [14B. Arquitectura de agentes](./14B-arquitectura-agentes-datos-protocolos-seguridad.md) | Multiagentes, RAG, APIs, MCP, A2A, UCP, memoria, seguridad y evaluación |
+| [14C. Playbooks comerciales](./14C-playbooks-ia-marketing-ventas-crm.md) | Investigación, marketing, publicidad, prospección, ventas, negociación, pricing y CRM |
+| [14D. Casos de China](./14D-casos-china-comercio-marketing-ia.md) | Alibaba, ByteDance, Tencent, Baidu, JD, Meituan y Kuaishou |
+| [14E. Implementación para pymes](./14E-implementacion-ia-pymes-latinoamerica.md) | Diagnóstico, arquitectura mínima, hoja de ruta de 90 días, costos y gobierno |
+| [14F. Laboratorio práctico](./14F-laboratorio-prompts-experimentos-casos.md) | Prompts, ejercicios, simulaciones, experimentos y evaluación final |
+
+**Corte de actualidad:** 10 de diciembre de 2026. Los anuncios de proveedores se identifican como tales; las pruebas limitadas, betas y vistas previas no se presentan como disponibilidad general. Revisar la documentación original antes de contratar o implementar.
