@@ -162,3 +162,66 @@ Defina entrevistas, datos secundarios y una posible encuesta. Explique las limit
 La investigación reduce incertidumbre, pero no elimina el riesgo. La inteligencia comercial aparece cuando los hallazgos se traducen en hipótesis verificables y decisiones concretas.
 
 **Siguiente capítulo:** [Psicología y comportamiento del comprador](./03-psicologia-comprador.md).
+
+## Ampliación metodológica: pasar de información a conocimiento comercial
+
+### 2.14. Delimitación del mercado relevante
+
+Antes de estimar tamaño o competencia, definir qué necesidad se satisface, quién compra, qué alternativas considera y en qué área geográfica o digital ocurre el intercambio. Un mercado demasiado amplio produce cifras infladas; uno demasiado estrecho puede ocultar sustitutos.
+
+Ejemplo: una empresa que ofrece software para talleres no debe analizar únicamente otras marcas de software. Sus sustitutos incluyen hojas de cálculo, cuadernos, sistemas contables adaptados y procesos tercerizados. El mercado se define por la función que el comprador intenta resolver.
+
+### 2.15. Investigación primaria: cuándo entrevistar y cuándo encuestar
+
+La entrevista es adecuada cuando se necesita comprender lenguaje, proceso, motivaciones y excepciones. La encuesta es adecuada cuando las variables ya están definidas y se desea medir su distribución en una población mediante un diseño de muestra apropiado.
+
+Una secuencia frecuente es exploratoria-secuencial:
+1. Entrevistar a participantes con experiencias distintas.
+2. Identificar temas y lenguaje recurrente.
+3. Formular variables e hipótesis.
+4. Diseñar un cuestionario neutral.
+5. Pilotearlo.
+6. Medir en una muestra adecuada.
+7. Contrastar los resultados con registros de comportamiento.
+
+No se debe utilizar una encuesta para descubrir desde cero un fenómeno que todavía no se entiende.
+
+### 2.16. Cómo construir una guía de entrevista
+
+Una guía debe organizar temas, no imponer respuestas. Comenzar por el contexto y pedir relatos de episodios concretos. Después explorar dificultades, alternativas, criterios, participantes, costos y resultados.
+
+Preguntas de profundización:
+- «¿Puede contarme un ejemplo reciente?»
+- «¿Qué ocurrió después?»
+- «¿Quién más participó?»
+- «¿Qué hizo que esa alternativa fuera preferible?»
+- «¿Qué información le faltaba?»
+- «¿Qué le hizo cambiar de opinión?»
+
+Evitar preguntar «¿le gustaría una solución innovadora?» porque induce una respuesta favorable y no describe una conducta.
+
+### 2.17. Diseño de cuestionarios
+
+Una pregunta debe medir una sola idea, utilizar un período claro y ofrecer opciones exhaustivas y mutuamente comprensibles. Evitar preguntas dobles, términos técnicos no explicados, opciones superpuestas y escalas sin punto neutral cuando este sea pertinente.
+
+Ejemplo deficiente: «¿Está satisfecho con la rapidez y calidad del servicio?». Una persona puede estar satisfecha con rapidez y no con calidad.
+
+Mejor: separar la evaluación de rapidez y calidad, y definir a qué interacción y período se refiere.
+
+### 2.18. Muestreo y representatividad
+
+El muestreo probabilístico permite estimar incertidumbre de selección cuando existe un marco adecuado y se cumplen sus supuestos. El muestreo por conveniencia puede ser útil para explorar, pero no debe presentarse como representativo de toda la población.
+
+El tamaño de muestra no corrige automáticamente cobertura incompleta, no respuesta o selección sesgada. Deben informarse población objetivo, marco, método de selección, tasa de respuesta y limitaciones.
+
+### 2.19. Inteligencia competitiva ética
+
+La inteligencia competitiva utiliza información obtenida legítimamente: catálogos públicos, precios publicados, informes, registros, ferias, reseñas, demostraciones y entrevistas autorizadas. No requiere engañar, acceder a información restringida ni obtener secretos comerciales.
+
+Cada dato debe etiquetarse como observado, reportado por terceros o inferido. Una inferencia sobre el posicionamiento de un competidor no debe presentarse como conocimiento de su estrategia interna.
+
+### 2.20. Plantilla de informe ejecutivo
+
+Un informe de investigación útil presenta: decisión que se debe tomar, pregunta investigada, método y población, hallazgos principales, evidencia, diferencias entre segmentos, limitaciones, escenarios posibles y recomendación condicionada.
+
+La recomendación debe señalar qué se sabe, qué sigue siendo incierto y qué prueba permitiría reducir la incertidumbre restante.
