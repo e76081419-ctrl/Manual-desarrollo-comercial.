@@ -240,3 +240,38 @@ La revisión no consiste en cambiar de dirección ante cada variación mensual. 
 ## 18. Ejercicio: ventaja competitiva
 
 Una empresa de logística afirma competir por «calidad y buen precio». Identifica qué actividades producen realmente su ventaja. ¿Tiene mejor planificación de rutas, mayor puntualidad, trazabilidad, cobertura o atención de incidencias? Selecciona una diferencia, define cómo comprobarla y explica qué capacidades deben sostenerla.
+
+## Atlas visual: análisis competitivo y elección estratégica
+
+### De entorno a posición competitiva
+
+~~~mermaid
+flowchart TD
+ A[Entorno y fuerzas competitivas] --> B[Grupos estratégicos]
+ B --> C[Capacidades internas]
+ C --> D[Opciones de posicionamiento]
+ D --> E[Trade-offs y actividades]
+ E --> F[Ventaja defendible]
+ F --> G[Indicadores y revisión]
+ G --> A
+~~~
+
+### Cinco fuerzas: guía de lectura
+
+| Fuerza | Qué investigar | Señal de presión |
+|---|---|---|
+| Rivalidad | Número, crecimiento y diferenciación | Guerra de precios |
+| Nuevos entrantes | Capital, regulación, escala y marca | Nuevos competidores |
+| Sustitutos | Soluciones alternativas | Cliente cambia de categoría |
+| Poder de compradores | Concentración y costo de cambio | Exigen descuentos |
+| Poder de proveedores | Concentración y dependencia | Aumentos o falta de suministro |
+
+### Matriz de grupos estratégicos
+
+Ubicar competidores en dos ejes relevantes, por ejemplo precio y nivel de especialización. Los grupos que se parecen más pueden competir directamente; los espacios vacíos pueden ser oportunidades o reflejar poca demanda. Validar antes de concluir.
+
+### Cómo piensa un estratega competitivo
+
+No pregunta solamente quién vende lo mismo. Investiga qué alternativa considera el cliente, qué actividades permiten competir, qué barreras protegen la posición y qué reacción podrían tener los rivales. La ventaja debe poder sostenerse, no solo anunciarse.
+
+**Idea de Michael Porter, en paráfrasis:** una posición estratégica requiere elegir actividades y renuncias coherentes; si una empresa intenta ser todo para todos, puede perder claridad y eficiencia.
