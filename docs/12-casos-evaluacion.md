@@ -182,3 +182,74 @@ Priorizar tres iniciativas, asignar responsables, recursos, plazos, indicadores 
 El estudiante debe demostrar que puede construir un diagnóstico, justificar hipótesis, proponer acciones viables y definir cómo comprobar los resultados. La memorización de definiciones no es suficiente.
 
 [Volver al índice general](../INDICE-GENERAL.md).
+
+## Ampliación: casos integradores y criterios de razonamiento
+
+### Caso 9. Alto tráfico y baja calidad de prospectos
+
+Una empresa de servicios recibe miles de visitas y muchos formularios, pero pocos contratos. El equipo de marketing sostiene que necesita aumentar presupuesto y ventas afirma que los contactos no sirven.
+
+**Trabajo requerido:** definir qué significa lead calificado; segmentar por fuente, necesidad y tamaño; revisar formularios, contenido, velocidad de respuesta y criterios de calificación; entrevistar a contactos que no avanzaron; calcular CAC por canal y margen de clientes ganados.
+
+**Pregunta clave:** ¿el problema está en atraer al público equivocado, en una oferta poco clara o en el proceso de seguimiento?
+
+### Caso 10. La empresa vende una promesa que operaciones no puede cumplir
+
+Una empresa promete instalación en 48 horas, pero su capacidad técnica solo permite cumplir ese plazo en una parte de los casos.
+
+**Trabajo requerido:** mapear capacidad, demanda por zona, inventario, programación y causas de retraso; calcular costo de capacidad adicional; revisar publicidad, contratos y criterios de prioridad.
+
+**Decisión posible:** modificar la promesa, segmentar cobertura o invertir en capacidad. No se debe ocultar el incumplimiento mediante mensajes ambiguos.
+
+### Caso 11. Un nuevo producto tiene interés, pero poca recompra
+
+Los clientes prueban un producto nuevo y publican comentarios positivos, pero pocos vuelven a comprar.
+
+**Trabajo requerido:** analizar ocasión de uso, frecuencia natural, precio, calidad, disponibilidad, expectativas y alternativas; distinguir satisfacción inicial de valor recurrente; entrevistar a quienes repitieron y a quienes no.
+
+**Pregunta clave:** ¿el producto resuelve una necesidad ocasional o existe un problema de experiencia que impide repetir?
+
+### Caso 12. La dirección quiere automatizar todo el proceso comercial
+
+La empresa quiere incorporar IA para responder consultas, calificar clientes, preparar propuestas y cerrar ventas.
+
+**Trabajo requerido:** mapear tareas, identificar datos, clasificar riesgos, definir permisos, evaluar calidad, calcular costos, seleccionar un piloto y establecer supervisión humana.
+
+**Pregunta clave:** ¿qué parte conviene automatizar y qué decisiones deben seguir bajo responsabilidad humana?
+
+### Método de resolución de casos
+
+Para cada caso, elaborar:
+1. Diagnóstico sin asumir causas.
+2. Preguntas que faltan responder.
+3. Evidencia disponible y ausente.
+4. Hipótesis alternativas.
+5. Método para contrastarlas.
+6. Opciones de intervención.
+7. Comparación de impacto, costo, riesgo y plazo.
+8. Métrica principal y métricas de protección.
+9. Condición para escalar, modificar o detener.
+
+### Rúbrica ampliada
+
+| Criterio | Evidencia de dominio |
+|---|---|
+| Definición del problema | Distingue síntoma, causa e impacto |
+| Calidad de evidencia | Usa fuentes pertinentes y reconoce límites |
+| Selección de métodos | Justifica por qué el método responde la pregunta |
+| Análisis | Compara alternativas y evita conclusiones precipitadas |
+| Economía | Calcula costos, margen y viabilidad |
+| Cliente | Considera necesidades, experiencia y riesgos |
+| Implementación | Define responsables, recursos y plazos |
+| Medición | Establece línea base, indicadores y reglas |
+| Ética | Protege transparencia, privacidad y trato justo |
+| Comunicación | Explica la recomendación con claridad |
+
+### Niveles de desempeño
+
+- **Inicial:** repite definiciones y enumera herramientas sin conectarlas al caso.
+- **En desarrollo:** aplica métodos, pero necesita mejorar evidencia y supuestos.
+- **Competente:** diagnostica, justifica alternativas y define medición.
+- **Avanzado:** integra estrategia, economía, operaciones y comportamiento; reconoce incertidumbre y diseña una intervención verificable.
+
+La calificación debe valorar la calidad del razonamiento, no la cantidad de matrices presentadas.
