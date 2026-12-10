@@ -134,3 +134,5 @@ La inteligencia artificial tiene un recorrido propio dentro del manual. No se li
 - [14F. Laboratorio de prompts, experimentos y evaluación](./biblioteca-avanzada/14F-laboratorio-prompts-experimentos-casos.md)
 
 La investigación de actualidad tiene corte al 10 de diciembre de 2026. Los estados de disponibilidad, precios y condiciones de los productos pueden cambiar; verificar fuentes oficiales antes de una decisión de compra.
+
+- [14G. Humanos digitales, avatares interactivos y comercio en vivo con IA](./biblioteca-avanzada/14G-humanos-digitales-livestream-comercio-ia.md)
