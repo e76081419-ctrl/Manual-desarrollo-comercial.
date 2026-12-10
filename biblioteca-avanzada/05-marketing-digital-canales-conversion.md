@@ -329,3 +329,58 @@ Los reportes de plataforma suelen atribuir conversiones según ventanas y reglas
 La incrementalidad pregunta cuántas conversiones adicionales se produjeron por la campaña respecto de lo que habría ocurrido sin ella. Puede estimarse mediante grupos de control o experimentos adecuados.
 
 La medición debe respetar consentimiento, minimización de datos, transparencia y normativa aplicable. No recopilar identificadores o datos sensibles sin necesidad y fundamento.
+
+## Atlas visual: sistema digital de adquisición y conversión
+
+### Embudo digital conectado con la experiencia
+
+~~~mermaid
+flowchart TD
+ A[Descubrimiento: búsqueda, social, aliados] --> B[Visita y contenido]
+ B --> C[Evaluación y comparación]
+ C --> D[Conversión: consulta o compra]
+ D --> E[Onboarding y uso]
+ E --> F[Retención y recomendación]
+ F --> A
+~~~
+
+Un embudo muestra pérdidas entre etapas; el bucle muestra cómo la experiencia puede generar nuevas oportunidades. Medir ambos evita confundir tráfico con crecimiento sostenible.
+
+### Selección de canal según intención
+
+| Necesidad del público | Canal que puede encajar | Contenido o acción |
+|---|---|---|
+| Investiga un problema | SEO y contenido educativo | Guía, explicación, tutorial |
+| Compara proveedores | Búsqueda pagada, reseñas, casos | Comparativa y demostración |
+| Descubre una categoría | Redes y colaboraciones | Video, historia, ejemplo |
+| Ya conoce la oferta | Email consentido o remarketing permitido | Condiciones y siguiente paso |
+| Necesita ayuda tras comprar | CRM, soporte y centro de ayuda | Onboarding y resolución |
+
+### Arquitectura de medición de campañas
+
+~~~mermaid
+flowchart LR
+ A[Fuente y campaña] --> B[Sesión o contacto]
+ B --> C[Lead calificado]
+ C --> D[Oportunidad]
+ D --> E[Venta]
+ E --> F[Margen y retención]
+ F --> G[Aprendizaje por canal]
+~~~
+
+### Dashboard digital
+
+| Nivel | KPI | Control de calidad |
+|---|---|---|
+| Alcance | Impresiones y usuarios | Audiencia real y frecuencia |
+| Atención | CTR y tiempo útil | Relevancia del mensaje |
+| Conversión | Tasa de formulario o compra | Errores y calidad |
+| Comercial | Lead calificado y cierre | Ajuste del cliente |
+| Económico | CAC y margen | Costos completos |
+| Continuidad | Retención y recompra | Cohortes |
+
+### Cómo piensa un estratega digital
+
+No considera que una plataforma sea la estrategia. Pregunta qué comportamiento del público ocurre allí, qué intención tiene, qué contenido necesita y cómo se conectará esa interacción con la venta y el servicio. Desconfía de métricas de vanidad cuando no se conectan con resultados.
+
+**Idea de Avinash Kaushik, en paráfrasis:** la analítica digital debe explicar qué hacen las personas y qué decisiones mejorarían la experiencia y el resultado; medir por medir no crea inteligencia.
