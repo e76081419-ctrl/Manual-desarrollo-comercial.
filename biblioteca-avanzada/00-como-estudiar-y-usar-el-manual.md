@@ -91,3 +91,68 @@ Los casos numéricos de esta biblioteca se identificarán como ilustrativos cuan
 No se considera dominado un método por memorizar sus etapas. Se domina cuando se puede elegirlo frente a alternativas, justificar esa elección, aplicarlo a un caso nuevo, interpretar sus resultados y explicar sus limitaciones.
 
 [Volver al índice general](../INDICE-GENERAL.md).
+
+## 11. Cómo estudiar una metodología con profundidad
+
+No leer una metodología como una receta. Estudiarla en cinco capas:
+
+**Capa 1 — Comprensión conceptual.** Explicar el método con palabras propias, identificar el problema que aborda y distinguirlo de conceptos cercanos.
+
+**Capa 2 — Fundamento.** Reconocer el autor, la teoría, la investigación o la tradición de gestión de la que procede. Revisar si se trata de un modelo académico, una herramienta gerencial, una práctica profesional o una adaptación divulgativa.
+
+**Capa 3 — Aplicación.** Identificar los datos necesarios, seguir el procedimiento, construir el resultado y documentar las decisiones tomadas.
+
+**Capa 4 — Evaluación crítica.** Reconocer supuestos, límites, sesgos, condiciones de uso y explicaciones alternativas. Preguntar cuándo el método puede llevar a una mala conclusión.
+
+**Capa 5 — Transferencia.** Aplicar el aprendizaje a otra industria o situación. Si solo se puede repetir el ejemplo original, todavía no se domina el método.
+
+## 12. Cómo leer un caso empresarial
+
+Primero separar hechos, interpretaciones, hipótesis y decisiones:
+- **Hecho:** el tiempo medio de respuesta aumentó de 2 a 8 horas, según el registro y período definidos.
+- **Interpretación:** el proceso podría estar perdiendo capacidad.
+- **Hipótesis:** el aumento se debe a que las consultas se asignan manualmente.
+- **Prueba:** comparar tiempos por etapa y observar el proceso.
+- **Decisión:** automatizar asignación solo si se confirma que es una causa relevante y que la solución es viable.
+
+Este orden evita presentar una explicación plausible como si estuviera demostrada.
+
+## 13. Cómo construir una comparación entre métodos
+
+Una comparación profesional debe considerar:
+1. Problema que resuelve cada método.
+2. Unidad de análisis.
+3. Datos requeridos.
+4. Complejidad de aplicación.
+5. Ventajas.
+6. Limitaciones.
+7. Costos y capacidades necesarias.
+8. Tipo de decisión que permite tomar.
+
+Ejemplo: BANT puede servir como filtro inicial de una oportunidad; MEDDIC permite profundizar en ventas complejas y decisiones organizacionales. No son sustitutos exactos. La elección depende del ciclo de compra, valor del contrato y cantidad de participantes.
+
+## 14. Cómo evaluar la calidad de una recomendación
+
+Una recomendación debe contestar:
+- ¿Qué evidencia la respalda?
+- ¿Qué supuesto necesita?
+- ¿Qué alternativa se consideró?
+- ¿Qué costo y riesgo implica?
+- ¿Qué puede salir mal?
+- ¿Cómo se medirá?
+- ¿Qué resultado obligaría a cambiar de opinión?
+
+Una recomendación sólida no oculta incertidumbre. Explica por qué es la opción más razonable con la información disponible y qué dato adicional podría modificarla.
+
+## 15. Rutina práctica de estudio
+
+Para cada capítulo:
+1. Leer el concepto y subrayar términos desconocidos.
+2. Reescribir la idea principal sin copiar.
+3. Elaborar un ejemplo de una empresa real o ficticia.
+4. Resolver el ejercicio sin consultar la respuesta.
+5. Comparar con un método alternativo.
+6. Identificar un límite y un riesgo ético.
+7. Escribir una recomendación de una página con evidencia y supuestos.
+
+La meta es construir criterio aplicable, no memorizar vocabulario.
