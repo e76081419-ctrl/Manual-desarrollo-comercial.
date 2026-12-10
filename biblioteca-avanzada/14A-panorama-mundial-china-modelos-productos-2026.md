@@ -338,3 +338,11 @@ Estas son líneas de desarrollo observables, no predicciones garantizadas:
 **Nota metodológica:** los anuncios de proveedores sirven para conocer capacidades y disponibilidad declarada. Las cifras de resultados de cada compañía deben identificarse como datos reportados por ella, salvo que exista evaluación independiente. Las funciones en beta, piloto o prueba limitada no se presentan como disponibilidad general.
 
 [Volver al volumen 14](./14-inteligencia-artificial-automatizacion-comercial.md) · [Volver a la biblioteca avanzada](./README.md)
+
+## Actualización puntual: Doubao Shopping y el comercio conversacional en China
+
+A finales de noviembre de 2026, medios tecnológicos chinos informaron que ByteDance estaba probando en un grupo limitado de usuarios una entrada independiente de «Doubao Shopping» dentro de la aplicación Doubao, conectada con el ecosistema de comercio de Douyin. Los reportes describen comparación de productos, fichas, ofertas y acceso a la experiencia de tienda. La función se encontraba en prueba limitada; no debe presentarse como lanzamiento general ni como agente autónomo que complete todas las operaciones sin intervención. Un análisis práctico de 36Kr observó límites de continuidad de contexto entre pantallas y señaló que ciertas acciones de compra seguían requiriendo intervención del usuario. [36Kr, noviembre de 2026](https://eu.36kr.com/en/p/4096118265288328) · [Ebrun, 25 noviembre 2026](https://english.ebrun.com/20261125/722997.shtml)
+
+**Por qué importa:** el avance no es solo que la IA recomiende productos. La plataforma intenta convertir la conversación en una puerta de entrada al catálogo, contenido, promociones y operaciones de comercio ya existentes.
+
+**Qué debe investigarse:** continuidad de contexto, calidad de recomendaciones, transparencia de publicidad, atribución de ventas, permisos de compra y experiencia al pasar de conversación a transacción.
