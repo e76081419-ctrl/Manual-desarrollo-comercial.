@@ -1,0 +1,159 @@
+# Capítulo 11. Aplicación comparada por industrias
+
+## Propósito
+
+Los principios de desarrollo comercial son transferibles, pero las necesidades, procesos de compra, riesgos, canales y economías varían por industria. Este capítulo muestra cómo adaptar el método sin asumir que una estrategia funciona igual en todos los sectores.
+
+## 11.1. Marco común de análisis
+
+Para cada sector se deben responder siete preguntas:
+
+1. ¿Quién utiliza la solución?
+2. ¿Quién paga y quién decide?
+3. ¿Qué problema se busca resolver?
+4. ¿Qué acontecimiento activa la compra?
+5. ¿Qué alternativas existen?
+6. ¿Qué evidencia exige el comprador?
+7. ¿Cómo se mide el resultado y la rentabilidad?
+
+## 11.2. Sector automotriz
+
+**Actores:** conductores, propietarios, empresas con flotas, concesionarios, talleres, aseguradoras y distribuidores de repuestos.
+
+**Necesidades:** movilidad, seguridad, mantenimiento, disponibilidad, reparación y control de costos.
+
+**Detonantes:** avería, inspección, compra de vehículo, renovación de flota, vencimiento de mantenimiento o expansión de operaciones.
+
+**Criterios de compra:** confianza técnica, tiempo de entrega, disponibilidad de repuestos, garantía, transparencia y costo total.
+
+**Oportunidades comerciales:** mantenimiento preventivo, contratos de flota, inspecciones, gestión de historial y acuerdos con empresas de transporte.
+
+**Riesgo:** vender rapidez sin capacidad de taller o prometer reparaciones sin diagnóstico suficiente.
+
+**Indicadores:** tiempo de ciclo, tasa de retorno, ocupación de taller, margen por servicio, reclamaciones y disponibilidad de repuestos.
+
+## 11.3. Sector agrícola
+
+**Actores:** productores, cooperativas, agroexportadoras, distribuidores de insumos, proveedores tecnológicos y compradores de cosecha.
+
+**Necesidades:** productividad, rendimiento, control de costos, agua, financiamiento, comercialización y reducción de riesgos.
+
+**Detonantes:** inicio de campaña, cambios climáticos, plagas, falta de agua, necesidad de inversión o exigencias de compradores.
+
+**Criterios de compra:** evidencia en condiciones comparables, soporte técnico, compatibilidad con cultivo, disponibilidad, financiamiento y retorno esperado.
+
+**Oportunidades:** sensores, riego, asistencia técnica, trazabilidad, logística y comercialización.
+
+**Riesgo:** generalizar resultados de un cultivo o zona a condiciones distintas.
+
+**Indicadores:** costo por hectárea, rendimiento, consumo de agua, pérdidas, cumplimiento de entrega y margen por campaña.
+
+## 11.4. Construcción e inmobiliario
+
+**Actores:** constructoras, propietarios, promotores, supervisores, contratistas, proveedores y entidades públicas o privadas.
+
+**Necesidades:** cumplimiento de plazo, calidad, seguridad, abastecimiento, control de costos y coordinación.
+
+**Detonantes:** adjudicación de obra, inicio de proyecto, retrasos, ampliación de alcance o necesidad de proveedor.
+
+**Criterios:** experiencia, capacidad, documentación, cumplimiento, seguridad, precio y solvencia.
+
+**Oportunidades:** contratos de suministro, servicios especializados, inspección, mantenimiento, gestión documental y soluciones de control de obra.
+
+**Riesgo:** cotizar sin conocer especificaciones, alcance, cronograma y condiciones contractuales.
+
+**Indicadores:** desviación de costo, cumplimiento de hitos, retrabajo, productividad, incidentes y margen por proyecto.
+
+## 11.5. Educación y capacitación
+
+**Actores:** estudiantes, padres, docentes, instituciones, áreas de recursos humanos y responsables de formación.
+
+**Necesidades:** aprendizaje, certificación, actualización, empleabilidad y desarrollo de capacidades.
+
+**Detonantes:** inicio de ciclo, evaluación, cambio laboral, requisito profesional o brecha de habilidades.
+
+**Criterios:** calidad pedagógica, reconocimiento, flexibilidad, acompañamiento, resultados y precio.
+
+**Oportunidades:** programas por suscripción, capacitación corporativa, tutorías, contenidos y evaluación.
+
+**Riesgo:** prometer resultados educativos sin considerar participación, contexto y nivel inicial.
+
+**Indicadores:** matrícula, asistencia, finalización, aprendizaje, satisfacción y continuidad.
+
+## 11.6. Tecnología y software
+
+**Actores:** usuarios, áreas técnicas, seguridad, compras, finanzas y dirección.
+
+**Necesidades:** automatización, integración, información, seguridad, productividad y escalabilidad.
+
+**Detonantes:** crecimiento, fallas, auditoría, obsolescencia, cambio regulatorio o procesos manuales.
+
+**Criterios:** funcionalidad, seguridad, integración, soporte, facilidad de uso, costo total y migración.
+
+**Oportunidades:** SaaS, implementación, soporte, capacitación, integraciones y analítica.
+
+**Riesgo:** vender funciones que el cliente no adopta o subestimar el costo de implementación.
+
+**Indicadores:** activación, adopción, disponibilidad, incidencias, retención, expansión y costo de soporte.
+
+## 11.7. Salud
+
+**Actores:** pacientes, profesionales, clínicas, hospitales, aseguradoras y áreas administrativas.
+
+**Necesidades:** acceso, continuidad, seguridad, información y calidad de atención.
+
+**Criterios:** competencia profesional, confianza, privacidad, seguridad, disponibilidad y cumplimiento normativo.
+
+**Oportunidades:** gestión de citas, coordinación, equipamiento, capacitación y servicios administrativos, respetando las normas aplicables.
+
+**Riesgo:** utilizar prácticas comerciales que comprometan la privacidad o presenten afirmaciones clínicas no sustentadas.
+
+**Indicadores:** acceso, tiempos, continuidad, experiencia, seguridad y calidad, según el servicio y regulación.
+
+## 11.8. Arte, eventos y entretenimiento
+
+**Actores:** consumidores, artistas, marcas, productores, organizadores y espacios.
+
+**Necesidades:** experiencia, expresión, identidad, celebración, audiencia y diferenciación.
+
+**Detonantes:** fechas, campañas, festivales, lanzamientos y eventos privados.
+
+**Criterios:** portafolio, estilo, confiabilidad, disponibilidad, presupuesto y experiencia.
+
+**Oportunidades:** paquetes, contratos de temporada, colaboraciones, licencias, producción y membresías.
+
+**Riesgo:** no definir alcance, tiempos, derechos de uso, condiciones de cancelación y requerimientos técnicos.
+
+**Indicadores:** reservas, asistencia, repetición, margen por evento, satisfacción y referencias.
+
+## 11.9. Servicios profesionales
+
+**Actores:** empresas, directivos, profesionales independientes y responsables de áreas.
+
+**Necesidades:** conocimiento especializado, cumplimiento, eficiencia, gestión de riesgos y capacidad temporal.
+
+**Criterios:** experiencia, metodología, confidencialidad, referencias, entregables y claridad de alcance.
+
+**Oportunidades:** diagnósticos, contratos de asesoría, servicios recurrentes, capacitación y proyectos especializados.
+
+**Riesgo:** vender horas sin delimitar resultados, responsabilidades y cambios de alcance.
+
+**Indicadores:** margen por proyecto, utilización, cumplimiento, recompra y rentabilidad por cuenta.
+
+## 11.10. Comparación transversal
+
+| Variable | Automotriz | Agricultura | Software | Educación |
+|---|---|---|---|---|
+| Frecuencia | Variable, mantenimiento periódico | Estacional y por campaña | Uso continuo o contrato | Por ciclo o programa |
+| Riesgo principal | Seguridad y reparación | Producción y clima | Adopción y datos | Aprendizaje y continuidad |
+| Evidencia | Diagnóstico y garantía | Ensayos y resultados | Pruebas y referencias | Calidad y evaluación |
+| Compra | Individual o empresarial | Productor o cooperativa | Comité de compra | Persona o institución |
+| Retención | Historial y confianza | Campañas y soporte | Uso y valor continuo | Progreso y resultados |
+
+## 11.11. Conclusión sectorial
+
+Lo que permanece es el método: investigar, segmentar, comprender, proponer, adquirir, entregar, medir y mejorar. Lo que cambia son las variables, las evidencias, los actores, el lenguaje, las restricciones y la economía propia de cada sector.
+
+**Ejercicio:** seleccione una industria no desarrollada aquí y construya su mapa de actores, detonantes, criterios de compra, canales, riesgos e indicadores.
+
+**Siguiente capítulo:** [Casos, ejercicios y evaluación](./12-casos-evaluacion.md).
