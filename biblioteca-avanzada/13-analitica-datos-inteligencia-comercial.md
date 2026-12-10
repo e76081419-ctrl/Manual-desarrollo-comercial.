@@ -227,3 +227,25 @@ flowchart TD
 Primero pregunta si el dato es confiable, si el denominador es correcto y si cambió la definición. Luego segmenta, compara y busca explicaciones alternativas. No empieza por el gráfico más bonito; empieza por la decisión que necesita información.
 
 **Idea de Hans Rosling, en paráfrasis:** las cifras necesitan contexto, escalas y comparaciones adecuadas; sin ellos, los datos pueden crear una impresión equivocada.
+
+## Ejemplo de dashboard con tendencia
+
+Datos ficticios para practicar lectura de un tablero comercial.
+
+| KPI | Actual | Meta | Variación | Acción de revisión |
+|---|---:|---:|---:|---|
+| Ingresos | 82 | 90 | -8 | Descomponer precio y volumen |
+| Margen | 24 % | 28 % | -4 pp | Revisar mezcla y descuentos |
+| Retención | 88 % | 90 % | -2 pp | Analizar cohortes |
+| Tiempo de respuesta | 5 h | 2 h | +3 h | Revisar carga y asignación |
+| Reclamos | 34 | 25 | +9 | Investigar causas y severidad |
+
+~~~mermaid
+xychart-beta
+ x-axis ["Ene", "Feb", "Mar", "Abr", "May"]
+ y-axis "Índice de actividad" 0 --> 100
+ line [48, 55, 62, 70, 76]
+ line [52, 54, 59, 63, 68]
+~~~
+
+Al publicar un gráfico real, incluir leyenda que identifique cada serie, unidad, período, fuente y notas de interpretación. No comparar indicadores de escalas diferentes en un mismo eje sin normalización o explicación.
