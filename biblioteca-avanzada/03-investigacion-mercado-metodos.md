@@ -419,3 +419,48 @@ Si las fuentes discrepan, no se debe ocultar la contradicción. Puede indicar qu
 Cada hallazgo debe contener pregunta que responde, población y período, fuente y método, resultado, interpretación, limitación, implicación y siguiente acción de validación.
 
 No presentar porcentajes sin denominador. «El 60 % está insatisfecho» requiere explicar cuántas personas respondieron, a quiénes representan, qué pregunta se hizo y cuándo.
+
+## Atlas visual: diseño de investigación y calidad de evidencia
+
+### De la decisión a la evidencia
+
+~~~mermaid
+flowchart TD
+ A[Decisión de negocio] --> B[Pregunta investigable]
+ B --> C[Unidad de análisis y población]
+ C --> D[Diseño: cualitativo, cuantitativo o mixto]
+ D --> E[Muestra e instrumento]
+ E --> F[Recolección y control de calidad]
+ F --> G[Análisis]
+ G --> H[Interpretación y limitaciones]
+ H --> I[Decisión o nueva pregunta]
+~~~
+
+### Selección del método según la pregunta
+
+| Si se necesita… | Método útil | Qué no puede concluirse automáticamente |
+|---|---|---|
+| Comprender motivos | Entrevistas y observación | Frecuencia poblacional |
+| Medir distribución | Encuesta con muestra apropiada | Causalidad |
+| Describir conducta | Registros y analítica | Motivos internos |
+| Estimar efecto | Experimento o diseño cuasiexperimental | Generalización sin revisar contexto |
+| Comprender proceso completo | Métodos mixtos | Que toda fuente tenga igual calidad |
+
+### Comparación de diseños experimentales
+
+| Diseño | Asignación | Fortaleza | Amenaza frecuente |
+|---|---|---|---|
+| A/B aleatorizado | Aleatoria | Comparabilidad esperada | Contaminación o baja potencia |
+| Antes-después | Sin control necesariamente | Sencillo de ejecutar | Estacionalidad y otros cambios |
+| Diferencias en diferencias | Grupos y períodos | Puede estimar efecto bajo supuestos | Tendencias previas no paralelas |
+| Discontinuidad | Umbral de asignación | Comparación cerca del corte | Manipulación del umbral |
+
+### Tablero de calidad de investigación
+
+Registrar cobertura de muestra, tasa de respuesta, datos faltantes, duplicados, consistencia, desviaciones del protocolo, documentación de variables y reproducibilidad. Una muestra grande no compensa una población mal definida.
+
+### Cómo piensa una persona investigadora senior
+
+No confunde precisión numérica con verdad. Revisa cómo se obtuvo el dato, quién quedó fuera, qué cambió durante el período y qué explicaciones rivales existen. Presenta el grado de confianza y limita la conclusión al diseño utilizado.
+
+**Idea de Donald Campbell y Julian Stanley, en paráfrasis:** la validez de una conclusión depende del diseño y de las explicaciones alternativas que se hayan podido descartar; el nombre de una técnica no elimina las amenazas.
