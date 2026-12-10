@@ -140,3 +140,18 @@ La mención de un autor no significa que todos los modelos estén universalmente
 7. Añadir fecha de consulta cuando se utilicen páginas que cambian con el tiempo.
 
 [Volver al índice general](./INDICE-GENERAL.md) · [Biblioteca avanzada](./biblioteca-avanzada/README.md).
+
+## 14. Fuentes complementarias para los laboratorios visuales y la perspectiva profesional
+
+- Drucker, P. F. *The Practice of Management*. Dirección, propósito organizacional y creación de clientes.
+- Tukey, J. W. (1977). *Exploratory Data Analysis*. Exploración y representación de datos.
+- Rosling, H., Rosling, O. y Rönnlund, A. R. *Factfulness*. Interpretación de datos y errores de percepción.
+- Simon, H. *Confessions of the Pricing Man*. Gestión estratégica de precios.
+- Damodaran, A. *Applied Corporate Finance*. Finanzas corporativas y valoración.
+- Peppers, D. y Rogers, M. *Managing Customer Experience and Relationships*. Gestión de relaciones y experiencia.
+- Murphy, L., Mehta, N. y Steinman, D. *Customer Success*. Resultados y continuidad del cliente.
+- Ellis, S. y Brown, M. *Hacking Growth*. Experimentación y crecimiento.
+- Voss, C. *Never Split the Difference*. Escucha táctica y negociación.
+- Kaushik, A. *Web Analytics 2.0*. Analítica digital y medición.
+
+**Nota sobre las frases destacadas:** las ideas atribuidas a autores dentro del manual se presentan como paráfrasis formativas, no como citas textuales. Para utilizarlas en trabajos académicos, consultar la obra original y verificar la formulación y edición.
