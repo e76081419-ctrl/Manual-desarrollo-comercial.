@@ -211,3 +211,49 @@ Una automatización puede reducir minutos por tarea y aumentar el volumen de err
 ## 20. Ejercicio de gobernanza
 
 Una empresa quiere utilizar IA para priorizar clientes potenciales. Define variables permitidas, datos prohibidos, finalidad, evaluación de sesgo, métricas de error, revisión humana y procedimiento de reclamo. Explica por qué una puntuación no debe ser la única razón para excluir a un posible cliente.
+
+## Atlas visual: IA aplicada con control y responsabilidad
+
+### Arquitectura de un asistente con recuperación de conocimiento
+
+~~~mermaid
+flowchart TD
+ A[Documentos autorizados] --> B[Preparación y metadatos]
+ B --> C[Índice de búsqueda]
+ D[Pregunta del usuario] --> E[Recuperación de fragmentos]
+ C --> E
+ E --> F[Modelo genera respuesta]
+ F --> G[Fuentes y verificación]
+ G --> H[Revisión humana según riesgo]
+ H --> I[Respuesta o acción autorizada]
+~~~
+
+### Matriz de riesgo de automatización
+
+| Riesgo | Ejemplo | Control mínimo |
+|---|---|---|
+| Bajo | Clasificar documentos públicos | Muestreo y corrección |
+| Medio | Priorizar consultas comerciales | Validación, monitoreo y apelación |
+| Alto | Decidir crédito, empleo o acceso a servicios | Evaluación especializada, supervisión efectiva y controles legales |
+
+### Ciclo de evaluación de IA
+
+~~~mermaid
+flowchart LR
+ A[Definir tarea y riesgo] --> B[Crear casos de prueba]
+ B --> C[Evaluar exactitud y seguridad]
+ C --> D[Revisión humana]
+ D --> E[Despliegue limitado]
+ E --> F[Monitoreo y auditoría]
+ F --> G[Corrección o retiro]
+~~~
+
+### Dashboard de un sistema de IA
+
+Medir tasa de respuestas verificadas, errores graves, citas correctas, abstenciones apropiadas, escalamiento humano, tiempo ahorrado, costo por tarea, incidentes de privacidad y satisfacción de usuarios.
+
+### Cómo piensa un responsable de IA
+
+No pregunta únicamente si el modelo responde rápido. Pregunta qué datos utiliza, qué puede revelar, cuándo inventa, quién responde por la decisión y cómo se corrige un error. La automatización debe tener límites explícitos.
+
+**Idea de Norbert Wiener, en paráfrasis:** los sistemas automatizados deben diseñarse considerando sus efectos humanos y sociales; el control técnico no puede separarse de la responsabilidad.
