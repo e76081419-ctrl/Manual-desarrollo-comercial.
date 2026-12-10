@@ -137,3 +137,5 @@ La sección de inteligencia artificial se desarrolló como una ruta de especiali
 - [Practicar con el laboratorio](./biblioteca-avanzada/14F-laboratorio-prompts-experimentos-casos.md)
 
 **Corte de actualidad documentado: 10 de diciembre de 2026.**
+
+- [Humanos digitales y LIVE selling con IA: avatares que hablan, se mueven, responden comentarios y venden](./biblioteca-avanzada/14G-humanos-digitales-livestream-comercio-ia.md)
