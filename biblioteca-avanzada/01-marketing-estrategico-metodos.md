@@ -180,3 +180,74 @@ Un objetivo SMART debe ser específico, medible, alcanzable, relevante y tempora
 - Ansoff, H. I. (1957). *Strategies for Diversification*, Harvard Business Review.
 
 [Volver a la biblioteca avanzada](./00-como-estudiar-y-usar-el-manual.md).
+
+## 14. Orientación al mercado y creación de valor
+
+Una organización orientada al mercado no empieza preguntando qué producto quiere vender, sino qué problemas relevantes existen, cómo los resuelven hoy las personas y qué capacidades puede desarrollar para atenderlos mejor. Esta orientación exige tres actividades permanentes: generar inteligencia sobre clientes y competidores, compartir esa inteligencia entre áreas y responder coordinadamente.
+
+La creación de valor puede analizarse desde tres perspectivas:
+
+- **Valor para el cliente:** beneficios funcionales, emocionales, económicos y sociales que recibe.
+- **Valor para la empresa:** ingresos, margen, aprendizaje, reputación y posibilidades de continuidad.
+- **Valor para el ecosistema:** efectos sobre proveedores, aliados, comunidad y entorno.
+
+Una propuesta puede parecer atractiva para el comprador y no ser viable para la empresa. Por ejemplo, entregar instalación gratuita puede facilitar la venta, pero si requiere muchas horas técnicas no presupuestadas, destruye margen. La estrategia debe equilibrar los tres planos.
+
+## 15. Análisis de atractivo de mercado y selección de oportunidades
+
+Antes de elegir un segmento conviene estimar su atractivo. Se puede construir una matriz ponderada con criterios como tamaño, crecimiento, margen potencial, urgencia del problema, accesibilidad, intensidad competitiva, barreras regulatorias y compatibilidad con las capacidades de la empresa.
+
+Procedimiento:
+1. Definir criterios y escalas antes de puntuar.
+2. Asignar pesos según la estrategia; los pesos deben sumar 100 %.
+3. Puntuar cada segmento con evidencia.
+4. Multiplicar puntuación por peso.
+5. Realizar un análisis de sensibilidad: comprobar si la decisión cambia cuando los pesos varían.
+6. Documentar datos faltantes y riesgos.
+
+Ejemplo ilustrativo: un proveedor de software compara comercios pequeños, distribuidores y cadenas regionales. Las cadenas pueden tener contratos mayores, pero también ciclos de venta largos, integraciones complejas y requisitos de seguridad. Los comercios pequeños pueden decidir más rápido, pero exigir soporte intensivo respecto del ingreso. La oportunidad no se determina solo por tamaño de mercado.
+
+## 16. De la segmentación a un perfil operativo de cliente
+
+Un segmento describe un grupo con necesidades o comportamientos relevantes. Un perfil de cliente ideal (ICP) traduce la selección a condiciones que el equipo puede reconocer: sector, tamaño, complejidad, problema, sistema utilizado, frecuencia de necesidad, capacidad de compra y señales de compatibilidad.
+
+El ICP debe incluir también criterios de exclusión. Una empresa puede no ser adecuada si requiere una integración que no existe, si el costo de servir supera el margen o si necesita certificaciones que el proveedor aún no posee. Excluir con fundamento evita vender algo que la organización no puede entregar.
+
+## 17. Coherencia estratégica entre posicionamiento y mezcla comercial
+
+La promesa de marca debe aparecer en las decisiones operativas. Si una empresa se posiciona por rapidez:
+- el producto debe ser sencillo de implementar;
+- el precio debe reflejar el alcance del servicio urgente;
+- la distribución debe permitir acceso oportuno;
+- la promoción debe comunicar tiempos verificables;
+- el proceso y las personas deben cumplir el plazo prometido.
+
+Si la empresa comunica rapidez, pero sus procesos demoran semanas, la campaña aumenta la exposición de una debilidad. El marketing mix no es cuatro decisiones aisladas: es un sistema de actividades que debe reforzar una misma posición.
+
+## 18. Objetivos, estrategias, tácticas y control
+
+Conviene separar cuatro niveles:
+- **Objetivo:** resultado que se busca alcanzar.
+- **Estrategia:** elección general de cómo competir o conseguirlo.
+- **Táctica:** mecanismo concreto que materializa la estrategia.
+- **Actividad:** tarea y responsable.
+
+Ejemplo:
+- Objetivo: elevar la renovación de contratos del segmento de pequeñas flotas.
+- Estrategia: aumentar el valor percibido mediante mantenimiento programado y trazabilidad.
+- Tácticas: calendario preventivo, reportes por unidad y revisión trimestral.
+- Actividades: configurar CRM, asignar responsable y enviar reportes.
+
+El control debe revisar indicadores de resultado y de proceso. La renovación es un resultado; el cumplimiento del calendario y la resolución de incidencias son indicadores que ayudan a explicar ese resultado.
+
+## 19. Ejercicio de aplicación
+
+Una empresa de capacitación vende cursos abiertos a todo público, pero recibe muchos contactos que no se matriculan. Desarrolla un diagnóstico con estas preguntas:
+1. ¿Qué segmentos presentan necesidades distintas?
+2. ¿Qué evidencia permite saber quién tiene urgencia y capacidad de pago?
+3. ¿El problema está en el segmento, la propuesta, el precio, el canal o el proceso de matrícula?
+4. ¿Qué posición podría ocupar la empresa frente a institutos, cursos gratuitos y capacitación interna?
+5. ¿Qué promesa podría demostrar con evidencia?
+6. ¿Qué experimento pequeño permitiría validar la hipótesis antes de aumentar la inversión?
+
+No se debe recomendar más publicidad hasta identificar en qué parte del sistema se pierde la oportunidad.
