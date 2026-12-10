@@ -139,3 +139,5 @@ La sección de inteligencia artificial se desarrolló como una ruta de especiali
 **Corte de actualidad documentado: 10 de diciembre de 2026.**
 
 - [Humanos digitales y LIVE selling con IA: avatares que hablan, se mueven, responden comentarios y venden](./biblioteca-avanzada/14G-humanos-digitales-livestream-comercio-ia.md)
+
+- [Ruta de aprendizaje desde cero: cómo utilizar HeyGen, BytePlus, Syntopia y otras herramientas para crear avatares y vendedores digitales](./biblioteca-avanzada/14H-ruta-aprendizaje-avatares-ia-desde-cero.md)
