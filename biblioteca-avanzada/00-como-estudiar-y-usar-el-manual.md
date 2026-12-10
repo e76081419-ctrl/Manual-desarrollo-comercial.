@@ -197,3 +197,20 @@ Después de cada tema, escribir:
 - ¿Qué evidencia cambiaría mi opinión?
 - ¿Qué decisión sería prematura?
 - ¿Qué puedo practicar esta semana?
+
+## Mapa comparativo: cómo observa cada profesional
+
+| Disciplina | Qué mira primero | Pregunta que suele formular | Error que intenta evitar |
+|---|---|---|---|
+| Marketing estratégico | Segmento, competencia y posición | ¿Dónde podemos crear una diferencia valiosa? | Querer atender a todos |
+| Psicología | Contexto, motivación y conducta | ¿Qué explica esta acción? | Atribuir conducta a rasgos sin evidencia |
+| Investigación | Calidad de pregunta y datos | ¿Qué evidencia podría refutar mi hipótesis? | Confirmación selectiva |
+| Ventas consultivas | Necesidad, impacto y decisión | ¿Qué problema merece resolverse? | Presentar antes de diagnosticar |
+| Negociación | Intereses, alternativas y límites | ¿Qué necesita cada parte para acordar? | Confundir posiciones con intereses |
+| Pricing | Valor, elasticidad y costos | ¿Qué precio sostiene valor y rentabilidad? | Descontar sin calcular |
+| Operaciones | Flujo, variación y restricción | ¿Dónde se detiene el proceso? | Culpar a personas sin revisar el sistema |
+| Finanzas | Caja, margen y riesgo | ¿Cuándo se convierte la venta en efectivo? | Confundir facturación con liquidez |
+| Analítica | Definiciones, fuentes y segmentos | ¿Es confiable el dato y qué decisión cambia? | Concluir antes de validar |
+| IA y tecnología | Datos, riesgos y supervisión | ¿Qué debe automatizarse y qué no? | Confundir capacidad técnica con conveniencia |
+
+La experiencia profesional no consiste en saberlo todo. Consiste en reconocer rápidamente qué información falta, qué pregunta es más útil y qué error puede costar caro.
