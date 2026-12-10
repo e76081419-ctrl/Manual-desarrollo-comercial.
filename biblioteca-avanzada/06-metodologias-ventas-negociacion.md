@@ -421,3 +421,86 @@ La capacidad de expresarse se construye practicando escucha, estructura, vocabul
 Prepara alternativas antes de entrar, escucha intereses y no confunde firmeza con agresividad. No improvisa descuentos. Distingue entre una objeción real, una solicitud de información, una táctica de negociación y una falta de encaje. Sabe que el silencio puede dar espacio para pensar y que un acuerdo mal entendido no es un buen cierre.
 
 **Idea de Chris Voss, en paráfrasis:** escuchar activamente, etiquetar emociones con respeto y formular preguntas calibradas puede ayudar a comprender lo que la otra parte necesita; estas técnicas no sustituyen honestidad ni preparación.
+
+## Laboratorio avanzado de labia, influencia y negociación
+
+### El modelo PREP para argumentar con claridad
+
+| Paso | Pregunta | Ejemplo |
+|---|---|---|
+| Punto | ¿Qué sostengo? | Conviene probar la solución en un área |
+| Razón | ¿Por qué? | Reduce riesgo y permite aprender |
+| Evidencia | ¿Qué lo respalda? | Datos de un piloto comparable |
+| Punto final | ¿Qué propongo? | Acordar alcance, plazo y criterio de éxito |
+
+PREP evita discursos desordenados. La evidencia debe existir; si todavía no existe, presentar la idea como hipótesis.
+
+### Storytelling de negocio: estructura de un caso
+
+~~~mermaid
+flowchart LR
+ A[Contexto] --> B[Problema]
+ B --> C[Decisión]
+ C --> D[Acciones]
+ D --> E[Resultado medido]
+ E --> F[Aprendizaje]
+~~~
+
+La historia profesional no consiste en adornar. Sirve para que el interlocutor comprenda el contexto, la dificultad, las decisiones y los resultados. Identificar claramente si el caso es real, anonimizado o hipotético.
+
+### Escalera de influencia responsable
+
+1. **Comprensión:** demostrar que se entiende la situación.
+2. **Relevancia:** conectar la propuesta con una prioridad del interlocutor.
+3. **Credibilidad:** presentar experiencia o evidencia pertinente.
+4. **Claridad:** explicar mecanismo, costo, límites y riesgos.
+5. **Elección:** ofrecer alternativas reales.
+6. **Compromiso:** acordar un siguiente paso voluntario y verificable.
+
+La influencia no debe depender de miedo, vergüenza, urgencia inventada o información escondida.
+
+### Banco de preguntas calibradas
+
+- «¿Qué tendría que resolver esta propuesta para que valga la pena?»
+- «¿Cómo están evaluando las alternativas?»
+- «¿Qué consecuencia tendría mantener el proceso actual seis meses más?»
+- «¿Qué parte del alcance es indispensable y cuál podría esperar?»
+- «¿Qué riesgo debemos reducir antes de avanzar?»
+- «¿Cómo sabremos que el piloto funcionó?»
+- «¿Qué necesitaría ver la persona que aprueba el presupuesto?»
+
+### Manejo de objeciones: respuesta por tipo
+
+| Tipo de objeción | Error frecuente | Respuesta más útil |
+|---|---|---|
+| Económica | Descuento inmediato | Explorar presupuesto, valor y alcance |
+| Técnica | Prometer compatibilidad | Validar requisitos y realizar prueba |
+| Confianza | Repetir «somos los mejores» | Evidencia, referencias y límites |
+| Tiempo | Presionar para cerrar | Comprender prioridad y dependencias |
+| Autoridad | Ignorar otros decisores | Incluir a las personas relevantes |
+| Necesidad | Seguir argumentando | Verificar si existe encaje real |
+
+### Simulación: negociación de tres variables
+
+Caso ficticio: un cliente pide descuento, entrega más rápida y capacitación adicional. El vendedor debe:
+- estimar el costo de cada concesión;
+- preguntar cuál variable tiene más valor para el cliente;
+- construir tres paquetes;
+- intercambiar concesiones, no regalarlas;
+- documentar alcance, fechas y condiciones;
+- comprobar que el margen y la capacidad siguen siendo viables.
+
+### Práctica deliberada de 30 días
+
+| Semana | Habilidad | Práctica diaria |
+|---|---|---|
+| 1 | Escucha y preguntas | 10 minutos de escucha espejo y preguntas abiertas |
+| 2 | Argumentación | PREP para explicar una idea en 60 y 120 segundos |
+| 3 | Objeciones | Simular 3 objeciones y responder con preguntas |
+| 4 | Negociación | Preparar BATNA, opciones y criterios en casos ficticios |
+
+### Qué observa un negociador experto en los primeros minutos
+
+No se apresura a presentar. Observa qué resultado busca la otra parte, qué urgencia tiene, qué autoridad posee, qué riesgo intenta evitar, qué información falta y qué alternativas existen. También observa su propia reacción emocional: si siente prisa por cerrar, puede conceder demasiado o dejar de escuchar.
+
+**Idea de William Ury, en paráfrasis:** antes de responder a una situación tensa, conviene tomar distancia mental y volver a la mesa con una perspectiva más clara. La pausa permite elegir una respuesta en lugar de reaccionar impulsivamente.
