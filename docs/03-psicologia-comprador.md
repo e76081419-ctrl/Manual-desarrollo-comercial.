@@ -224,3 +224,79 @@ La persuasión responsable aclara beneficios, costos, límites y alternativas. L
 ### 3.21. Ejercicio de observación
 
 Una persona visita tres veces una página de seguros y no compra. Formula explicaciones alternativas: falta de claridad, riesgo percibido, comparación, falta de presupuesto, necesidad de consultar a otra persona o ausencia de urgencia. Diseña una investigación que permita distinguirlas sin presionar al visitante.
+
+## Laboratorio visual: comprender la conducta sin manipular
+
+### 3.22. Mapa de decisión del consumidor
+
+~~~mermaid
+flowchart TD
+ A[Situación o necesidad] --> B[Atención a señales]
+ B --> C[Interpretación y emoción]
+ C --> D[Búsqueda de información]
+ D --> E[Comparación y riesgo percibido]
+ E --> F[Decisión]
+ F --> G[Experiencia de uso]
+ G --> H[Aprendizaje y memoria]
+ H --> I[Recompra, recomendación o evitación]
+~~~
+
+El recorrido no siempre es lineal. Una mala experiencia puede devolver al comprador a la comparación; una recomendación puede activar directamente la búsqueda.
+
+### 3.23. Modelo COM-B para analizar conducta
+
+~~~mermaid
+flowchart TD
+ C[Capacidad: sabe y puede hacerlo] --> B[Conducta observada]
+ O[Oportunidad: entorno y recursos] --> B
+ M[Motivación: reflexión y hábitos] --> B
+ B --> R[Resultado y retroalimentación]
+ R --> C
+ R --> M
+~~~
+
+COM-B plantea que una conducta depende de capacidad, oportunidad y motivación. Ejemplo: una persona no utiliza una aplicación de presupuesto. Puede no comprenderla, no tener tiempo o no percibir utilidad inmediata. Enviar más publicidad no resuelve necesariamente esas barreras.
+
+### 3.24. Matriz de sesgos y respuesta responsable
+
+| Fenómeno | Lo que puede ocurrir | Aplicación responsable |
+|---|---|---|
+| Anclaje | La primera cifra influye en comparaciones | Mostrar precios y alcances comparables |
+| Disponibilidad | Un caso reciente domina el juicio | Aportar tasas y contexto |
+| Aversión a la pérdida | Se sobrepondera lo que podría perderse | Explicar riesgos sin alarmismo |
+| Prueba social | Se usa la experiencia de otros como señal | Mostrar testimonios auténticos |
+| Sobrecarga de opciones | Muchas alternativas dificultan decidir | Organizar opciones por necesidades |
+| Efecto por defecto | Se mantiene una opción preseleccionada | Hacerla visible y fácil de cambiar |
+
+### 3.25. Diseño de experimento conductual
+
+~~~mermaid
+flowchart LR
+ A[Conducta observada] --> B[Hipótesis COM-B]
+ B --> C[Intervención transparente]
+ C --> D[Grupo de comparación]
+ D --> E[Medición de conducta]
+ E --> F[Revisión de efectos y daños]
+ F --> G[Adoptar, ajustar o retirar]
+~~~
+
+Ejemplo: si las personas no completan una inscripción porque no entienden los pasos, comparar una guía visual con el proceso habitual. Medir finalización, errores, tiempo y solicitudes de ayuda.
+
+### 3.26. Mapa de empatía como herramienta de investigación
+
+| Dimensión | Pregunta de indagación |
+|---|---|
+| Piensa y siente | ¿Qué le preocupa de esta decisión? |
+| Ve | ¿Qué alternativas y mensajes encuentra? |
+| Oye | ¿Qué recomendaciones recibe? |
+| Dice y hace | ¿Qué declara y qué conducta se observa? |
+| Esfuerzos | ¿Qué obstáculos experimenta? |
+| Resultados buscados | ¿Qué progreso espera conseguir? |
+
+Las respuestas deben provenir de investigación, no de estereotipos inventados por el equipo.
+
+### 3.27. Cómo piensa una persona experta en comportamiento
+
+Observa el contexto antes de atribuir una conducta a la personalidad. Pregunta qué señal antecede a la acción, qué esfuerzo exige, qué recompensa obtiene y qué barrera existe. Diferencia lo que la gente dice de lo que hace, sin despreciar ninguna de las dos fuentes.
+
+**Idea de Daniel Kahneman, en paráfrasis:** los juicios humanos utilizan procesos rápidos e intuitivos y procesos más deliberados; el contexto puede influir en cuál domina. La lección profesional es diseñar información clara y comprobar cómo se decide realmente.
