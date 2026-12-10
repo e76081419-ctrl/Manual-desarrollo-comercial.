@@ -275,3 +275,29 @@ Ubicar competidores en dos ejes relevantes, por ejemplo precio y nivel de especi
 No pregunta solamente quién vende lo mismo. Investiga qué alternativa considera el cliente, qué actividades permiten competir, qué barreras protegen la posición y qué reacción podrían tener los rivales. La ventaja debe poder sostenerse, no solo anunciarse.
 
 **Idea de Michael Porter, en paráfrasis:** una posición estratégica requiere elegir actividades y renuncias coherentes; si una empresa intenta ser todo para todos, puede perder claridad y eficiencia.
+
+## Herramientas adicionales: cinco fuerzas y capacidades VRIO
+
+### Diagrama de las cinco fuerzas competitivas
+
+~~~mermaid
+flowchart TD
+ R[Rivalidad entre competidores] --- I[Rentabilidad potencial de la industria]
+ N[Amenaza de nuevos entrantes] --- I
+ S[Amenaza de sustitutos] --- I
+ C[Poder de negociación de compradores] --- I
+ P[Poder de negociación de proveedores] --- I
+~~~
+
+El modelo de Porter ayuda a explicar presiones estructurales sobre la rentabilidad. No es un ranking de empresas ni una descripción completa de la ejecución interna. Debe definirse la industria y el horizonte temporal.
+
+### VRIO: evaluar recursos y capacidades
+
+| Criterio | Pregunta | Implicación |
+|---|---|---|
+| Valor | ¿Ayuda a aprovechar oportunidades o reducir amenazas? | Sin valor, no crea ventaja |
+| Rareza | ¿Pocos competidores lo poseen? | Si es común, puede ser paridad |
+| Imitabilidad | ¿Es costoso o difícil copiarlo? | Si se copia fácilmente, la ventaja dura poco |
+| Organización | ¿La empresa está preparada para explotarlo? | Sin organización, el recurso no se aprovecha |
+
+Un recurso no es ventaja competitiva solo porque sea costoso o prestigioso. Debe generar valor, ser relativamente escaso, difícil de imitar y estar respaldado por procesos y decisiones.
