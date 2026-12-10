@@ -282,3 +282,80 @@ Medir tiempo de ciclo, tiempo de espera, porcentaje a tiempo, retrabajo, errores
 No busca culpables de inmediato. Observa el trabajo real, sigue el recorrido de una solicitud, identifica esperas, duplicaciones, retrabajo y transferencias. Pregunta por qué el sistema permite que el error se repita.
 
 **Idea de W. Edwards Deming, en paráfrasis:** mejorar requiere comprender el sistema y la variación; presionar a las personas sin corregir el proceso rara vez resuelve problemas persistentes.
+
+## Laboratorio visual: mapear, diagnosticar y rediseñar procesos
+
+### 10.19. SIPOC: delimitar el proceso antes de mejorarlo
+
+| Proveedores | Entradas | Proceso | Salidas | Clientes |
+|---|---|---|---|---|
+| Marketing y canales | Datos de consulta | Registrar y asignar | Oportunidad asignada | Equipo comercial |
+| Cliente | Necesidad y requisitos | Diagnosticar | Requerimiento validado | Cliente |
+| Operaciones | Capacidad y costos | Preparar propuesta | Oferta viable | Comprador |
+
+SIPOC ayuda a definir límites y relaciones. No sustituye un mapa detallado cuando se necesitan tiempos, decisiones y excepciones.
+
+### 10.20. Diagrama de proceso de atención comercial
+
+~~~mermaid
+flowchart TD
+ A[Consulta recibida] --> B{¿Datos suficientes?}
+ B -->|No| C[Solicitar información]
+ C --> B
+ B -->|Sí| D[Calificar oportunidad]
+ D --> E{¿Existe encaje?}
+ E -->|No| F[Orientar o cerrar con motivo]
+ E -->|Sí| G[Diagnóstico]
+ G --> H[Propuesta]
+ H --> I{¿Aceptada?}
+ I -->|No| J[Registrar objeción y revisar]
+ J --> K{¿Hay alternativa viable?}
+ K -->|Sí| H
+ K -->|No| L[Cerrar oportunidad]
+ I -->|Sí| M[Transferencia a operaciones]
+~~~
+
+### 10.21. Ishikawa: ejemplo de retraso en cotizaciones
+
+~~~mermaid
+flowchart LR
+ P[Retraso en cotizaciones]
+ A[Personas: carga y capacitación] --> P
+ B[Método: pasos y aprobaciones] --> P
+ C[Datos: información incompleta] --> P
+ D[Tecnología: sistemas desconectados] --> P
+ E[Medición: tiempos no registrados] --> P
+ F[Entorno: demanda y urgencias] --> P
+~~~
+
+El diagrama genera posibles causas; luego se validan con datos, observación y entrevistas. No declarar causa raíz solo porque aparece en el dibujo.
+
+### 10.22. Matriz de intervención
+
+| Causa verificada | Alternativa | Riesgo | Indicador |
+|---|---|---|---|
+| Datos incompletos | Formulario guiado | Añadir fricción | Reproceso |
+| Aprobación duplicada | Simplificar autoridad | Pérdida de control | Tiempo de ciclo |
+| Falta de capacidad | Reasignar carga | Sobrecarga en otra etapa | Cumplimiento |
+| Sistema sin integración | Automatizar transferencia | Error de sincronización | Datos duplicados |
+
+### 10.23. RACI para gobernar el cambio
+
+R = ejecuta; A = responde por el resultado; C = consultado; I = informado. Cada actividad debe tener un único A claro.
+
+| Actividad | Dirección | Ventas | Operaciones | Datos |
+|---|---|---|---|---|
+| Definir estándar | A | C | C | I |
+| Registrar consultas | I | R/A | I | C |
+| Validar capacidad | I | C | R/A | I |
+| Revisar KPI | A | R | R | C |
+
+### 10.24. Dashboard operativo
+
+Medir tiempo de ciclo, tiempo de espera, porcentaje a tiempo, retrabajo, errores, carga por responsable, casos pendientes y satisfacción. Desglosar por etapa, tipo de caso y canal.
+
+### 10.25. Cómo piensa una persona experta en procesos
+
+No busca culpables de inmediato. Observa el trabajo real, sigue el recorrido de una solicitud, identifica esperas, duplicaciones, retrabajo y transferencias. Pregunta por qué el sistema permite que el error se repita.
+
+**Idea de W. Edwards Deming, en paráfrasis:** mejorar requiere comprender el sistema y la variación; presionar a las personas sin corregir el proceso rara vez resuelve problemas persistentes.
