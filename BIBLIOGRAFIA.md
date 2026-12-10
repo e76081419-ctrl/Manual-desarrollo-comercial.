@@ -149,9 +149,5 @@ La mención de un autor no significa que todos los modelos estén universalmente
 - Simon, H. *Confessions of the Pricing Man*. Gestión estratégica de precios.
 - Damodaran, A. *Applied Corporate Finance*. Finanzas corporativas y valoración.
 - Peppers, D. y Rogers, M. *Managing Customer Experience and Relationships*. Gestión de relaciones y experiencia.
-- Murphy, L., Mehta, N. y Steinman, D. *Customer Success*. Resultados y continuidad del cliente.
-- Ellis, S. y Brown, M. *Hacking Growth*. Experimentación y crecimiento.
-- Voss, C. *Never Split the Difference*. Escucha táctica y negociación.
-- Kaushik, A. *Web Analytics 2.0*. Analítica digital y medición.
 
 **Nota sobre las frases destacadas:** las ideas atribuidas a autores dentro del manual se presentan como paráfrasis formativas, no como citas textuales. Para utilizarlas en trabajos académicos, consultar la obra original y verificar la formulación y edición.
