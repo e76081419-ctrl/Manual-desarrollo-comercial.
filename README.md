@@ -123,3 +123,17 @@ Se incluyen perspectivas profesionales para aprender cómo razonan especialistas
 **Énfasis especial en negociación:** el volumen avanzado de ventas desarrolla descubrimiento, escucha, preguntas SPIN, BATNA, intereses, concesiones, objeciones, comunicación oral, simulaciones y evaluación del desempeño.
 
 [**Explorar el atlas visual de la biblioteca avanzada →**](./biblioteca-avanzada/README.md)
+
+## Especialización ampliada: IA y automatización comercial
+
+La sección de inteligencia artificial se desarrolló como una ruta de especialización con fundamentos, panorama mundial de 2026, modelos globales y chinos, agentes, arquitectura, protocolos, casos de comercio, marketing, ventas, negociación, CRM, implementación para pymes y un laboratorio de prácticas.
+
+- [Abrir fundamentos de IA comercial](./biblioteca-avanzada/14-inteligencia-artificial-automatizacion-comercial.md)
+- [Explorar panorama mundial y China 2026](./biblioteca-avanzada/14A-panorama-mundial-china-modelos-productos-2026.md)
+- [Estudiar arquitectura de agentes y seguridad](./biblioteca-avanzada/14B-arquitectura-agentes-datos-protocolos-seguridad.md)
+- [Aplicar IA a marketing y ventas](./biblioteca-avanzada/14C-playbooks-ia-marketing-ventas-crm.md)
+- [Analizar casos chinos](./biblioteca-avanzada/14D-casos-china-comercio-marketing-ia.md)
+- [Implementar en una pyme](./biblioteca-avanzada/14E-implementacion-ia-pymes-latinoamerica.md)
+- [Practicar con el laboratorio](./biblioteca-avanzada/14F-laboratorio-prompts-experimentos-casos.md)
+
+**Corte de actualidad documentado: 10 de diciembre de 2026.**
