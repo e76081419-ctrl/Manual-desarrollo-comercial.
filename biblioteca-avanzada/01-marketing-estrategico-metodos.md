@@ -385,3 +385,55 @@ Después de llenar los cuadrantes, construir una matriz TOWS:
 - DA: ¿qué exposición debe disminuirse primero?
 
 La matriz debe terminar en iniciativas, responsables y KPI. Si solo genera una lista de palabras, no se ha convertido en estrategia.
+
+## Herramientas adicionales de diagnóstico estratégico
+
+### PESTEL: explorar el macroentorno
+
+~~~mermaid
+flowchart TD
+ A[Entorno externo] --> B[Político]
+ A --> C[Económico]
+ A --> D[Social]
+ A --> E[Tecnológico]
+ A --> F[Ecológico]
+ A --> G[Legal]
+ B --> H[Oportunidades y amenazas]
+ C --> H
+ D --> H
+ E --> H
+ F --> H
+ G --> H
+ H --> I[Implicaciones y escenarios]
+~~~
+
+| Factor | Preguntas de análisis |
+|---|---|
+| Político | ¿Qué políticas públicas o prioridades pueden cambiar el mercado? |
+| Económico | ¿Cómo afectan inflación, tasas, empleo, crédito y tipo de cambio? |
+| Social | ¿Qué hábitos, valores y composición demográfica están cambiando? |
+| Tecnológico | ¿Qué tecnologías alteran costos, experiencia o sustitutos? |
+| Ecológico | ¿Qué riesgos ambientales y exigencias de sostenibilidad existen? |
+| Legal | ¿Qué normas, permisos, contratos y obligaciones aplican? |
+
+PESTEL no predice por sí solo el futuro. Sirve para detectar variables externas, señales tempranas y escenarios que pueden afectar decisiones.
+
+### Matriz BCG para analizar portafolios
+
+| | Participación relativa alta | Participación relativa baja |
+|---|---|---|
+| Crecimiento de mercado alto | **Estrella:** requiere inversión para sostener posición | **Interrogante:** decidir si invertir selectivamente o salir |
+| Crecimiento de mercado bajo | **Vaca:** puede generar caja si conserva eficiencia | **Perro:** revisar función estratégica, rentabilidad y salida |
+
+La matriz utiliza crecimiento del mercado y participación relativa. Es una simplificación: no incorpora automáticamente rentabilidad, sinergias, regulación ni potencial futuro. No retirar un producto solo por su cuadrante sin analizar su papel en el portafolio.
+
+### Marco ERRC de estrategia de océano azul
+
+| Acción | Pregunta |
+|---|---|
+| Eliminar | ¿Qué factor que la industria da por sentado ya no aporta valor? |
+| Reducir | ¿Qué se puede ofrecer por debajo del estándar sin perjudicar lo esencial? |
+| Incrementar | ¿Qué atributo merece superar el estándar de la industria? |
+| Crear | ¿Qué valor nuevo podría abrir una demanda distinta? |
+
+El marco debe validarse con clientes, costos y capacidades. Una curva de valor atractiva en una presentación no demuestra que exista demanda.
